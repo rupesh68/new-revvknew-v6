@@ -1,0 +1,137 @@
+generator client {
+  provider = "prisma-client"
+  output   = "./generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model CookieConsent {
+  id        String   @id @default(cuid())
+  version   String
+  action    String
+  necessary Boolean  @default(true)
+  analytics Boolean  @default(false)
+  marketing Boolean  @default(false)
+  ipAddress String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model Tools {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  category  String
+  data      Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([category])
+}
+
+enum PopupSize {
+  SMALL
+  MEDIUM
+  LARGE
+}
+
+model Popup {
+  id          String    @id @default(cuid())
+  title       String
+  description String
+  imageUrl    String?
+  redirectUrl String?
+  size        PopupSize @default(SMALL)
+  hasForm     Boolean   @default(false)
+  isActive    Boolean   @default(true)
+  ipAddress   String?
+
+  sortOrder    Int @default(0)
+  delaySeconds Int @default(10)
+
+  viewCount  Int @default(0)
+  clickCount Int @default(0)
+  closeCount Int @default(0)
+  leadCount  Int @default(0)
+
+  LeadEmail String?
+  LeadRole  String?
+
+  leads PopupLead[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([isActive, ipAddress])
+}
+
+model PopupLead {
+  id        String   @id @default(cuid())
+  popupId   String
+  popup     Popup    @relation(fields: [popupId], references: [id], onDelete: Cascade)
+  email     String
+  role      String
+  ipAddress String?
+  createdAt DateTime @default(now())
+
+  @@unique([popupId, email])
+}
+
+model ContactUs {
+  id          String   @id @default(cuid())
+  firstName   String
+  lastName    String
+  email       String
+  companyName String?
+  jobTitle    String?
+  phoneNumber String
+  services    String   @default("[]")
+  message     String?
+  ipAddress   String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([email])
+  @@index([createdAt])
+}
+
+model ChatVisitor {
+  id            String             @id @default(cuid())
+  token         String             @unique
+  name          String?
+  email         String?
+  ipAddress     String?
+  createdAt     DateTime           @default(now())
+  updatedAt     DateTime           @updatedAt
+  conversations ChatConversation[]
+
+  @@index([email])
+}
+
+model ChatConversation {
+  id        String        @id @default(cuid())
+  visitorId String
+  visitor   ChatVisitor   @relation(fields: [visitorId], references: [id], onDelete: Cascade)
+  step      String
+  data      Json
+  messages  ChatMessage[]
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([visitorId, updatedAt])
+}
+
+model ChatMessage {
+  id             Int              @id @default(autoincrement())
+  conversationId String
+  conversation   ChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  role           String
+  text           String
+  createdAt      DateTime         @default(now())
+
+  @@index([conversationId])
+}

@@ -1,0 +1,727 @@
+[
+  {
+    "name": "CTR Calculator",
+    "category": "advertising",
+    "data": {
+      "info": "Click-through rate: the share of impressions that got a click.",
+      "image": "/tools/ctr.svg",
+      "example": "Example: clicks 250, impressions 10000 gives 2.5%.",
+      "fields": [
+        {
+          "id": "clicks",
+          "type": "input",
+          "label": "Clicks",
+          "placeholder": "250"
+        },
+        {
+          "id": "impressions",
+          "type": "input",
+          "label": "Impressions",
+          "placeholder": "10000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "clicks / impressions * 100"
+        }
+      ],
+      "result": {
+        "title": "Your click-through rate",
+        "items": [
+          {
+            "label": "Click-through rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "CTOR Calculator",
+    "category": "email-marketing",
+    "data": {
+      "info": "Click-to-open rate: how many openers went on to click.",
+      "image": "/tools/ctor.svg",
+      "example": "Example: unique clicks 120, unique opens 800 gives 15%.",
+      "fields": [
+        {
+          "id": "clicks",
+          "type": "input",
+          "label": "Unique clicks",
+          "placeholder": "120"
+        },
+        {
+          "id": "opens",
+          "type": "input",
+          "label": "Unique opens",
+          "placeholder": "800"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "clicks / opens * 100"
+        }
+      ],
+      "result": {
+        "title": "Your click-to-open rate",
+        "items": [
+          {
+            "label": "Click-to-open rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Email Open Rate Calculator",
+    "category": "email-marketing",
+    "data": {
+      "info": "The share of delivered emails that were opened.",
+      "image": "/tools/open-rate.svg",
+      "example": "Example: unique opens 800, delivered emails 4000 gives 20%.",
+      "fields": [
+        {
+          "id": "opens",
+          "type": "input",
+          "label": "Unique opens",
+          "placeholder": "800"
+        },
+        {
+          "id": "delivered",
+          "type": "input",
+          "label": "Delivered emails",
+          "placeholder": "4000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "opens / delivered * 100"
+        }
+      ],
+      "result": {
+        "title": "Your open rate",
+        "items": [
+          {
+            "label": "Open rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Email Delivery Rate Calculator",
+    "category": "email-marketing",
+    "data": {
+      "info": "How many of your sent emails reached an inbox.",
+      "image": "/tools/delivery.svg",
+      "example": "Example: emails sent 5000, bounced emails 150 gives 97%.",
+      "fields": [
+        {
+          "id": "sent",
+          "type": "input",
+          "label": "Emails sent",
+          "placeholder": "5000"
+        },
+        {
+          "id": "bounced",
+          "type": "input",
+          "label": "Bounced emails",
+          "placeholder": "150"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "(sent - bounced) / sent * 100"
+        },
+        {
+          "id": "delivered",
+          "formula": "sent - bounced"
+        }
+      ],
+      "result": {
+        "title": "Your delivery rate",
+        "items": [
+          {
+            "label": "Delivery rate",
+            "value": "result",
+            "suffix": "%"
+          },
+          {
+            "label": "Delivered emails",
+            "value": "delivered"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Unsubscribe Rate Calculator",
+    "category": "email-marketing",
+    "data": {
+      "info": "The share of recipients who opted out of a campaign.",
+      "image": "/tools/unsubscribe.svg",
+      "example": "Example: unsubscribes 12, delivered emails 4000 gives 0.3%.",
+      "fields": [
+        {
+          "id": "unsubscribes",
+          "type": "input",
+          "label": "Unsubscribes",
+          "placeholder": "12"
+        },
+        {
+          "id": "delivered",
+          "type": "input",
+          "label": "Delivered emails",
+          "placeholder": "4000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "unsubscribes / delivered * 100"
+        }
+      ],
+      "result": {
+        "title": "Your unsubscribe rate",
+        "items": [
+          {
+            "label": "Unsubscribe rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "CPC Calculator",
+    "category": "advertising",
+    "data": {
+      "info": "Cost per click: what each click on your ad costs.",
+      "image": "/tools/cpc.svg",
+      "example": "Example: ad spend (₹) 5000, clicks 400 gives ₹12.5.",
+      "fields": [
+        {
+          "id": "spend",
+          "type": "input",
+          "label": "Ad spend (₹)",
+          "placeholder": "5000"
+        },
+        {
+          "id": "clicks",
+          "type": "input",
+          "label": "Clicks",
+          "placeholder": "400"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "spend / clicks"
+        }
+      ],
+      "result": {
+        "title": "Your cost per click",
+        "items": [
+          {
+            "label": "Cost per click",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "CPM Calculator",
+    "category": "advertising",
+    "data": {
+      "info": "Cost per thousand impressions.",
+      "image": "/tools/cpm.svg",
+      "example": "Example: ad spend (₹) 5000, impressions 100000 gives ₹50.",
+      "fields": [
+        {
+          "id": "spend",
+          "type": "input",
+          "label": "Ad spend (₹)",
+          "placeholder": "5000"
+        },
+        {
+          "id": "impressions",
+          "type": "input",
+          "label": "Impressions",
+          "placeholder": "100000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "spend / impressions * 1000"
+        }
+      ],
+      "result": {
+        "title": "Your cpm",
+        "items": [
+          {
+            "label": "CPM",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "CPA Calculator",
+    "category": "advertising",
+    "data": {
+      "info": "Cost per acquisition: ad spend for each conversion.",
+      "image": "/tools/cpa.svg",
+      "example": "Example: ad spend (₹) 20000, conversions 80 gives ₹250.",
+      "fields": [
+        {
+          "id": "spend",
+          "type": "input",
+          "label": "Ad spend (₹)",
+          "placeholder": "20000"
+        },
+        {
+          "id": "conversions",
+          "type": "input",
+          "label": "Conversions",
+          "placeholder": "80"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "spend / conversions"
+        }
+      ],
+      "result": {
+        "title": "Your cost per acquisition",
+        "items": [
+          {
+            "label": "Cost per acquisition",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "CPL Calculator",
+    "category": "advertising",
+    "data": {
+      "info": "Cost per lead for your campaigns.",
+      "image": "/tools/cpl.svg",
+      "example": "Example: ad spend (₹) 15000, leads 60 gives ₹250.",
+      "fields": [
+        {
+          "id": "spend",
+          "type": "input",
+          "label": "Ad spend (₹)",
+          "placeholder": "15000"
+        },
+        {
+          "id": "leads",
+          "type": "input",
+          "label": "Leads",
+          "placeholder": "60"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "spend / leads"
+        }
+      ],
+      "result": {
+        "title": "Your cost per lead",
+        "items": [
+          {
+            "label": "Cost per lead",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "ROAS Calculator",
+    "category": "advertising",
+    "data": {
+      "info": "Return on ad spend: revenue earned per rupee spent on ads.",
+      "image": "/tools/roas.svg",
+      "example": "Example: ad revenue (₹) 60000, ad spend (₹) 15000 gives 4x.",
+      "fields": [
+        {
+          "id": "revenue",
+          "type": "input",
+          "label": "Ad revenue (₹)",
+          "placeholder": "60000"
+        },
+        {
+          "id": "spend",
+          "type": "input",
+          "label": "Ad spend (₹)",
+          "placeholder": "15000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "revenue / spend"
+        }
+      ],
+      "result": {
+        "title": "Your roas",
+        "items": [
+          {
+            "label": "ROAS",
+            "value": "result",
+            "suffix": "x"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Marketing ROI Calculator",
+    "category": "growth",
+    "data": {
+      "info": "Profit earned compared with what you invested.",
+      "image": "/tools/roi.svg",
+      "example": "Example: revenue (₹) 90000, total cost (₹) 60000 gives 50%.",
+      "fields": [
+        {
+          "id": "revenue",
+          "type": "input",
+          "label": "Revenue (₹)",
+          "placeholder": "90000"
+        },
+        {
+          "id": "cost",
+          "type": "input",
+          "label": "Total cost (₹)",
+          "placeholder": "60000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "(revenue - cost) / cost * 100"
+        },
+        {
+          "id": "profit",
+          "formula": "revenue - cost"
+        }
+      ],
+      "result": {
+        "title": "Your roi",
+        "items": [
+          {
+            "label": "ROI",
+            "value": "result",
+            "suffix": "%"
+          },
+          {
+            "label": "Profit",
+            "value": "profit",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Conversion Rate Calculator",
+    "category": "growth",
+    "data": {
+      "info": "The share of visitors who completed your goal.",
+      "image": "/tools/conversion.svg",
+      "example": "Example: conversions 90, visitors 3000 gives 3%.",
+      "fields": [
+        {
+          "id": "conversions",
+          "type": "input",
+          "label": "Conversions",
+          "placeholder": "90"
+        },
+        {
+          "id": "visitors",
+          "type": "input",
+          "label": "Visitors",
+          "placeholder": "3000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "conversions / visitors * 100"
+        }
+      ],
+      "result": {
+        "title": "Your conversion rate",
+        "items": [
+          {
+            "label": "Conversion rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Bounce Rate Calculator",
+    "category": "growth",
+    "data": {
+      "info": "The share of sessions that left after one page.",
+      "image": "/tools/bounce.svg",
+      "example": "Example: single-page sessions 420, total sessions 1000 gives 42%.",
+      "fields": [
+        {
+          "id": "bounces",
+          "type": "input",
+          "label": "Single-page sessions",
+          "placeholder": "420"
+        },
+        {
+          "id": "sessions",
+          "type": "input",
+          "label": "Total sessions",
+          "placeholder": "1000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "bounces / sessions * 100"
+        }
+      ],
+      "result": {
+        "title": "Your bounce rate",
+        "items": [
+          {
+            "label": "Bounce rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Engagement Rate Calculator",
+    "category": "growth",
+    "data": {
+      "info": "Interactions compared with the people you reached.",
+      "image": "/tools/engagement.svg",
+      "example": "Example: likes, comments and shares 450, reach 9000 gives 5%.",
+      "fields": [
+        {
+          "id": "engagements",
+          "type": "input",
+          "label": "Likes, comments and shares",
+          "placeholder": "450"
+        },
+        {
+          "id": "reach",
+          "type": "input",
+          "label": "Reach",
+          "placeholder": "9000"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "engagements / reach * 100"
+        }
+      ],
+      "result": {
+        "title": "Your engagement rate",
+        "items": [
+          {
+            "label": "Engagement rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "CAC Calculator",
+    "category": "growth",
+    "data": {
+      "info": "Customer acquisition cost: what it takes to win one customer.",
+      "image": "/tools/cac.svg",
+      "example": "Example: sales and marketing cost (₹) 100000, new customers 50 gives ₹2000.",
+      "fields": [
+        {
+          "id": "cost",
+          "type": "input",
+          "label": "Sales and marketing cost (₹)",
+          "placeholder": "100000"
+        },
+        {
+          "id": "customers",
+          "type": "input",
+          "label": "New customers",
+          "placeholder": "50"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "cost / customers"
+        }
+      ],
+      "result": {
+        "title": "Your acquisition cost",
+        "items": [
+          {
+            "label": "Acquisition cost",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Customer LTV Calculator",
+    "category": "growth",
+    "data": {
+      "info": "Lifetime value: revenue from one customer over the relationship.",
+      "image": "/tools/ltv.svg",
+      "example": "Example: average order value (₹) 1200, orders per year 4, years retained 3 gives ₹14400.",
+      "fields": [
+        {
+          "id": "order",
+          "type": "input",
+          "label": "Average order value (₹)",
+          "placeholder": "1200"
+        },
+        {
+          "id": "frequency",
+          "type": "input",
+          "label": "Orders per year",
+          "placeholder": "4"
+        },
+        {
+          "id": "years",
+          "type": "input",
+          "label": "Years retained",
+          "placeholder": "3"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "order * frequency * years"
+        }
+      ],
+      "result": {
+        "title": "Your lifetime value",
+        "items": [
+          {
+            "label": "Lifetime value",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Churn Rate Calculator",
+    "category": "growth",
+    "data": {
+      "info": "The share of customers you lost in a period.",
+      "image": "/tools/churn.svg",
+      "example": "Example: customers lost 25, customers at start 500 gives 5%.",
+      "fields": [
+        {
+          "id": "lost",
+          "type": "input",
+          "label": "Customers lost",
+          "placeholder": "25"
+        },
+        {
+          "id": "total",
+          "type": "input",
+          "label": "Customers at start",
+          "placeholder": "500"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "lost / total * 100"
+        }
+      ],
+      "result": {
+        "title": "Your churn rate",
+        "items": [
+          {
+            "label": "Churn rate",
+            "value": "result",
+            "suffix": "%"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "AOV Calculator",
+    "category": "growth",
+    "data": {
+      "info": "Average order value: revenue per order.",
+      "image": "/tools/aov.svg",
+      "example": "Example: revenue (₹) 250000, orders 200 gives ₹1250.",
+      "fields": [
+        {
+          "id": "revenue",
+          "type": "input",
+          "label": "Revenue (₹)",
+          "placeholder": "250000"
+        },
+        {
+          "id": "orders",
+          "type": "input",
+          "label": "Orders",
+          "placeholder": "200"
+        }
+      ],
+      "logic": [
+        {
+          "id": "result",
+          "formula": "revenue / orders"
+        }
+      ],
+      "result": {
+        "title": "Your average order value",
+        "items": [
+          {
+            "label": "Average order value",
+            "value": "result",
+            "prefix": "₹"
+          }
+        ]
+      }
+    }
+  }
+]

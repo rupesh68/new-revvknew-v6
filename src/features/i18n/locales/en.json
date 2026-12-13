@@ -1,0 +1,991 @@
+{
+  "Header": {
+    "accessibility": {
+      "mainNavigation": "Main",
+      "mobileNavigation": "Mobile",
+      "home": "Home",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "navigation": {
+      "expertise": "Expertise",
+      "methodologies": "Methodologies",
+      "verticals": "Industries",
+      "impact": "Insights",
+      "studio": "About us"
+    },
+    "buttons": {
+      "bookCall": "Let's talk"
+    },
+    "Expertise": {
+      "columns": [
+        {
+          "title": "Demand Generation",
+          "links": [
+            {
+              "label": "B2B Lead Generation",
+              "href": "#"
+            },
+            {
+              "label": "Account-Based Marketing",
+              "href": "#"
+            },
+            {
+              "label": "Content Syndication",
+              "href": "#"
+            },
+            {
+              "label": "Lead Qualification",
+              "href": "#"
+            },
+            {
+              "label": "Pipeline Acceleration",
+              "href": "#"
+            },
+            {
+              "label": "Campaign Management",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Data Intelligence",
+          "links": [
+            {
+              "label": "Account Intelligence",
+              "href": "#"
+            },
+            {
+              "label": "Intent Data",
+              "href": "#"
+            },
+            {
+              "label": "Buyer Intent Signals",
+              "href": "#"
+            },
+            {
+              "label": "B2B Contact Data",
+              "href": "#"
+            },
+            {
+              "label": "Marketing Analytics",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Marketing",
+          "links": [
+            {
+              "label": "Content Strategy",
+              "href": "#"
+            },
+            {
+              "label": "Email Marketing",
+              "href": "#"
+            },
+            {
+              "label": "Social Media Marketing",
+              "href": "#"
+            },
+            {
+              "label": "Marketing Automation",
+              "href": "#"
+            },
+            {
+              "label": "Revenue Attribution",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "AI & Growth",
+          "links": [
+            {
+              "label": "AI-Powered Marketing",
+              "href": "#"
+            },
+            {
+              "label": "Generative Engine Optimization",
+              "href": "#"
+            },
+            {
+              "label": "Lead Scoring",
+              "href": "#"
+            },
+            {
+              "label": "Buyer Journey Mapping",
+              "href": "#"
+            },
+            {
+              "label": "Marketing Intelligence",
+              "href": "#"
+            },
+            {
+              "label": "Sales Alignment",
+              "href": "#"
+            }
+          ]
+        }
+      ],
+      "buttons": {
+        "browseAllFeatures": "Explore our expertise",
+        "buildingNext": "Where B2B growth is heading",
+        "tryItOut": "Explore"
+      },
+      "media": {
+        "image": "/header/expertise-banner-1.webp",
+        "imageAlt": "",
+        "title": "Building Smarter B2B Growth Through Data, Content and AI"
+      }
+    },
+    "Impact": {
+      "resourceCenter": {
+        "image": "/header/impact-banner-1.webp",
+        "imageAlt": "",
+        "title": "Knowledge Center",
+        "description": "Explore ideas shaping modern B2B marketing",
+        "button": "Explore insights"
+      },
+      "exploreTitle": "Explore",
+      "explore": [
+        {
+          "label": "Webinars",
+          "description": "Conversations with B2B marketing experts",
+          "href": "#"
+        },
+        {
+          "label": "Blogs",
+          "description": "Ideas and insights from our team",
+          "href": "#"
+        },
+        {
+          "label": "Videos",
+          "description": "Explore marketing ideas in action",
+          "href": "#"
+        },
+        {
+          "label": "Whitepapers",
+          "description": "Discover practical industry perspectives",
+          "href": "#"
+        },
+        {
+          "label": "Resources",
+          "description": "Explore guides, research and insights",
+          "href": "#",
+          "external": true
+        }
+      ],
+      "updates": [
+        {
+          "title": "Latest Industry Insights",
+          "description": "Fresh perspectives on B2B marketing",
+          "href": "#",
+          "image": "/header/impact-banner-2.webp",
+          "imageAlt": ""
+        },
+        {
+          "title": "Marketing Perspectives",
+          "description": "Ideas shaping the future of growth",
+          "href": "#",
+          "image": "/header/impact-banner-3.webp",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "Methodologies": {
+      "columns": [
+        {
+          "title": "Intelligence",
+          "items": [
+            {
+              "key": "conversationalAnalytics",
+              "label": "Buyer intelligence",
+              "description": "Understand the people behind decisions",
+              "icon": "helpCircle",
+              "href": "#"
+            },
+            {
+              "key": "dataApps",
+              "label": "Account intelligence",
+              "description": "Build a clearer view of target accounts",
+              "icon": "gripVertical",
+              "href": "#"
+            },
+            {
+              "key": "metricsCatalog",
+              "label": "Marketing analytics",
+              "description": "Bring campaign performance into focus",
+              "icon": "chartBar",
+              "href": "#"
+            },
+            {
+              "key": "embeddedAnalytics",
+              "label": "Intent intelligence",
+              "description": "Recognize signals across buyer journeys",
+              "icon": "share",
+              "href": "#"
+            },
+            {
+              "key": "interactiveDashboards",
+              "label": "Performance insights",
+              "description": "Make sense of every campaign metric",
+              "icon": "layoutDashboard",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Growth",
+          "items": [
+            {
+              "key": "contextLayer",
+              "label": "Audience strategy",
+              "description": "Find the right buyers for your brand",
+              "icon": "stack2",
+              "href": "#"
+            },
+            {
+              "key": "analyticsAsCode",
+              "label": "Campaign strategy",
+              "description": "Build focused, insight-led campaigns",
+              "icon": "code",
+              "href": "#"
+            },
+            {
+              "key": "selfImprovingAnalytics",
+              "label": "Growth optimization",
+              "description": "Improve campaigns through ongoing insights",
+              "icon": "trendingUp",
+              "href": "#"
+            },
+            {
+              "key": "integrations",
+              "label": "Marketing channels",
+              "description": "Connect with the channels buyers use",
+              "icon": "components",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "items": [
+            {
+              "key": "changelog",
+              "label": "Latest insights",
+              "description": "Explore our newest marketing perspectives",
+              "icon": "list",
+              "href": "#"
+            },
+            {
+              "key": "tryLiveDemo",
+              "label": "Explore our work",
+              "description": "See how our approach comes together",
+              "icon": "chevronRight",
+              "href": "#"
+            }
+          ]
+        }
+      ],
+      "media": {
+        "image": "/header/methodologies-banner-1.webp",
+        "imageAlt": "banner",
+        "title": "Building Smarter B2B Growth Through Data, Content and AI",
+        "href": "#"
+      }
+    },
+    "Verticals": {
+      "productsTitle": "Industries",
+      "platformTitle": "Capabilities",
+      "products": [
+        {
+          "key": "billing",
+          "label": "Technology & SaaS",
+          "description": "Reach the decision-makers shaping technology",
+          "icon": "creditCard",
+          "href": "#"
+        },
+        {
+          "key": "collections",
+          "label": "FinTech & Finance",
+          "description": "Connect with buyers across financial services",
+          "icon": "calendarCheck",
+          "href": "#"
+        },
+        {
+          "key": "revenueRecognition",
+          "label": "Healthcare & Life Sciences",
+          "description": "Build meaningful connections across complex industries",
+          "icon": "chartBar",
+          "href": "#"
+        },
+        {
+          "key": "reporting",
+          "label": "Data & Analytics",
+          "description": "Turn audience insights into smarter decisions",
+          "icon": "fileText",
+          "href": "#"
+        },
+        {
+          "key": "payments",
+          "label": "Manufacturing & Enterprise",
+          "description": "Reach business buyers across global markets",
+          "icon": "cashBanknote",
+          "href": "#"
+        }
+      ],
+      "platform": [
+        {
+          "label": "Demand Generation",
+          "description": "Build consistent engagement with your target audience",
+          "href": "#"
+        },
+        {
+          "label": "Account Intelligence",
+          "description": "Understand accounts through meaningful data signals",
+          "href": "#"
+        },
+        {
+          "label": "Content Marketing",
+          "description": "Create relevant content for every buyer journey",
+          "href": "#"
+        },
+        {
+          "label": "AI & Marketing Intelligence",
+          "description": "Apply emerging technology to modern marketing",
+          "href": "#"
+        }
+      ],
+      "guide": {
+        "eyebrow": "Guide",
+        "title": "What is Account Intelligence?",
+        "button": "Explore insights",
+        "href": "https://example.com"
+      },
+      "cards": [
+        {
+          "title": "Latest Industry Insights",
+          "description": "Fresh perspectives on B2B marketing",
+          "image": "/header/vertical-banner-1.webp",
+          "imageAlt": "",
+          "href": "#"
+        },
+        {
+          "title": "Marketing Perspectives",
+          "description": "Ideas shaping the future of growth",
+          "image": "/header/vertical-banner-2.webp",
+          "imageAlt": "",
+          "href": "#"
+        }
+      ]
+    }
+  },
+  "Hero": {
+    "videoSrc": "/home/hero/hero.mp4",
+    "posterSrc": "/home/hero/hero-banner-2.jpg",
+    "headline": "Turn B2B intelligence into meaningful growth.",
+    "copy": "We connect data, content and campaigns to help B2B brands reach the right buyers and build stronger relationships.",
+    "primaryCta": "Let's talk",
+    "primaryCtaHref": "#contact",
+    "secondaryCta": "Explore our work",
+    "secondaryCtaHref": "#work",
+    "playVideoLabel": "Play video",
+    "pauseVideoLabel": "Pause video",
+    "stats": {
+      "bookedMeetings": {
+        "value": "3.4x",
+        "label": "Smarter audience engagement"
+      },
+      "replyRate": {
+        "value": "42%",
+        "label": "Campaign engagement rate"
+      },
+      "firstMeeting": {
+        "value": "14 days",
+        "label": "From insight to action"
+      }
+    }
+  },
+  "CtaBanner": {
+    "desktopImage": "/home/cta/cta-banner-desktop.png",
+    "mobileImage": "/home/cta/cta-banner-mobile.png",
+    "title": "Ready to create a stronger B2B growth strategy?",
+    "text": "Tell us about your marketing goals and we’ll explore how data, content and campaigns can move your brand forward.",
+    "ctaLabel": "Let's connect",
+    "ctaHref": "#contact",
+    "avatarsAriaLabel": "Team avatars",
+    "avatars": [
+      {
+        "src": "/home/cta/avatar-1.jpg",
+        "alt": "Team avatar 1"
+      },
+      {
+        "src": "/home/cta/avatar-2.jpg",
+        "alt": "Team avatar 2"
+      },
+      {
+        "src": "/home/cta/avatar-3.jpg",
+        "alt": "Team avatar 3"
+      }
+    ],
+    "stat": {
+      "value": "5.3K",
+      "label": "B2B audience connections"
+    }
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "body": "The page you are looking for may have moved, changed its address, or is temporarily unavailable.",
+    "home": "Return Home",
+    "back": "Go Back"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+
+  "Footer": {
+    "homeAriaLabel": "Go to homepage",
+    "description": "B2B marketing, data intelligence and media solutions for brands building meaningful growth.",
+    "email": "njagani@revvknew.com",
+    "headings": {
+      "social": "Follow us",
+      "askAI": "Ask AI about us",
+      "mediaProperties": "Explore our media properties"
+    },
+    "navigation": {
+      "desktop": "Footer",
+      "mobile": "Footer mobile"
+    },
+    "linkGroups": {
+      "expertise": {
+        "title": "Expertise",
+        "links": {
+          "bantLeadGen": "B2B Lead Generation",
+          "executiveAppointments": "Account-Based Marketing",
+          "sqlGeneration": "Lead Qualification",
+          "contentSyndication": "Content Syndication",
+          "emailMarketing": "Email Marketing"
+        }
+      },
+      "methodologies": {
+        "title": "Methodologies",
+        "links": {
+          "paidSocialOptimization": "Marketing Intelligence",
+          "whiteLabelReporting": "Marketing Analytics",
+          "webinarAcceleration": "Webinar Marketing",
+          "inMarketMqlConversion": "Buyer Intent Strategy",
+          "abmAccountExpansion": "ABM Account Expansion"
+        }
+      },
+      "verticals": {
+        "title": "Industries",
+        "links": {
+          "technologySaas": "Technology & SaaS",
+          "fintechFinancialServices": "FinTech & Financial Services",
+          "lifeSciencesHealthcare": "Life Sciences & Healthcare",
+          "retailConsumerGoods": "Retail & Consumer Goods",
+          "manufacturingIndustrials": "Manufacturing & Industrials"
+        }
+      },
+      "company": {
+        "title": "Company",
+        "links": {
+          "ourStudio": "About Revknew",
+          "growthScience": "B2B Growth Insights",
+          "clientSuccessStories": "Our Media Network",
+          "roiValueTools": "Marketing Resources",
+          "complianceOutcomes": "Contact & Enquiries"
+        }
+      }
+    },
+    "socialLinks": {
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "x": "X",
+      "facebook": "Facebook",
+      "youtube": "YouTube"
+    },
+    "askAiLinks": {
+      "claude": "Claude",
+      "chatgpt": "ChatGPT",
+      "gemini": "Gemini"
+    },
+    "mediaProperties": {
+      "artificialIntelligenceInTech": "Artificial Intelligence in Tech",
+      "cxoTechHub": "CXO Tech Hub",
+      "dataCenterAllianz": "Data Center Allianz",
+      "digitalTechnologi": "Digital Technologi",
+      "finTechVire": "FinTech Vire",
+      "marTechAvenue": "MarTech Avenue"
+    },
+    "cookiePolicy": "Cookie Policy",
+    "privacyPolicy": "Privacy Policy",
+    "copyright": "© {year} Revknew Media. All rights reserved."
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Privacy Policy | Revvknew",
+      "description": "How Revvknew collects, uses, shares and protects your personal information, and the choices you have."
+    },
+    "hero": {
+      "title": "Privacy Policy",
+      "subtitle": "What we collect, why we collect it, and how you stay in control of it.",
+      "updated": "Last updated: 10 December 2026"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "current": "Privacy Policy"
+    },
+    "tocTitle": "On this page",
+    "intro": "Revvknew (\"we\", \"our\", \"us\") respects your privacy. This policy explains what personal information we collect when you visit our website or use our services, how we use it, who we share it with, and the rights you have over it. By using our website or services, you agree to the practices described here.",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "title": "Information we collect",
+        "paragraphs": [
+          "We collect two kinds of information: details you give us directly, and details that are collected automatically when you use our website."
+        ],
+        "subsections": [
+          {
+            "id": "information-you-provide",
+            "title": "Information you provide",
+            "paragraphs": [
+              "You may give us personal information when you create an account, request a demo, contact us, subscribe to updates or take part in a survey. This can include:"
+            ],
+            "items": [
+              {
+                "title": "Contact details:",
+                "text": "your name, email address, phone number and company name."
+              },
+              {
+                "title": "Account and billing details:",
+                "text": "login credentials, billing address and payment information. Card details are handled by our payment provider and are not stored on our servers."
+              },
+              {
+                "title": "Messages:",
+                "text": "anything you write to us through forms, email or chat, including attachments."
+              }
+            ]
+          },
+          {
+            "id": "information-collected-automatically",
+            "title": "Information collected automatically",
+            "paragraphs": [
+              "When you browse our website, we and our service providers automatically collect technical data that does not directly identify you, such as:"
+            ],
+            "items": [
+              {
+                "title": "Device and browser data:",
+                "text": "IP address, browser type, operating system, screen size and language."
+              },
+              {
+                "title": "Usage data:",
+                "text": "pages viewed, links clicked, referring website, and the date and time of each visit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-we-use-information",
+        "title": "How we use your information",
+        "paragraphs": ["We use the information we collect to:"],
+        "items": [
+          {
+            "title": "Provide our services:",
+            "text": "set up and manage your account, deliver what you ask for and process payments."
+          },
+          {
+            "title": "Communicate with you:",
+            "text": "answer your questions, send service notices and, where you have agreed, share product updates and offers."
+          },
+          {
+            "title": "Improve Revvknew:",
+            "text": "understand how the website is used so we can fix problems and build better features."
+          },
+          {
+            "title": "Keep things safe:",
+            "text": "detect, prevent and respond to fraud, abuse and technical issues."
+          },
+          {
+            "title": "Meet legal obligations:",
+            "text": "comply with applicable laws, tax rules and lawful requests from authorities."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies and similar technologies",
+        "paragraphs": [
+          "We use cookies and similar technologies to keep the website working, remember your choices and, with your permission, measure usage and marketing campaigns. Necessary cookies are always on because the site cannot work without them. Analytics and marketing cookies are only set if you allow them.",
+          "You can change your mind at any time. Your choice is saved in your browser, so clearing your browser data will bring the banner back."
+        ],
+        "cookieButton": "Cookie settings"
+      },
+      {
+        "id": "sharing",
+        "title": "How we share your information",
+        "paragraphs": [
+          "We do not sell your personal information. We share it only in these cases:"
+        ],
+        "items": [
+          {
+            "title": "Service providers:",
+            "text": "trusted companies that help us run Revvknew, such as hosting, analytics, customer support and payment processing. They may use your data only to provide services to us."
+          },
+          {
+            "title": "Legal reasons:",
+            "text": "when the law, a court order or a valid government request requires it, or when we need to protect our rights, users or the public."
+          },
+          {
+            "title": "Business changes:",
+            "text": "if Revvknew is involved in a merger, acquisition or sale of assets, your information may be transferred. We will tell you before it becomes subject to a different privacy policy."
+          },
+          {
+            "title": "With your consent:",
+            "text": "in any other situation, we will ask you first."
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep your information",
+        "paragraphs": [
+          "We keep personal information only for as long as we need it for the purposes in this policy, including to meet legal, accounting and reporting requirements. When we no longer need it, we delete it or anonymise it. Account data is removed after you close your account, except where we must keep certain records, such as invoices, for longer under the law."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "How we protect your information",
+        "paragraphs": [
+          "We use technical and organisational safeguards to protect your information, including encryption in transit, access controls and regular security reviews. No online service can be completely secure, so we cannot guarantee absolute security. If a breach affects your personal information, we will notify you and the relevant authorities as the law requires."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Your rights and choices",
+        "paragraphs": ["Depending on where you live, you may have the right to:"],
+        "items": [
+          {
+            "title": "Access:",
+            "text": "ask for a copy of the personal information we hold about you."
+          },
+          {
+            "title": "Correct:",
+            "text": "ask us to fix information that is inaccurate or incomplete."
+          },
+          {
+            "title": "Delete:",
+            "text": "ask us to erase your information, unless we have a legal reason to keep it."
+          },
+          {
+            "title": "Withdraw consent:",
+            "text": "stop us from using your information where we rely on your consent, including unsubscribing from marketing emails at any time."
+          },
+          {
+            "title": "Complain:",
+            "text": "raise a concern with us or with your local data protection authority."
+          }
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Children's privacy",
+        "paragraphs": [
+          "Our services are not directed to children under 18, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        ]
+      },
+      {
+        "id": "international-transfers",
+        "title": "International data transfers",
+        "paragraphs": [
+          "Our service providers may process your information in countries other than your own. When we transfer data across borders, we take steps to make sure it stays protected in line with this policy and applicable law."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy from time to time. When we make an important change, we will update the date at the top of this page and, where appropriate, notify you by email or on the website. Please review this page now and then to stay informed."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "If you have questions about this policy or want to use any of your rights, get in touch and we will reply as soon as we can.",
+      "email": "privacy@revvknew.com",
+      "phone": "+91 00000 00000",
+      "phoneRaw": "+910000000000",
+      "address": "Revvknew, Pune, Maharashtra, India"
+    },
+    "help": {
+      "title": "Need help?",
+      "text": "Our team can walk you through this policy and your options.",
+      "cta": "Contact support",
+      "href": "/contact"
+    }
+  },
+  "Cookies": {
+    "meta": {
+      "title": "Cookie Policy | Revvknew",
+      "description": "Which cookies and similar technologies Revvknew uses, why we use them, and how you can control them."
+    },
+    "hero": {
+      "title": "Cookie Policy",
+      "subtitle": "What we store in your browser, why, and how to change your mind.",
+      "updated": "Last updated: 10 December 2026"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "current": "Cookie Policy"
+    },
+    "tocTitle": "On this page",
+    "intro": "This policy explains how Revvknew (\"we\", \"our\", \"us\") uses cookies and similar technologies on our website. It lists what we use, what each one does and how long it lasts, so you can decide what to allow.",
+    "related": {
+      "text": "For how we handle personal information more broadly, read our",
+      "cta": "Privacy Policy.",
+      "href": "/privacy"
+    },
+    "columns": {
+      "name": "Name",
+      "purpose": "Purpose",
+      "duration": "Duration"
+    },
+    "sections": [
+      {
+        "id": "what-are-cookies",
+        "title": "What cookies are",
+        "paragraphs": [
+          "Cookies are small text files that a website saves in your browser. They let the site remember you between pages and visits, for example your language or whether you have signed in.",
+          "We also use similar technologies, such as local storage, which keeps small pieces of data in your browser in the same way. In this policy, \"cookies\" covers both."
+        ]
+      },
+      {
+        "id": "why-we-use-cookies",
+        "title": "Why we use cookies",
+        "paragraphs": ["We use cookies to:"],
+        "items": [
+          {
+            "title": "Keep the website working:",
+            "text": "remember your language, theme and cookie choices, and keep our services secure."
+          },
+          {
+            "title": "Understand usage:",
+            "text": "see which pages are visited and how features are used, so we can improve Revvknew."
+          },
+          {
+            "title": "Measure campaigns:",
+            "text": "find out which of our marketing efforts brought you here."
+          }
+        ]
+      },
+      {
+        "id": "types-of-cookies",
+        "title": "Cookies we use",
+        "paragraphs": [
+          "We group cookies into three categories. Necessary cookies are always on. Analytics and marketing cookies are only set after you allow them."
+        ],
+        "categories": [
+          {
+            "id": "necessary-cookies",
+            "title": "Necessary",
+            "description": "Needed for the website to work. You cannot switch these off.",
+            "status": "Always on",
+            "cookies": [
+              {
+                "name": "cookie-consent",
+                "purpose": "Remembers the cookie choices you made in the banner.",
+                "duration": "Until you clear browser data"
+              },
+              {
+                "name": "NEXT_LOCALE",
+                "purpose": "Remembers the language you selected.",
+                "duration": "1 year"
+              },
+              {
+                "name": "theme",
+                "purpose": "Remembers whether you prefer light or dark mode.",
+                "duration": "Until you clear browser data"
+              }
+            ]
+          },
+          {
+            "id": "analytics-cookies",
+            "title": "Analytics",
+            "description": "Help us understand how visitors use the website. The data is aggregated.",
+            "status": "Only with your permission",
+            "cookies": [
+              {
+                "name": "_ga",
+                "purpose": "Distinguishes visitors so usage can be counted accurately.",
+                "duration": "2 years"
+              },
+              {
+                "name": "_ga_*",
+                "purpose": "Keeps session state for our analytics reports.",
+                "duration": "2 years"
+              }
+            ]
+          },
+          {
+            "id": "marketing-cookies",
+            "title": "Marketing",
+            "description": "Help us measure which campaigns brought you to Revvknew.",
+            "status": "Only with your permission",
+            "cookies": [
+              {
+                "name": "_fbp",
+                "purpose": "Attributes visits to our advertising campaigns.",
+                "duration": "3 months"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "third-party-cookies",
+        "title": "Third-party cookies",
+        "paragraphs": [
+          "Some cookies are set by companies we work with, such as our analytics and advertising providers. These companies have their own privacy policies, and we do not control how they use the data they collect. We only load their cookies after you give permission."
+        ]
+      },
+      {
+        "id": "manage-cookies",
+        "title": "How to manage cookies",
+        "paragraphs": [
+          "You can change your cookie choices at any time with the button below. Your choice applies to the browser you are using now.",
+          "You can also block or delete cookies in your browser settings. If you block necessary cookies, parts of the website may stop working, and you may be asked for your choices again on your next visit."
+        ],
+        "cookieButton": "Cookie settings"
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy when we change the cookies we use or when the law changes. When we make an important change, we will update the date at the top of this page and ask for your consent again where required."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "If you have questions about how we use cookies, email us and we will reply as soon as we can.",
+      "email": "privacy@revvknew.com"
+    },
+    "help": {
+      "title": "Change your choices",
+      "text": "You can update which cookies we use whenever you like.",
+      "button": "Cookie settings",
+      "cta": "Contact support",
+      "href": "/contact"
+    }
+  },
+  "About": {
+    "meta": {
+      "title": "About Us | Revvknew",
+      "description": "Revvknew helps B2B teams reach the right accounts through demand generation, content and our own media platforms."
+    },
+    "hero": {
+      "eyebrow": "About Revvknew",
+      "title": "We help B2B teams reach the buyers who matter.",
+      "description": "Revvknew brings demand generation, account data and industry media together, so your marketing reaches the right companies and your sales team gets conversations worth having.",
+      "primary_label": "Talk to our team",
+      "primary_href": "/contact",
+      "secondary_label": "See how we work",
+      "secondary_href": "#how-we-work",
+      "image": "/about/hero-banner.webp",
+      "image_alt": "People working together",
+      "pillars": ["Demand generation", "Lead generation", "Content syndication", "Intent data"]
+    },
+    "impact": {
+      "eyebrow": "Our impact",
+      "title_1": "We work with growing companies",
+      "title_2": "and the teams behind them",
+      "title_3": "to turn interest into pipeline.",
+      "description": "We stay close to your sales and marketing teams, from the first target list to the follow-up.",
+      "stats": [
+        { "value": "300+", "label": "Companies supported" },
+        { "value": "800+", "label": "Projects completed" },
+        { "value": "99%", "label": "Happy customers" },
+        { "value": "10+", "label": "Industry awards" }
+      ],
+      "testimonials": []
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "From target list to sales conversation",
+      "description": "Four clear steps. Scroll to see each one.",
+      "steps": [
+        {
+          "title": "Find the right accounts",
+          "body": "We agree on your ideal customer, then build an account list around industry, size, role and intent signals.",
+          "image": "/about/step-1.svg",
+          "image_alt": "A list of target accounts"
+        },
+        {
+          "title": "Reach them with useful content",
+          "body": "Email, content syndication and our media platforms put your message in front of the people who make the decision.",
+          "image": "/about/step-2.svg",
+          "image_alt": "Content being sent to several channels"
+        },
+        {
+          "title": "Qualify every lead",
+          "body": "We check each response against criteria you approve, such as budget, authority, need and timing.",
+          "image": "/about/step-3.svg",
+          "image_alt": "Leads passing through a qualification funnel"
+        },
+        {
+          "title": "Measure and improve",
+          "body": "You see what is working, and we adjust the audience, message and channels as the campaign runs.",
+          "image": "/about/step-4.svg",
+          "image_alt": "A rising performance chart"
+        }
+      ]
+    },
+    "network": {
+      "eyebrow": "Our media network",
+      "title": "Ideas and insights across industries",
+      "description": "Focused platforms covering technology, leadership and business trends.",
+      "cta": "Explore platform",
+      "platforms": [
+        {
+          "company": "CXO Tech Hub",
+          "logo": "/footer/propertylogos/cxotechhub.svg",
+          "image": "/about/shader-banner.jpg",
+          "link": "https://example.com",
+          "tags": "Technology / Business leadership",
+          "title": "Technology insights for modern leaders",
+          "subtitle": "Innovation, leadership and enterprise technology."
+        },
+        {
+          "company": "Data Center Allianz",
+          "logo": "/footer/propertylogos/datacenterallianz.svg",
+          "link": "https://example.com",
+          "tags": "Data centers / Digital infrastructure",
+          "title": "Inside the future of digital infrastructure",
+          "subtitle": "Data centers, cloud and infrastructure trends."
+        },
+        {
+          "company": "Digital Technologi",
+          "logo": "/footer/propertylogos/digitaltechnologi.svg",
+          "link": "https://example.com",
+          "tags": "Digital innovation / Emerging technology",
+          "title": "Ideas shaping digital business",
+          "subtitle": "New technology and what it means for companies."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Work with us",
+      "title": "Ready to reach your next accounts?",
+      "description": "Tell us who you want to reach. We will suggest a practical first step.",
+      "primary_label": "Start a project",
+      "primary_href": "/contact",
+      "secondary_label": "Book a call",
+      "secondary_href": "https://calendly.com/revvknew/new-meeting-1"
+    }
+  }
+}

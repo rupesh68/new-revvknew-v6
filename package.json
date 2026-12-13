@@ -1,0 +1,50 @@
+{
+  "name": "new-revvknew-v6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Revvknew portfolio website.",
+  "scripts": {
+    "dev": "rimraf .next && next dev --port 6848",
+    "build": "next build",
+    "start": "next start --port 6848",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@tabler/icons-react": "^3.57.0",
+    "better-sqlite3": "^13.2.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^18.0.10",
+    "dotted-map": "^3.1.0",
+    "gsap": "^3.15.1",
+    "mathjs": "^15.3.0",
+    "motion": "^15.0.2",
+    "next": "16.5.1",
+    "next-intl": "^4.17.2",
+    "next-themes": "^0.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-phone-number-input": "^3.4.18",
+    "react-select": "^5.10.2",
+    "slugify": "^1.6.9",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "prisma": "^7.10.1",
+    "rimraf": "^6.1.4",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
