@@ -12,6 +12,7 @@ import { Header } from '@/components/layout/header/Header';
 import { CookieConsentProvider } from '@/features/cookie/CookieConsentProvider';
 import SitePopup from '@/components/popup/SitePopup';
 import { Intercom } from '@/features/intercom/Intercom';
+import LenisScroll from '../../src/components/ui/LenisScroll';
 
 export const chillax = localFont({
   src: [
@@ -58,6 +59,7 @@ export default async function RootLayout({ children }) {
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider>
           <Providers>
+            <LenisScroll />
             <Link
               href="#main-content"
               className="sr-only z-100 rounded-md bg-primary px-4 py-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
@@ -71,7 +73,7 @@ export default async function RootLayout({ children }) {
             <Footer />
             <CookieConsentProvider />
             <SitePopup />
-             <Intercom calendlyUrl="https://calendly.com/your-team/intro" />
+            <Intercom calendlyUrl="https://calendly.com/your-team/intro" />
           </Providers>
         </NextIntlClientProvider>
       </body>

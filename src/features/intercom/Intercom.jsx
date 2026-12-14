@@ -14,7 +14,7 @@ import { Button } from '@/components/ui/Button';
 import { TALK } from '../../lib/intercom/flow';
 import Conversation from './Conversation';
 import HomeTab from './HomeTab';
- 
+
 import MessagesTab from './MessagesTab';
 import { useChat } from './useChat';
 import { Loader } from '../../components/ui/Loader';
