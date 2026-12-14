@@ -14,40 +14,40 @@ import { CookieConsentProvider } from '@/features/cookie/CookieConsentProvider';
 import SitePopup from '@/components/popup/SitePopup';
 import { Intercom } from '@/features/intercom/Intercom';
 
-// export const chillax = localFont({
-//   src: [
-//     { path: '../../public/fonts/chillax/Chillax-Extralight.woff2', weight: '200', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Extralight.woff', weight: '200', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Light.woff2', weight: '300', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Light.woff', weight: '300', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Regular.woff2', weight: '400', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Regular.woff', weight: '400', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Medium.woff2', weight: '500', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Medium.woff', weight: '500', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Semibold.woff2', weight: '600', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Semibold.woff', weight: '600', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Bold.woff2', weight: '700', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Bold.woff', weight: '700', style: 'normal' },
-//   ],
-//   variable: '--font-chillax',
-//   display: 'swap',
-// });
-const supreme = localFont({
+export const chillax = localFont({
   src: [
-    {
-      path: '../../public/fonts/supreme/Supreme-Regular.woff2',
-      weight: '400',
-      style: 'normal',
-    },
-    {
-      path: '../../public/fonts/supreme/Supreme-Regular.woff',
-      weight: '400',
-      style: 'normal',
-    },
+    { path: '../../public/fonts/chillax/Chillax-Extralight.woff2', weight: '200', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Extralight.woff', weight: '200', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Light.woff2', weight: '300', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Light.woff', weight: '300', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Regular.woff2', weight: '400', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Regular.woff', weight: '400', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Medium.woff2', weight: '500', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Medium.woff', weight: '500', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Semibold.woff2', weight: '600', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Semibold.woff', weight: '600', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Bold.woff2', weight: '700', style: 'normal' },
+    { path: '../../public/fonts/chillax/Chillax-Bold.woff', weight: '700', style: 'normal' },
   ],
-  variable: '--font-supreme',
+  variable: '--font-chillax',
   display: 'swap',
 });
+// const supreme = localFont({
+//   src: [
+//     {
+//       path: '../../public/fonts/supreme/Supreme-Regular.woff2',
+//       weight: '400',
+//       style: 'normal',
+//     },
+//     {
+//       path: '../../public/fonts/supreme/Supreme-Regular.woff',
+//       weight: '400',
+//       style: 'normal',
+//     },
+//   ],
+//   variable: '--font-supreme',
+//   display: 'swap',
+// });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -68,7 +68,7 @@ export default async function RootLayout({ children }) {
   return (
     <html
       lang={locale}
-      className={`${supreme.variable} h-full antialiased`}
+      className={`${chillax.variable} h-full antialiased`}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
     >
