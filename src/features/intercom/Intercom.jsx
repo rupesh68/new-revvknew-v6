@@ -4,14 +4,13 @@ import {
   IconChevronDown,
   IconChevronLeft,
   IconHome2,
-  IconMessageCircle,
   IconMessages,
   IconX,
 } from '@tabler/icons-react';
 import { useEffect, useState } from 'react';
 
 import { Button } from '@/components/ui/Button';
-import { TALK } from '../../lib/intercom/flow';
+import { TALK } from './flow';
 import Conversation from './Conversation';
 import HomeTab from './HomeTab';
 

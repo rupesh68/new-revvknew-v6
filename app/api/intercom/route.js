@@ -1,4 +1,4 @@
-import { advance, STEPS, textOf } from '@/lib/intercom/flow';
+import { advance, STEPS, textOf } from '../../../src/features/intercom/flow';
 import {
   findVisitor,
   readValue,
@@ -6,7 +6,7 @@ import {
   setVisitorCookie,
   toClient,
   withMessages,
-} from '@/lib/intercom/server';
+} from '../../../src/features/intercom/server';
 import { prisma } from '@/lib/prisma';
 
 const MAX_CONVERSATIONS = 30;

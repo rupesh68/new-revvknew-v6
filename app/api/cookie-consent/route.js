@@ -1,13 +1,8 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
+import { getClientIp } from '@/lib/client-ip';
 
 const ACTIONS = ['accept_all', 'reject_all', 'custom'];
-
-function getClientIp(request) {
-  const forwarded = request.headers.get('x-forwarded-for');
-  if (forwarded) return forwarded.split(',')[0].trim();
-  return request.headers.get('x-real-ip');
-}
 
 export async function POST(request) {
   let body;

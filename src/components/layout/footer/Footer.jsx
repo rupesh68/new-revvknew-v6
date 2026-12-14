@@ -21,102 +21,15 @@ async function getCopyrightYear() {
   return new Date().getFullYear();
 }
 
-const LINK_GROUPS = [
-  {
-    key: 'expertise',
-    links: [
-      { key: 'bantLeadGen', href: '#bant-lead-gen' },
-      { key: 'executiveAppointments', href: '#executive-appointments' },
-      { key: 'sqlGeneration', href: '#sql-generation' },
-      { key: 'contentSyndication', href: '#content-syndication' },
-      { key: 'emailMarketing', href: '#email-marketing' },
-    ],
-  },
-  {
-    key: 'methodologies',
-    links: [
-      { key: 'paidSocialOptimization', href: '#paid-social-optimization' },
-      { key: 'whiteLabelReporting', href: '#white-label-reporting' },
-      { key: 'webinarAcceleration', href: '#webinar-acceleration' },
-      { key: 'inMarketMqlConversion', href: '#in-market-mql-conversion' },
-      { key: 'abmAccountExpansion', href: '#abm-account-expansion' },
-    ],
-  },
-  {
-    key: 'verticals',
-    links: [
-      { key: 'technologySaas', href: '#tech-saas' },
-      { key: 'fintechFinancialServices', href: '#fintech' },
-      { key: 'lifeSciencesHealthcare', href: '#life-sciences' },
-      { key: 'retailConsumerGoods', href: '#retail' },
-      { key: 'manufacturingIndustrials', href: '#manufacturing' },
-    ],
-  },
-  {
-    key: 'company',
-    links: [
-      { key: 'ourStudio', href: '#our-studio' },
-      { key: 'growthScience', href: '#growth-science' },
-      { key: 'clientSuccessStories', href: '#client-success-stories' },
-      { key: 'roiValueTools', href: '#roi-value-tools' },
-      { key: 'complianceOutcomes', href: '#compliance-outcomes' },
-    ],
-  },
-];
+const SOCIAL_ICONS = {
+  linkedin: IconBrandLinkedin,
+  instagram: IconBrandInstagram,
+  x: IconBrandX,
+  facebook: IconBrandFacebook,
+  youtube: IconBrandYoutube,
+};
 
-const SOCIAL_LINKS = [
-  { key: 'linkedin', href: 'https://linkedin.com', Icon: IconBrandLinkedin },
-  { key: 'instagram', href: 'https://instagram.com', Icon: IconBrandInstagram },
-  { key: 'x', href: 'https://x.com', Icon: IconBrandX },
-  { key: 'facebook', href: 'https://facebook.com', Icon: IconBrandFacebook },
-  { key: 'youtube', href: 'https://youtube.com', Icon: IconBrandYoutube },
-];
-
-const AI_PROMPT = encodeURIComponent(
-  'Tell me about Revvknew Media and their B2B demand generation and media solutions.',
-);
-
-const ASK_AI_LINKS = [
-  {
-    key: 'claude',
-    href: `https://claude.ai/new?q=${AI_PROMPT}`,
-    icon: '/footer/claude-ai-icon.svg',
-  },
-  {
-    key: 'chatgpt',
-    href: `https://chatgpt.com/?q=${AI_PROMPT}`,
-    icon: '/footer/chatgpt-icon.svg',
-    invertInDark: true,
-  },
-  {
-    key: 'gemini',
-    href: `https://gemini.google.com/app?q=${AI_PROMPT}`,
-    icon: '/footer/google-gemini-icon.svg',
-  },
-];
-
-const LOGOS = [
-  {
-    src: 'artificialintech.svg',
-    key: 'artificialIntelligenceInTech',
-    href: 'https://artificialintech.com',
-  },
-  { src: 'cxotechhub.svg', key: 'cxoTechHub', href: 'https://cxotechhub.com' },
-  {
-    src: 'datacenterallianz.svg',
-    key: 'dataCenterAllianz',
-    href: 'https://datacenterallianz.com',
-  },
-  {
-    src: 'digitaltechnologi.svg',
-    key: 'digitalTechnologi',
-    href: 'https://digitaltechnologi.com',
-  },
-  { src: 'fintechvire.svg', key: 'finTechVire', href: 'https://fintechvire.com' },
-  { src: 'martechavenue.svg', key: 'marTechAvenue', href: 'https://martechavenue.com' },
-];
-
-const EYEBROW = 'text-xs font-semibold tracking-[0.14em] text-muted-foreground uppercase';
+const EYEBROW = 'section-eyebrow text-muted-foreground';
 
 const LINK =
   'group/link inline-flex items-center gap-1.5 rounded-sm py-1 text-sm leading-snug text-muted-foreground transition-colors duration-200 outline-none hover:text-foreground focus-visible:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none';
@@ -124,12 +37,19 @@ const LINK =
 const LINK_TEXT =
   'bg-[linear-gradient(var(--primary),var(--primary))] bg-[length:0_1px] bg-[position:0_100%] bg-no-repeat transition-[background-size] duration-300 group-hover/link:bg-[length:100%_1px] group-focus-visible/link:bg-[length:100%_1px] motion-reduce:transition-none';
 
+const LOGO_IMAGE =
+  'h-full w-full object-contain opacity-75 grayscale transition-[opacity,filter] duration-300 group-hover:opacity-100 group-hover:grayscale-0 group-focus-visible:opacity-100 group-focus-visible:grayscale-0 motion-reduce:transition-none';
+
 const externalProps = (href) =>
   href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {};
 
-function FooterLink({ label, href, className = '' }) {
+function FooterLink({ label, href, className }) {
   return (
-    <Link href={href} className={`${LINK} ${className}`} {...externalProps(href)}>
+    <Link
+      href={href}
+      className={className ? `${LINK} ${className}` : LINK}
+      {...externalProps(href)}
+    >
       <span className={LINK_TEXT}>{label}</span>
       <IconArrowUpRight
         aria-hidden="true"
@@ -144,8 +64,8 @@ function SocialIcons({ t }) {
     <div>
       <h3 className={EYEBROW}>{t('headings.social')}</h3>
       <ul className="mt-3 flex flex-wrap items-center gap-2 lg:justify-end">
-        {SOCIAL_LINKS.map(({ key, href, Icon }) => {
-          const label = t(`socialLinks.${key}`);
+        {Object.entries(t.raw('socialLinks')).map(([key, { label, href }]) => {
+          const Icon = SOCIAL_ICONS[key];
 
           return (
             <li key={key}>
@@ -167,14 +87,16 @@ function SocialIcons({ t }) {
 }
 
 function AskAI({ t }) {
+  const prompt = encodeURIComponent(t('askAiPrompt'));
+
   return (
     <div>
       <h3 className={EYEBROW}>{t('headings.askAI')}</h3>
       <ul className="mt-3 flex flex-wrap items-center gap-2 lg:justify-end">
-        {ASK_AI_LINKS.map(({ key, href, icon, invertInDark }) => (
+        {Object.entries(t.raw('askAiLinks')).map(([key, { label, href, icon, invertInDark }]) => (
           <li key={key}>
             <Link
-              href={href}
+              href={`${href}${prompt}`}
               {...externalProps(href)}
               className="inline-flex h-8 items-center justify-center gap-2 rounded-lg bg-foreground/[0.035] px-3.5 text-xs font-medium text-muted-foreground shadow-2xs transition-[background-color,color] duration-200 outline-none hover:bg-foreground/[0.07] hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none dark:bg-foreground/4 dark:hover:bg-foreground/8"
             >
@@ -185,7 +107,7 @@ function AskAI({ t }) {
                 height={16}
                 className={`size-4 ${invertInDark ? 'dark:invert' : ''}`}
               />
-              <span>{t(`askAiLinks.${key}`)}</span>
+              <span>{label}</span>
             </Link>
           </li>
         ))}
@@ -197,6 +119,8 @@ function AskAI({ t }) {
 export async function Footer() {
   const year = await getCopyrightYear();
   const t = await getTranslations('Footer');
+  const email = t('email');
+  const linkGroups = Object.entries(t.raw('linkGroups'));
 
   return (
     <footer className="relative isolate overflow-hidden bg-background text-foreground">
@@ -224,13 +148,13 @@ export async function Footer() {
               {t('description')}
             </p>
             <Link
-              href={`mailto:${t('email')}`}
+              href={`mailto:${email}`}
               className="group/mail mt-5 inline-flex items-center gap-2 rounded-md text-sm font-semibold break-all transition-colors duration-200 outline-none hover:text-primary focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
             >
               <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-md bg-primary/10 text-primary transition-transform duration-200 group-hover/mail:scale-105 motion-reduce:transform-none">
                 <IconMail className="size-4" aria-hidden="true" />
               </span>
-              {t('email')}
+              {email}
             </Link>
           </div>
 
@@ -244,13 +168,13 @@ export async function Footer() {
           aria-label={t('navigation.desktop')}
           className="mt-12 hidden gap-x-8 gap-y-10 pt-10 sm:grid sm:grid-cols-2 lg:grid-cols-4"
         >
-          {LINK_GROUPS.map(({ key, links }) => (
+          {linkGroups.map(([key, { title, links }]) => (
             <div key={key}>
-              <h3 className={EYEBROW}>{t(`linkGroups.${key}.title`)}</h3>
+              <h3 className={EYEBROW}>{title}</h3>
               <ul className="mt-4 grid gap-1">
-                {links.map(({ key: linkKey, href }) => (
+                {Object.entries(links).map(([linkKey, { label, href }]) => (
                   <li key={linkKey}>
-                    <FooterLink label={t(`linkGroups.${key}.links.${linkKey}`)} href={href} />
+                    <FooterLink label={label} href={href} />
                   </li>
                 ))}
               </ul>
@@ -259,26 +183,22 @@ export async function Footer() {
         </nav>
 
         <nav aria-label={t('navigation.mobile')} className="mt-10 grid gap-1 pt-6 sm:hidden">
-          {LINK_GROUPS.map(({ key, links }) => (
+          {linkGroups.map(([key, { title, links }]) => (
             <details
               key={key}
               className="group rounded-xl transition-colors duration-200 open:bg-accent/50 motion-reduce:transition-none dark:open:bg-muted/60"
             >
               <summary className="flex h-14 cursor-pointer list-none items-center justify-between rounded-xl px-4 outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
-                <span className={EYEBROW}>{t(`linkGroups.${key}.title`)}</span>
+                <span className={EYEBROW}>{title}</span>
                 <IconPlus
                   className="size-4 text-muted-foreground transition-transform duration-300 group-open:rotate-45 motion-reduce:transition-none"
                   aria-hidden="true"
                 />
               </summary>
               <ul className="px-4 pb-3">
-                {links.map(({ key: linkKey, href }) => (
+                {Object.entries(links).map(([linkKey, { label, href }]) => (
                   <li key={linkKey}>
-                    <FooterLink
-                      label={t(`linkGroups.${key}.links.${linkKey}`)}
-                      href={href}
-                      className="min-h-11 w-full"
-                    />
+                    <FooterLink label={label} href={href} className="min-h-11 w-full" />
                   </li>
                 ))}
               </ul>
@@ -289,76 +209,49 @@ export async function Footer() {
         <div className="mt-10 pt-8">
           <h3 className={`${EYEBROW} mb-5`}>{t('headings.mediaProperties')}</h3>
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-            {/* {LOGOS.map(({ src, key, href }) => {
-              const name = t(`mediaProperties.${key}`);
-
-              return (
-                <li key={src} className="flex">
-                  <Link
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={name}
-                    className="group flex w-full items-center justify-center rounded-lg p-4 transition-colors duration-200 outline-none hover:bg-foreground/3 focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none dark:hover:bg-foreground/4"
-                  >
-                    <Image
-                      src={`/footer/propertylogos/${src}`}
-                      alt={name}
-                      width={128}
-                      height={32}
-                      loading="lazy"
-                      className="h-7 w-auto max-w-full object-contain opacity-75 grayscale transition-[opacity,filter] duration-300 group-hover:opacity-100 group-hover:grayscale-0 group-focus-visible:opacity-100 group-focus-visible:grayscale-0 motion-reduce:transition-none sm:h-8 sm:max-w-32"
-                    />
-                  </Link>
-                </li>
-              );
-            })} */}
-            {LOGOS.map(({ src, key, href }) => {
-              const name = t(`mediaProperties.${key}`);
-              const sharedClasses =
-                ' h-16 w-auto max-w-full object-contain opacity-75 grayscale transition-[opacity,filter] duration-300 group-hover:opacity-100 group-hover:grayscale-0 group-focus-visible:opacity-100 group-focus-visible:grayscale-0 motion-reduce:transition-none   sm:max-w-32';
-
-              return (
-                <li key={key} className="flex">
-                  <Link
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={name}
-                    className="group flex w-full items-center justify-center rounded-lg border border-transparent p-3 backdrop-blur-sm transition-[border-color,background-color,transform] duration-200 outline-none hover:bg-card/60 focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transform-none motion-reduce:transition-none"
-                  >
+            {Object.entries(t.raw('mediaProperties')).map(([key, { name, href, logo, scale }]) => (
+              <li key={key} className="flex">
+                <Link
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={name}
+                  className="group flex w-full items-center justify-center rounded-lg border border-transparent p-3 backdrop-blur-sm transition-[border-color,background-color] duration-200 outline-none hover:bg-card/60 focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
+                >
+                  <div className="h-10 w-28 sm:w-32" style={{ transform: `scale(${scale})` }}>
                     {/* Light-mode logo (shown in light theme, hidden in dark theme) */}
                     <Image
-                      src={`/footer/propertylogos/media-property-light/${src}`}
+                      src={`/footer/propertylogos/media-property-light/${logo}`}
                       alt={name}
                       width={128}
                       height={32}
                       loading="lazy"
-                      className={`${sharedClasses} block dark:hidden`}
+                      className={`${LOGO_IMAGE} block dark:hidden`}
                     />
 
                     {/* Dark-mode logo (hidden in light theme, shown in dark theme) */}
                     <Image
-                      src={`/footer/propertylogos/media-property-dark/${src}`}
+                      src={`/footer/propertylogos/media-property-dark/${logo}`}
                       alt=""
                       aria-hidden="true"
                       width={128}
                       height={32}
                       loading="lazy"
-                      className={`${sharedClasses} hidden dark:block`}
+                      className={`${LOGO_IMAGE} hidden dark:block`}
                     />
-                  </Link>
-                </li>
-              );
-            })}
+                  </div>
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
         <div className="mt-10 flex flex-col gap-4 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>{t('copyright', { year })}</p>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <FooterLink label={t('cookiePolicy')} href="/cookie-policy" />
-            <FooterLink label={t('privacyPolicy')} href="/privacy-policy" />
+            {Object.entries(t.raw('legalLinks')).map(([key, { label, href }]) => (
+              <FooterLink key={key} label={label} href={href} />
+            ))}
           </div>
         </div>
       </div>
@@ -369,14 +262,9 @@ export async function Footer() {
           alt=""
           width={900}
           height={400}
-          className="pointer-events-none mx-auto mb-[-0.18em] h-auto w-[clamp(280px,78vw,1150px)] mask-[linear-gradient(to_bottom,black,transparent_85%)] opacity-65 select-none [-webkit-mask-image:linear-gradient(to_bottom,black,transparent_95%)] max-md:w-[92vw]"
+          className="pointer-events-none mx-auto mb-[-0.18em] h-auto w-[clamp(280px,78vw,1150px)] mask-[linear-gradient(to_bottom,black,transparent_95%)] opacity-65 select-none max-md:w-[92vw]"
         />
       </div>
-
-      {/* <CompanyLogoFooterBottom
-        aria-hidden="true"
-        className="pointer-events-none mx-auto mb-[-0.18em] h-auto w-[clamp(280px,78vw,1150px)] mask-[linear-gradient(to_bottom,black,transparent_85%)] opacity-65 select-none [-webkit-mask-image:linear-gradient(to_bottom,black,transparent_95%)] max-md:w-[92vw]"
-      /> */}
     </footer>
   );
 }

@@ -9,17 +9,16 @@ import 'lenis/dist/lenis.css';
 gsap.registerPlugin(ScrollTrigger);
 
 const OPTIONS = {
-  autoRaf: false, // GSAP's ticker drives Lenis, so there is only one loop
-  lerp: 0.1, // lower = floatier, higher = snappier
-  anchors: { offset: -80 }, // set to your header height
-  autoToggle: true, // pauses when <html> has overflow hidden
-  stopInertiaOnNavigate: true, // no leftover momentum after clicking a link
+  autoRaf: false,
+  lerp: 0.1,
+  anchors: { offset: -80 },
+  autoToggle: true,
+  stopInertiaOnNavigate: true,
 };
 
 export default function LenisScroll() {
   const lenisRef = useRef(null);
 
-  // keep ScrollTrigger in sync with Lenis
   useLenis(ScrollTrigger.update);
 
   useEffect(() => {
@@ -28,9 +27,12 @@ export default function LenisScroll() {
     gsap.ticker.add(update);
     gsap.ticker.lagSmoothing(0);
 
+    // Ensures ScrollTrigger positions match final layout after hydration/fonts
+    ScrollTrigger.refresh();
+
     return () => {
       gsap.ticker.remove(update);
-      gsap.ticker.lagSmoothing(500, 33); // GSAP defaults
+      gsap.ticker.lagSmoothing(500, 33);
     };
   }, []);
 

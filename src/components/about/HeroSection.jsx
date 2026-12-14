@@ -1,7 +1,6 @@
 import { IconArrowRight } from '@tabler/icons-react';
 import Image from 'next/image';
 import { Button } from '../ui/Button';
-import ButtonLink from '../ui/ButtonLink';
 
 export default function HeroSection({ data }) {
   return (
@@ -23,7 +22,7 @@ export default function HeroSection({ data }) {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink
+            <Button
               href={data.primary_href}
               size="lg"
               pill
@@ -32,7 +31,7 @@ export default function HeroSection({ data }) {
               iconMotion="arrow"
             >
               {data.primary_label}
-            </ButtonLink>
+            </Button>
             <Button as="a" href={data.secondary_href} variant="white" size="lg" pill>
               {data.secondary_label}
             </Button>

@@ -2,12 +2,12 @@ import { IconArrowUpRight, IconChevronDown, IconChevronRight } from '@tabler/ico
 import { getMessages } from 'next-intl/server';
 
 import { Link } from '@/features/i18n/navigation';
-import ButtonLink from '../ui/ButtonLink';
 import CookieSettingsButton from './CookieSettingsButton';
 import LegalContact from './LegalContact';
 import { Bullets, CookieTable, Paragraphs } from './LegalContent';
 import TableOfContents from './TableOfContents';
 import LegalHero from './LegalHero';
+import { Button } from '../ui/Button';
 
 const heading = 'mb-5 text-[clamp(1.4rem,2.2vw,1.75rem)] font-medium tracking-tight';
 
@@ -151,7 +151,8 @@ export default async function LegalPage({ namespace, variant }) {
                 <p className="text-sm font-medium text-accent-foreground">{help.title}</p>
                 <p className="text-xs leading-relaxed">{help.text}</p>
                 {help.button && <CookieSettingsButton>{help.button}</CookieSettingsButton>}
-                <ButtonLink
+                
+                <Button
                   href={help.href}
                   variant="link"
                   size="sm"
@@ -159,7 +160,7 @@ export default async function LegalPage({ namespace, variant }) {
                   iconMotion="external"
                 >
                   {help.cta}
-                </ButtonLink>
+                </Button>
               </div>
             </TableOfContents>
           </aside>

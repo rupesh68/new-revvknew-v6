@@ -383,6 +383,647 @@
       ]
     }
   },
+  "CtaBanner": {
+    "desktopImage": "/home/cta/cta-banner-desktop.png",
+    "mobileImage": "/home/cta/cta-banner-mobile.png",
+    "title": "Ready to create a stronger B2B growth strategy?",
+    "text": "Tell us about your marketing goals and we’ll explore how data, content and campaigns can move your brand forward.",
+    "ctaLabel": "Let's connect",
+    "ctaHref": "#contact",
+    "avatarsAriaLabel": "Team avatars",
+    "avatars": [
+      {
+        "src": "/home/cta/avatar-1.jpg",
+        "alt": "Team avatar 1"
+      },
+      {
+        "src": "/home/cta/avatar-2.jpg",
+        "alt": "Team avatar 2"
+      },
+      {
+        "src": "/home/cta/avatar-3.jpg",
+        "alt": "Team avatar 3"
+      }
+    ],
+    "stat": {
+      "value": "5.3K",
+      "label": "B2B audience connections"
+    }
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "body": "The page you are looking for may have moved, changed its address, or is temporarily unavailable.",
+    "home": "Return Home",
+    "back": "Go Back"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "cookie-consent": {
+    "title": "We use cookies",
+    "description": "Necessary cookies keep the site working. With your permission we also use a few for analytics and to measure campaigns.",
+    "privacy": "Privacy policy",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
+    "save": "Save choices",
+    "manage": "Manage",
+    "alwaysOn": "Always on",
+    "categories": {
+      "necessary": {
+        "name": "Necessary",
+        "description": "Sign-in, security, and remembering this choice."
+      },
+      "analytics": {
+        "name": "Analytics",
+        "description": "Page views and feature usage, aggregated."
+      },
+      "marketing": {
+        "name": "Marketing",
+        "description": "Attribution for the campaigns that brought you here."
+      }
+    }
+  },
+  "Footer": {
+    "homeAriaLabel": "Go to homepage",
+    "description": "B2B marketing, data intelligence and media solutions for brands building meaningful growth.",
+    "email": "njagani@revvknew.com",
+    "headings": {
+      "social": "Follow us",
+      "askAI": "Ask AI about us",
+      "mediaProperties": "Explore our media properties"
+    },
+    "navigation": {
+      "desktop": "Footer",
+      "mobile": "Footer mobile"
+    },
+    "linkGroups": {
+      "expertise": {
+        "title": "Expertise",
+        "links": {
+          "bantLeadGen": {
+            "label": "B2B Lead Generation",
+            "href": "#bant-lead-gen"
+          },
+          "executiveAppointments": {
+            "label": "Account-Based Marketing",
+            "href": "#executive-appointments"
+          },
+          "sqlGeneration": {
+            "label": "Lead Qualification",
+            "href": "#sql-generation"
+          },
+          "contentSyndication": {
+            "label": "Content Syndication",
+            "href": "#content-syndication"
+          },
+          "emailMarketing": {
+            "label": "Email Marketing",
+            "href": "#email-marketing"
+          }
+        }
+      },
+      "methodologies": {
+        "title": "Methodologies",
+        "links": {
+          "paidSocialOptimization": {
+            "label": "Marketing Intelligence",
+            "href": "#paid-social-optimization"
+          },
+          "whiteLabelReporting": {
+            "label": "Marketing Analytics",
+            "href": "#white-label-reporting"
+          },
+          "webinarAcceleration": {
+            "label": "Webinar Marketing",
+            "href": "#webinar-acceleration"
+          },
+          "inMarketMqlConversion": {
+            "label": "Buyer Intent Strategy",
+            "href": "#in-market-mql-conversion"
+          },
+          "abmAccountExpansion": {
+            "label": "ABM Account Expansion",
+            "href": "#abm-account-expansion"
+          }
+        }
+      },
+      "verticals": {
+        "title": "Industries",
+        "links": {
+          "technologySaas": {
+            "label": "Technology & SaaS",
+            "href": "#tech-saas"
+          },
+          "fintechFinancialServices": {
+            "label": "FinTech & Financial Services",
+            "href": "#fintech"
+          },
+          "lifeSciencesHealthcare": {
+            "label": "Life Sciences & Healthcare",
+            "href": "#life-sciences"
+          },
+          "retailConsumerGoods": {
+            "label": "Retail & Consumer Goods",
+            "href": "#retail"
+          },
+          "manufacturingIndustrials": {
+            "label": "Manufacturing & Industrials",
+            "href": "#manufacturing"
+          }
+        }
+      },
+      "company": {
+        "title": "Company",
+        "links": {
+          "ourStudio": {
+            "label": "About Revknew",
+            "href": "#our-studio"
+          },
+          "growthScience": {
+            "label": "B2B Growth Insights",
+            "href": "#growth-science"
+          },
+          "clientSuccessStories": {
+            "label": "Our Media Network",
+            "href": "#client-success-stories"
+          },
+          "roiValueTools": {
+            "label": "Marketing Resources",
+            "href": "#roi-value-tools"
+          },
+          "complianceOutcomes": {
+            "label": "Contact & Enquiries",
+            "href": "#compliance-outcomes"
+          }
+        }
+      }
+    },
+    "socialLinks": {
+      "linkedin": {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com"
+      },
+      "instagram": {
+        "label": "Instagram",
+        "href": "https://instagram.com"
+      },
+      "x": {
+        "label": "X",
+        "href": "https://x.com"
+      },
+      "facebook": {
+        "label": "Facebook",
+        "href": "https://facebook.com"
+      },
+      "youtube": {
+        "label": "YouTube",
+        "href": "https://youtube.com"
+      }
+    },
+    "askAiPrompt": "Tell me about Revvknew Media and their B2B demand generation and media solutions.",
+    "askAiLinks": {
+      "claude": {
+        "label": "Claude",
+        "href": "https://claude.ai/new?q=",
+        "icon": "/footer/claude-ai-icon.svg",
+        "invertInDark": false
+      },
+      "chatgpt": {
+        "label": "ChatGPT",
+        "href": "https://chatgpt.com/?q=",
+        "icon": "/footer/chatgpt-icon.svg",
+        "invertInDark": true
+      },
+      "gemini": {
+        "label": "Gemini",
+        "href": "https://gemini.google.com/app?q=",
+        "icon": "/footer/google-gemini-icon.svg",
+        "invertInDark": false
+      }
+    },
+    "mediaProperties": {
+      "artificialIntelligenceInTech": {
+        "name": "Artificial Intelligence in Tech",
+        "href": "https://artificialintech.com",
+        "logo": "artificialintech.svg",
+        "scale": 1.5
+      },
+      "cxoTechHub": {
+        "name": "CXO Tech Hub",
+        "href": "https://cxotechhub.com",
+        "logo": "cxotechhub.svg",
+        "scale": 1
+      },
+      "dataCenterAllianz": {
+        "name": "Data Center Allianz",
+        "href": "https://datacenterallianz.com",
+        "logo": "datacenterallianz.svg",
+        "scale": 1
+      },
+      "digitalTechnologi": {
+        "name": "Digital Technologi",
+        "href": "https://digitaltechnologi.com",
+        "logo": "digitaltechnologi.svg",
+        "scale": 1.25
+      },
+      "finTechVire": {
+        "name": "FinTech Vire",
+        "href": "https://fintechvire.com",
+        "logo": "fintechvire.svg",
+        "scale": 0.75
+      },
+      "marTechAvenue": {
+        "name": "MarTech Avenue",
+        "href": "https://martechavenue.com",
+        "logo": "martechavenue.svg",
+        "scale": 1
+      }
+    },
+    "legalLinks": {
+      "cookiePolicy": {
+        "label": "Cookie Policy",
+        "href": "/cookie-policy"
+      },
+      "privacyPolicy": {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      }
+    },
+    "copyright": "© {year} Revknew Media. All rights reserved."
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Privacy Policy | Revvknew",
+      "description": "How Revvknew collects, uses, shares and protects your personal information, and the choices you have."
+    },
+    "hero": {
+      "title": "Privacy Policy",
+      "subtitle": "What we collect, why we collect it, and how you stay in control of it.",
+      "updated": "Last updated: 10 December 2026"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "current": "Privacy Policy"
+    },
+    "tocTitle": "On this page",
+    "intro": "Revvknew (\"we\", \"our\", \"us\") respects your privacy. This policy explains what personal information we collect when you visit our website or use our services, how we use it, who we share it with, and the rights you have over it. By using our website or services, you agree to the practices described here.",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "title": "Information we collect",
+        "paragraphs": [
+          "We collect two kinds of information: details you give us directly, and details that are collected automatically when you use our website."
+        ],
+        "subsections": [
+          {
+            "id": "information-you-provide",
+            "title": "Information you provide",
+            "paragraphs": [
+              "You may give us personal information when you create an account, request a demo, contact us, subscribe to updates or take part in a survey. This can include:"
+            ],
+            "items": [
+              {
+                "title": "Contact details:",
+                "text": "your name, email address, phone number and company name."
+              },
+              {
+                "title": "Account and billing details:",
+                "text": "login credentials, billing address and payment information. Card details are handled by our payment provider and are not stored on our servers."
+              },
+              {
+                "title": "Messages:",
+                "text": "anything you write to us through forms, email or chat, including attachments."
+              }
+            ]
+          },
+          {
+            "id": "information-collected-automatically",
+            "title": "Information collected automatically",
+            "paragraphs": [
+              "When you browse our website, we and our service providers automatically collect technical data that does not directly identify you, such as:"
+            ],
+            "items": [
+              {
+                "title": "Device and browser data:",
+                "text": "IP address, browser type, operating system, screen size and language."
+              },
+              {
+                "title": "Usage data:",
+                "text": "pages viewed, links clicked, referring website, and the date and time of each visit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-we-use-information",
+        "title": "How we use your information",
+        "paragraphs": ["We use the information we collect to:"],
+        "items": [
+          {
+            "title": "Provide our services:",
+            "text": "set up and manage your account, deliver what you ask for and process payments."
+          },
+          {
+            "title": "Communicate with you:",
+            "text": "answer your questions, send service notices and, where you have agreed, share product updates and offers."
+          },
+          {
+            "title": "Improve Revvknew:",
+            "text": "understand how the website is used so we can fix problems and build better features."
+          },
+          {
+            "title": "Keep things safe:",
+            "text": "detect, prevent and respond to fraud, abuse and technical issues."
+          },
+          {
+            "title": "Meet legal obligations:",
+            "text": "comply with applicable laws, tax rules and lawful requests from authorities."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies and similar technologies",
+        "paragraphs": [
+          "We use cookies and similar technologies to keep the website working, remember your choices and, with your permission, measure usage and marketing campaigns. Necessary cookies are always on because the site cannot work without them. Analytics and marketing cookies are only set if you allow them.",
+          "You can change your mind at any time. Your choice is saved in your browser, so clearing your browser data will bring the banner back."
+        ],
+        "cookieButton": "Cookie settings"
+      },
+      {
+        "id": "sharing",
+        "title": "How we share your information",
+        "paragraphs": [
+          "We do not sell your personal information. We share it only in these cases:"
+        ],
+        "items": [
+          {
+            "title": "Service providers:",
+            "text": "trusted companies that help us run Revvknew, such as hosting, analytics, customer support and payment processing. They may use your data only to provide services to us."
+          },
+          {
+            "title": "Legal reasons:",
+            "text": "when the law, a court order or a valid government request requires it, or when we need to protect our rights, users or the public."
+          },
+          {
+            "title": "Business changes:",
+            "text": "if Revvknew is involved in a merger, acquisition or sale of assets, your information may be transferred. We will tell you before it becomes subject to a different privacy policy."
+          },
+          {
+            "title": "With your consent:",
+            "text": "in any other situation, we will ask you first."
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep your information",
+        "paragraphs": [
+          "We keep personal information only for as long as we need it for the purposes in this policy, including to meet legal, accounting and reporting requirements. When we no longer need it, we delete it or anonymise it. Account data is removed after you close your account, except where we must keep certain records, such as invoices, for longer under the law."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "How we protect your information",
+        "paragraphs": [
+          "We use technical and organisational safeguards to protect your information, including encryption in transit, access controls and regular security reviews. No online service can be completely secure, so we cannot guarantee absolute security. If a breach affects your personal information, we will notify you and the relevant authorities as the law requires."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Your rights and choices",
+        "paragraphs": ["Depending on where you live, you may have the right to:"],
+        "items": [
+          {
+            "title": "Access:",
+            "text": "ask for a copy of the personal information we hold about you."
+          },
+          {
+            "title": "Correct:",
+            "text": "ask us to fix information that is inaccurate or incomplete."
+          },
+          {
+            "title": "Delete:",
+            "text": "ask us to erase your information, unless we have a legal reason to keep it."
+          },
+          {
+            "title": "Withdraw consent:",
+            "text": "stop us from using your information where we rely on your consent, including unsubscribing from marketing emails at any time."
+          },
+          {
+            "title": "Complain:",
+            "text": "raise a concern with us or with your local data protection authority."
+          }
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Children's privacy",
+        "paragraphs": [
+          "Our services are not directed to children under 18, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        ]
+      },
+      {
+        "id": "international-transfers",
+        "title": "International data transfers",
+        "paragraphs": [
+          "Our service providers may process your information in countries other than your own. When we transfer data across borders, we take steps to make sure it stays protected in line with this policy and applicable law."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy from time to time. When we make an important change, we will update the date at the top of this page and, where appropriate, notify you by email or on the website. Please review this page now and then to stay informed."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "If you have questions about this policy or want to use any of your rights, get in touch and we will reply as soon as we can.",
+      "email": "privacy@revvknew.com",
+      "phone": "+91 00000 00000",
+      "phoneRaw": "+910000000000",
+      "address": "Revvknew, Pune, Maharashtra, India"
+    },
+    "help": {
+      "title": "Need help?",
+      "text": "Our team can walk you through this policy and your options.",
+      "cta": "Contact support",
+      "href": "/contact-us"
+    }
+  },
+  "Cookies": {
+    "meta": {
+      "title": "Cookie Policy | Revvknew",
+      "description": "Which cookies and similar technologies Revvknew uses, why we use them, and how you can control them."
+    },
+    "hero": {
+      "title": "Cookie Policy",
+      "subtitle": "What we store in your browser, why, and how to change your mind.",
+      "updated": "Last updated: 10 December 2026"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "current": "Cookie Policy"
+    },
+    "tocTitle": "On this page",
+    "intro": "This policy explains how Revvknew (\"we\", \"our\", \"us\") uses cookies and similar technologies on our website. It lists what we use, what each one does and how long it lasts, so you can decide what to allow.",
+    "related": {
+      "text": "For how we handle personal information more broadly, read our",
+      "cta": "Privacy Policy.",
+      "href": "/privacy-policy"
+    },
+    "columns": {
+      "name": "Name",
+      "purpose": "Purpose",
+      "duration": "Duration"
+    },
+    "sections": [
+      {
+        "id": "what-are-cookies",
+        "title": "What cookies are",
+        "paragraphs": [
+          "Cookies are small text files that a website saves in your browser. They let the site remember you between pages and visits, for example your language or whether you have signed in.",
+          "We also use similar technologies, such as local storage, which keeps small pieces of data in your browser in the same way. In this policy, \"cookies\" covers both."
+        ]
+      },
+      {
+        "id": "why-we-use-cookies",
+        "title": "Why we use cookies",
+        "paragraphs": ["We use cookies to:"],
+        "items": [
+          {
+            "title": "Keep the website working:",
+            "text": "remember your language, theme and cookie choices, and keep our services secure."
+          },
+          {
+            "title": "Understand usage:",
+            "text": "see which pages are visited and how features are used, so we can improve Revvknew."
+          },
+          {
+            "title": "Measure campaigns:",
+            "text": "find out which of our marketing efforts brought you here."
+          }
+        ]
+      },
+      {
+        "id": "types-of-cookies",
+        "title": "Cookies we use",
+        "paragraphs": [
+          "We group cookies into three categories. Necessary cookies are always on. Analytics and marketing cookies are only set after you allow them."
+        ],
+        "categories": [
+          {
+            "id": "necessary-cookies",
+            "title": "Necessary",
+            "description": "Needed for the website to work. You cannot switch these off.",
+            "status": "Always on",
+            "cookies": [
+              {
+                "name": "cookie-consent",
+                "purpose": "Remembers the cookie choices you made in the banner.",
+                "duration": "Until you clear browser data"
+              },
+              {
+                "name": "NEXT_LOCALE",
+                "purpose": "Remembers the language you selected.",
+                "duration": "1 year"
+              },
+              {
+                "name": "theme",
+                "purpose": "Remembers whether you prefer light or dark mode.",
+                "duration": "Until you clear browser data"
+              }
+            ]
+          },
+          {
+            "id": "analytics-cookies",
+            "title": "Analytics",
+            "description": "Help us understand how visitors use the website. The data is aggregated.",
+            "status": "Only with your permission",
+            "cookies": [
+              {
+                "name": "_ga",
+                "purpose": "Distinguishes visitors so usage can be counted accurately.",
+                "duration": "2 years"
+              },
+              {
+                "name": "_ga_*",
+                "purpose": "Keeps session state for our analytics reports.",
+                "duration": "2 years"
+              }
+            ]
+          },
+          {
+            "id": "marketing-cookies",
+            "title": "Marketing",
+            "description": "Help us measure which campaigns brought you to Revvknew.",
+            "status": "Only with your permission",
+            "cookies": [
+              {
+                "name": "_fbp",
+                "purpose": "Attributes visits to our advertising campaigns.",
+                "duration": "3 months"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "third-party-cookies",
+        "title": "Third-party cookies",
+        "paragraphs": [
+          "Some cookies are set by companies we work with, such as our analytics and advertising providers. These companies have their own privacy policies, and we do not control how they use the data they collect. We only load their cookies after you give permission."
+        ]
+      },
+      {
+        "id": "manage-cookies",
+        "title": "How to manage cookies",
+        "paragraphs": [
+          "You can change your cookie choices at any time with the button below. Your choice applies to the browser you are using now.",
+          "You can also block or delete cookies in your browser settings. If you block necessary cookies, parts of the website may stop working, and you may be asked for your choices again on your next visit."
+        ],
+        "cookieButton": "Cookie settings"
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy when we change the cookies we use or when the law changes. When we make an important change, we will update the date at the top of this page and ask for your consent again where required."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "If you have questions about how we use cookies, email us and we will reply as soon as we can.",
+      "email": "privacy@revvknew.com"
+    },
+    "help": {
+      "title": "Change your choices",
+      "text": "You can update which cookies we use whenever you like.",
+      "button": "Cookie settings",
+      "cta": "Contact support",
+      "href": "/contact"
+    }
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
   "Hero": {
     "videoSrc": "/home/hero/hero.mp4",
     "posterSrc": "/home/hero/hero-banner.png",
@@ -926,481 +1567,9 @@
       ]
     }
   },
-  "CtaBanner": {
-    "desktopImage": "/home/cta/cta-banner-desktop.png",
-    "mobileImage": "/home/cta/cta-banner-mobile.png",
-    "title": "Ready to create a stronger B2B growth strategy?",
-    "text": "Tell us about your marketing goals and we’ll explore how data, content and campaigns can move your brand forward.",
-    "ctaLabel": "Let's connect",
-    "ctaHref": "#contact",
-    "avatarsAriaLabel": "Team avatars",
-    "avatars": [
-      {
-        "src": "/home/cta/avatar-1.jpg",
-        "alt": "Team avatar 1"
-      },
-      {
-        "src": "/home/cta/avatar-2.jpg",
-        "alt": "Team avatar 2"
-      },
-      {
-        "src": "/home/cta/avatar-3.jpg",
-        "alt": "Team avatar 3"
-      }
-    ],
-    "stat": {
-      "value": "5.3K",
-      "label": "B2B audience connections"
-    }
-  },
-  "NotFound": {
-    "code": "404",
-    "title": "Page Not Found",
-    "body": "The page you are looking for may have moved, changed its address, or is temporarily unavailable.",
-    "home": "Return Home",
-    "back": "Go Back"
-  },
-  "Error": {
-    "title": "Something went wrong",
-    "description": "An unexpected error occurred. Please try again.",
-    "retry": "Try again"
-  },
-  "Footer": {
-    "homeAriaLabel": "Go to homepage",
-    "description": "B2B marketing, data intelligence and media solutions for brands building meaningful growth.",
-    "email": "njagani@revvknew.com",
-    "headings": {
-      "social": "Follow us",
-      "askAI": "Ask AI about us",
-      "mediaProperties": "Explore our media properties"
-    },
-    "navigation": {
-      "desktop": "Footer",
-      "mobile": "Footer mobile"
-    },
-    "linkGroups": {
-      "expertise": {
-        "title": "Expertise",
-        "links": {
-          "bantLeadGen": "B2B Lead Generation",
-          "executiveAppointments": "Account-Based Marketing",
-          "sqlGeneration": "Lead Qualification",
-          "contentSyndication": "Content Syndication",
-          "emailMarketing": "Email Marketing"
-        }
-      },
-      "methodologies": {
-        "title": "Methodologies",
-        "links": {
-          "paidSocialOptimization": "Marketing Intelligence",
-          "whiteLabelReporting": "Marketing Analytics",
-          "webinarAcceleration": "Webinar Marketing",
-          "inMarketMqlConversion": "Buyer Intent Strategy",
-          "abmAccountExpansion": "ABM Account Expansion"
-        }
-      },
-      "verticals": {
-        "title": "Industries",
-        "links": {
-          "technologySaas": "Technology & SaaS",
-          "fintechFinancialServices": "FinTech & Financial Services",
-          "lifeSciencesHealthcare": "Life Sciences & Healthcare",
-          "retailConsumerGoods": "Retail & Consumer Goods",
-          "manufacturingIndustrials": "Manufacturing & Industrials"
-        }
-      },
-      "company": {
-        "title": "Company",
-        "links": {
-          "ourStudio": "About Revknew",
-          "growthScience": "B2B Growth Insights",
-          "clientSuccessStories": "Our Media Network",
-          "roiValueTools": "Marketing Resources",
-          "complianceOutcomes": "Contact & Enquiries"
-        }
-      }
-    },
-    "socialLinks": {
-      "linkedin": "LinkedIn",
-      "instagram": "Instagram",
-      "x": "X",
-      "facebook": "Facebook",
-      "youtube": "YouTube"
-    },
-    "askAiLinks": {
-      "claude": "Claude",
-      "chatgpt": "ChatGPT",
-      "gemini": "Gemini"
-    },
-    "mediaProperties": {
-      "artificialIntelligenceInTech": "Artificial Intelligence in Tech",
-      "cxoTechHub": "CXO Tech Hub",
-      "dataCenterAllianz": "Data Center Allianz",
-      "digitalTechnologi": "Digital Technologi",
-      "finTechVire": "FinTech Vire",
-      "marTechAvenue": "MarTech Avenue"
-    },
-    "cookiePolicy": "Cookie Policy",
-    "privacyPolicy": "Privacy Policy",
-    "copyright": "© {year} Revknew Media. All rights reserved."
-  },
-  "Privacy": {
-    "meta": {
-      "title": "Privacy Policy | Revvknew",
-      "description": "How Revvknew collects, uses, shares and protects your personal information, and the choices you have."
-    },
-    "hero": {
-      "title": "Privacy Policy",
-      "subtitle": "What we collect, why we collect it, and how you stay in control of it.",
-      "updated": "Last updated: 10 December 2026"
-    },
-    "breadcrumb": {
-      "home": "Home",
-      "current": "Privacy Policy"
-    },
-    "tocTitle": "On this page",
-    "intro": "Revvknew (\"we\", \"our\", \"us\") respects your privacy. This policy explains what personal information we collect when you visit our website or use our services, how we use it, who we share it with, and the rights you have over it. By using our website or services, you agree to the practices described here.",
-    "sections": [
-      {
-        "id": "information-we-collect",
-        "title": "Information we collect",
-        "paragraphs": [
-          "We collect two kinds of information: details you give us directly, and details that are collected automatically when you use our website."
-        ],
-        "subsections": [
-          {
-            "id": "information-you-provide",
-            "title": "Information you provide",
-            "paragraphs": [
-              "You may give us personal information when you create an account, request a demo, contact us, subscribe to updates or take part in a survey. This can include:"
-            ],
-            "items": [
-              {
-                "title": "Contact details:",
-                "text": "your name, email address, phone number and company name."
-              },
-              {
-                "title": "Account and billing details:",
-                "text": "login credentials, billing address and payment information. Card details are handled by our payment provider and are not stored on our servers."
-              },
-              {
-                "title": "Messages:",
-                "text": "anything you write to us through forms, email or chat, including attachments."
-              }
-            ]
-          },
-          {
-            "id": "information-collected-automatically",
-            "title": "Information collected automatically",
-            "paragraphs": [
-              "When you browse our website, we and our service providers automatically collect technical data that does not directly identify you, such as:"
-            ],
-            "items": [
-              {
-                "title": "Device and browser data:",
-                "text": "IP address, browser type, operating system, screen size and language."
-              },
-              {
-                "title": "Usage data:",
-                "text": "pages viewed, links clicked, referring website, and the date and time of each visit."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "how-we-use-information",
-        "title": "How we use your information",
-        "paragraphs": ["We use the information we collect to:"],
-        "items": [
-          {
-            "title": "Provide our services:",
-            "text": "set up and manage your account, deliver what you ask for and process payments."
-          },
-          {
-            "title": "Communicate with you:",
-            "text": "answer your questions, send service notices and, where you have agreed, share product updates and offers."
-          },
-          {
-            "title": "Improve Revvknew:",
-            "text": "understand how the website is used so we can fix problems and build better features."
-          },
-          {
-            "title": "Keep things safe:",
-            "text": "detect, prevent and respond to fraud, abuse and technical issues."
-          },
-          {
-            "title": "Meet legal obligations:",
-            "text": "comply with applicable laws, tax rules and lawful requests from authorities."
-          }
-        ]
-      },
-      {
-        "id": "cookies",
-        "title": "Cookies and similar technologies",
-        "paragraphs": [
-          "We use cookies and similar technologies to keep the website working, remember your choices and, with your permission, measure usage and marketing campaigns. Necessary cookies are always on because the site cannot work without them. Analytics and marketing cookies are only set if you allow them.",
-          "You can change your mind at any time. Your choice is saved in your browser, so clearing your browser data will bring the banner back."
-        ],
-        "cookieButton": "Cookie settings"
-      },
-      {
-        "id": "sharing",
-        "title": "How we share your information",
-        "paragraphs": [
-          "We do not sell your personal information. We share it only in these cases:"
-        ],
-        "items": [
-          {
-            "title": "Service providers:",
-            "text": "trusted companies that help us run Revvknew, such as hosting, analytics, customer support and payment processing. They may use your data only to provide services to us."
-          },
-          {
-            "title": "Legal reasons:",
-            "text": "when the law, a court order or a valid government request requires it, or when we need to protect our rights, users or the public."
-          },
-          {
-            "title": "Business changes:",
-            "text": "if Revvknew is involved in a merger, acquisition or sale of assets, your information may be transferred. We will tell you before it becomes subject to a different privacy policy."
-          },
-          {
-            "title": "With your consent:",
-            "text": "in any other situation, we will ask you first."
-          }
-        ]
-      },
-      {
-        "id": "retention",
-        "title": "How long we keep your information",
-        "paragraphs": [
-          "We keep personal information only for as long as we need it for the purposes in this policy, including to meet legal, accounting and reporting requirements. When we no longer need it, we delete it or anonymise it. Account data is removed after you close your account, except where we must keep certain records, such as invoices, for longer under the law."
-        ]
-      },
-      {
-        "id": "security",
-        "title": "How we protect your information",
-        "paragraphs": [
-          "We use technical and organisational safeguards to protect your information, including encryption in transit, access controls and regular security reviews. No online service can be completely secure, so we cannot guarantee absolute security. If a breach affects your personal information, we will notify you and the relevant authorities as the law requires."
-        ]
-      },
-      {
-        "id": "your-rights",
-        "title": "Your rights and choices",
-        "paragraphs": ["Depending on where you live, you may have the right to:"],
-        "items": [
-          {
-            "title": "Access:",
-            "text": "ask for a copy of the personal information we hold about you."
-          },
-          {
-            "title": "Correct:",
-            "text": "ask us to fix information that is inaccurate or incomplete."
-          },
-          {
-            "title": "Delete:",
-            "text": "ask us to erase your information, unless we have a legal reason to keep it."
-          },
-          {
-            "title": "Withdraw consent:",
-            "text": "stop us from using your information where we rely on your consent, including unsubscribing from marketing emails at any time."
-          },
-          {
-            "title": "Complain:",
-            "text": "raise a concern with us or with your local data protection authority."
-          }
-        ]
-      },
-      {
-        "id": "children",
-        "title": "Children's privacy",
-        "paragraphs": [
-          "Our services are not directed to children under 18, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
-        ]
-      },
-      {
-        "id": "international-transfers",
-        "title": "International data transfers",
-        "paragraphs": [
-          "Our service providers may process your information in countries other than your own. When we transfer data across borders, we take steps to make sure it stays protected in line with this policy and applicable law."
-        ]
-      },
-      {
-        "id": "changes",
-        "title": "Changes to this policy",
-        "paragraphs": [
-          "We may update this policy from time to time. When we make an important change, we will update the date at the top of this page and, where appropriate, notify you by email or on the website. Please review this page now and then to stay informed."
-        ]
-      }
-    ],
-    "contact": {
-      "title": "Contact us",
-      "text": "If you have questions about this policy or want to use any of your rights, get in touch and we will reply as soon as we can.",
-      "email": "privacy@revvknew.com",
-      "phone": "+91 00000 00000",
-      "phoneRaw": "+910000000000",
-      "address": "Revvknew, Pune, Maharashtra, India"
-    },
-    "help": {
-      "title": "Need help?",
-      "text": "Our team can walk you through this policy and your options.",
-      "cta": "Contact support",
-      "href": "/contact-us"
-    }
-  },
-  "Cookies": {
-    "meta": {
-      "title": "Cookie Policy | Revvknew",
-      "description": "Which cookies and similar technologies Revvknew uses, why we use them, and how you can control them."
-    },
-    "hero": {
-      "title": "Cookie Policy",
-      "subtitle": "What we store in your browser, why, and how to change your mind.",
-      "updated": "Last updated: 10 December 2026"
-    },
-    "breadcrumb": {
-      "home": "Home",
-      "current": "Cookie Policy"
-    },
-    "tocTitle": "On this page",
-    "intro": "This policy explains how Revvknew (\"we\", \"our\", \"us\") uses cookies and similar technologies on our website. It lists what we use, what each one does and how long it lasts, so you can decide what to allow.",
-    "related": {
-      "text": "For how we handle personal information more broadly, read our",
-      "cta": "Privacy Policy.",
-      "href": "/privacy-policy"
-    },
-    "columns": {
-      "name": "Name",
-      "purpose": "Purpose",
-      "duration": "Duration"
-    },
-    "sections": [
-      {
-        "id": "what-are-cookies",
-        "title": "What cookies are",
-        "paragraphs": [
-          "Cookies are small text files that a website saves in your browser. They let the site remember you between pages and visits, for example your language or whether you have signed in.",
-          "We also use similar technologies, such as local storage, which keeps small pieces of data in your browser in the same way. In this policy, \"cookies\" covers both."
-        ]
-      },
-      {
-        "id": "why-we-use-cookies",
-        "title": "Why we use cookies",
-        "paragraphs": ["We use cookies to:"],
-        "items": [
-          {
-            "title": "Keep the website working:",
-            "text": "remember your language, theme and cookie choices, and keep our services secure."
-          },
-          {
-            "title": "Understand usage:",
-            "text": "see which pages are visited and how features are used, so we can improve Revvknew."
-          },
-          {
-            "title": "Measure campaigns:",
-            "text": "find out which of our marketing efforts brought you here."
-          }
-        ]
-      },
-      {
-        "id": "types-of-cookies",
-        "title": "Cookies we use",
-        "paragraphs": [
-          "We group cookies into three categories. Necessary cookies are always on. Analytics and marketing cookies are only set after you allow them."
-        ],
-        "categories": [
-          {
-            "id": "necessary-cookies",
-            "title": "Necessary",
-            "description": "Needed for the website to work. You cannot switch these off.",
-            "status": "Always on",
-            "cookies": [
-              {
-                "name": "cookie-consent",
-                "purpose": "Remembers the cookie choices you made in the banner.",
-                "duration": "Until you clear browser data"
-              },
-              {
-                "name": "NEXT_LOCALE",
-                "purpose": "Remembers the language you selected.",
-                "duration": "1 year"
-              },
-              {
-                "name": "theme",
-                "purpose": "Remembers whether you prefer light or dark mode.",
-                "duration": "Until you clear browser data"
-              }
-            ]
-          },
-          {
-            "id": "analytics-cookies",
-            "title": "Analytics",
-            "description": "Help us understand how visitors use the website. The data is aggregated.",
-            "status": "Only with your permission",
-            "cookies": [
-              {
-                "name": "_ga",
-                "purpose": "Distinguishes visitors so usage can be counted accurately.",
-                "duration": "2 years"
-              },
-              {
-                "name": "_ga_*",
-                "purpose": "Keeps session state for our analytics reports.",
-                "duration": "2 years"
-              }
-            ]
-          },
-          {
-            "id": "marketing-cookies",
-            "title": "Marketing",
-            "description": "Help us measure which campaigns brought you to Revvknew.",
-            "status": "Only with your permission",
-            "cookies": [
-              {
-                "name": "_fbp",
-                "purpose": "Attributes visits to our advertising campaigns.",
-                "duration": "3 months"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "third-party-cookies",
-        "title": "Third-party cookies",
-        "paragraphs": [
-          "Some cookies are set by companies we work with, such as our analytics and advertising providers. These companies have their own privacy policies, and we do not control how they use the data they collect. We only load their cookies after you give permission."
-        ]
-      },
-      {
-        "id": "manage-cookies",
-        "title": "How to manage cookies",
-        "paragraphs": [
-          "You can change your cookie choices at any time with the button below. Your choice applies to the browser you are using now.",
-          "You can also block or delete cookies in your browser settings. If you block necessary cookies, parts of the website may stop working, and you may be asked for your choices again on your next visit."
-        ],
-        "cookieButton": "Cookie settings"
-      },
-      {
-        "id": "changes",
-        "title": "Changes to this policy",
-        "paragraphs": [
-          "We may update this policy when we change the cookies we use or when the law changes. When we make an important change, we will update the date at the top of this page and ask for your consent again where required."
-        ]
-      }
-    ],
-    "contact": {
-      "title": "Contact us",
-      "text": "If you have questions about how we use cookies, email us and we will reply as soon as we can.",
-      "email": "privacy@revvknew.com"
-    },
-    "help": {
-      "title": "Change your choices",
-      "text": "You can update which cookies we use whenever you like.",
-      "button": "Cookie settings",
-      "cta": "Contact support",
-      "href": "/contact"
-    }
-  },
+
+
+
   "About": {
     "meta": {
       "title": "About Us | Revvknew",

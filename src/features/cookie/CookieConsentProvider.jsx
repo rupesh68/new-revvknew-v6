@@ -1,23 +1,27 @@
-'use client';
-
+import { getTranslations } from 'next-intl/server';
 import { CookieConsent } from './CookieConsent';
 
-export function CookieConsentProvider() {
-  const handleConsentChange = (prefs) => {
-    if (prefs.analytics) {
-      // Enable analytics tracking here
-    }
-    if (prefs.marketing) {
-      // Enable marketing/attribution tags here
-    }
+const CATEGORIES = [{ id: 'necessary', required: true }, { id: 'analytics' }, { id: 'marketing' }];
+
+export async function CookieConsentProvider() {
+  const t = await getTranslations('cookie-consent');
+
+  const labels = {
+    title: t('title'),
+    description: t('description'),
+    privacy: t('privacy'),
+    acceptAll: t('acceptAll'),
+    rejectAll: t('rejectAll'),
+    save: t('save'),
+    manage: t('manage'),
+    alwaysOn: t('alwaysOn'),
   };
 
-  return (
-    <CookieConsent
-      storageKey="cookie-consent"
-      version="1"
-      privacyHref="/privacy"
-      onChange={handleConsentChange}
-    />
-  );
+  const categories = CATEGORIES.map((c) => ({
+    ...c,
+    name: t(`categories.${c.id}.name`),
+    description: t(`categories.${c.id}.description`),
+  }));
+
+  return <CookieConsent labels={labels} categories={categories} />;
 }
