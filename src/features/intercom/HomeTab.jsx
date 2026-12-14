@@ -9,7 +9,11 @@ export default function HomeTab({ title, visitor, onStart }) {
   const name = visitor?.name?.split(' ')[0];
 
   return (
-    <div className="h-full overflow-y-auto overscroll-contain">
+    <div
+      className="h-full scrollbar-none overflow-y-auto overscroll-contain"
+      onWheel={(e) => e.stopPropagation()}
+      onTouchMove={(e) => e.stopPropagation()}
+    >
       <div className="bg-primary px-6 pt-8 pb-16 text-primary-foreground">
         <p className="text-sm font-medium opacity-80">{title}</p>
         <h2 className="mt-6 text-3xl leading-tight font-semibold tracking-tight">

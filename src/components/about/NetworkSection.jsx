@@ -11,7 +11,27 @@ function PlatformCard({ item, cta, featured }) {
       }`}
     >
       <div className="flex h-full flex-col items-start gap-4">
-        <Image src={item.logo} alt={item.company} width={160} height={36} className="h-8 w-auto" />
+        {/* <Image src={item.logo} alt={item.company} width={160} height={36} className="h-8 w-auto" /> */}
+
+        <Image
+          src={`/footer/propertylogos/media-property-light/${item.logo}`}
+          alt={item.company}
+          width={128}
+          height={32}
+          loading="lazy"
+          className="block h-10 w-auto dark:hidden"
+        />
+
+        <Image
+          src={`/footer/propertylogos/media-property-dark/${item.logo}`}
+          alt=""
+          aria-hidden="true"
+          width={128}
+          height={32}
+          loading="lazy"
+          className="hidden h-10 w-auto dark:block"
+        />
+
         <p className="mt-2 text-xs font-medium tracking-wider text-muted-foreground uppercase">
           {item.tags}
         </p>

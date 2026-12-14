@@ -50,7 +50,11 @@ export default function Conversation({
 
   return (
     <>
-      <div className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain px-4 py-4">
+      <div
+        className="min-h-0 flex-1 scrollbar-thin space-y-3 overflow-y-auto overscroll-contain px-4 py-4"
+        onWheel={(e) => e.stopPropagation()}
+        onTouchMove={(e) => e.stopPropagation()}
+      >
         <ul aria-live="polite" className="flex flex-col gap-3">
           {messages.map((message) => (
             <Bubble key={message.id} role={message.role}>

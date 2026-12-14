@@ -12,7 +12,6 @@ import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import { cacheLife } from 'next/cache';
 import Image from 'next/image';
-import { CompanyLogoFooterBottom } from '../../ui/CompanyLogoFooterBottom';
 import { CompanyLogo } from '../../ui/CompanyLogo';
 
 async function getCopyrightYear() {
@@ -290,7 +289,7 @@ export async function Footer() {
         <div className="mt-10 pt-8">
           <h3 className={`${EYEBROW} mb-5`}>{t('headings.mediaProperties')}</h3>
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-            {LOGOS.map(({ src, key, href }) => {
+            {/* {LOGOS.map(({ src, key, href }) => {
               const name = t(`mediaProperties.${key}`);
 
               return (
@@ -313,6 +312,44 @@ export async function Footer() {
                   </Link>
                 </li>
               );
+            })} */}
+            {LOGOS.map(({ src, key, href }) => {
+              const name = t(`mediaProperties.${key}`);
+              const sharedClasses =
+                ' h-16 w-auto max-w-full object-contain opacity-75 grayscale transition-[opacity,filter] duration-300 group-hover:opacity-100 group-hover:grayscale-0 group-focus-visible:opacity-100 group-focus-visible:grayscale-0 motion-reduce:transition-none   sm:max-w-32';
+
+              return (
+                <li key={key} className="flex">
+                  <Link
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={name}
+                    className="group flex w-full items-center justify-center rounded-lg border border-transparent p-3 backdrop-blur-sm transition-[border-color,background-color,transform] duration-200 outline-none hover:bg-card/60 focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transform-none motion-reduce:transition-none"
+                  >
+                    {/* Light-mode logo (shown in light theme, hidden in dark theme) */}
+                    <Image
+                      src={`/footer/propertylogos/media-property-light/${src}`}
+                      alt={name}
+                      width={128}
+                      height={32}
+                      loading="lazy"
+                      className={`${sharedClasses} block dark:hidden`}
+                    />
+
+                    {/* Dark-mode logo (hidden in light theme, shown in dark theme) */}
+                    <Image
+                      src={`/footer/propertylogos/media-property-dark/${src}`}
+                      alt=""
+                      aria-hidden="true"
+                      width={128}
+                      height={32}
+                      loading="lazy"
+                      className={`${sharedClasses} hidden dark:block`}
+                    />
+                  </Link>
+                </li>
+              );
             })}
           </ul>
         </div>
@@ -320,16 +357,26 @@ export async function Footer() {
         <div className="mt-10 flex flex-col gap-4 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>{t('copyright', { year })}</p>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <FooterLink label={t('cookiePolicy')} href="#cookie-policy" />
-            <FooterLink label={t('privacyPolicy')} href="#privacy-policy" />
+            <FooterLink label={t('cookiePolicy')} href="/cookie-policy" />
+            <FooterLink label={t('privacyPolicy')} href="/privacy-policy" />
           </div>
         </div>
       </div>
 
-      <CompanyLogoFooterBottom
+      <div>
+        <Image
+          src="/footer/revvknew_pink.svg"
+          alt=""
+          width={900}
+          height={400}
+          className="pointer-events-none mx-auto mb-[-0.18em] h-auto w-[clamp(280px,78vw,1150px)] mask-[linear-gradient(to_bottom,black,transparent_85%)] opacity-65 select-none [-webkit-mask-image:linear-gradient(to_bottom,black,transparent_95%)] max-md:w-[92vw]"
+        />
+      </div>
+
+      {/* <CompanyLogoFooterBottom
         aria-hidden="true"
         className="pointer-events-none mx-auto mb-[-0.18em] h-auto w-[clamp(280px,78vw,1150px)] mask-[linear-gradient(to_bottom,black,transparent_85%)] opacity-65 select-none [-webkit-mask-image:linear-gradient(to_bottom,black,transparent_95%)] max-md:w-[92vw]"
-      />
+      /> */}
     </footer>
   );
 }

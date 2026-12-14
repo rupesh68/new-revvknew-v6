@@ -12,7 +12,7 @@
   --card-foreground: #000000;
   --popover: #fcfcfc;
   --popover-foreground: #000000;
-  --primary: #c92d6a;
+  --primary: #d74a7e;
   --primary-foreground: #ffffff;
   --secondary: #1b1d1e;
   --secondary-foreground: #edf0f4;
@@ -33,7 +33,7 @@
   --sidebar-accent-foreground: #000000;
   --sidebar-border: #ebebeb;
   --sidebar-ring: #000000;
-  --font-sans: var(--font-chillax), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-supreme), ui-sans-serif, system-ui, sans-serif;
   --radius: 1.4rem;
   --shadow-x: 0;
   --shadow-y: 1px;
@@ -60,7 +60,7 @@
   --card-foreground: #f0f0f0;
   --popover: #222327;
   --popover-foreground: #f0f0f0;
-  --primary: #c92d6a;
+  --primary: #d74a7e;
   --primary-foreground: #ffffff;
   --secondary: #1b1d1e;
   --secondary-foreground: #f0f0f0;
@@ -81,7 +81,7 @@
   --sidebar-accent-foreground: #ff5ce1;
   --sidebar-border: #33353a;
   --sidebar-ring: #ff5ce1;
-  --font-sans: var(--font-chillax), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-supreme), ui-sans-serif, system-ui, sans-serif;
   --radius: 1.4rem;
   --shadow-x: 0;
   --shadow-y: 1px;
@@ -127,7 +127,7 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
-  --font-sans: var(--font-chillax), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-supreme), ui-sans-serif, system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -161,5 +161,32 @@
 
   .section-padding {
     @apply py-6 sm:py-10 lg:py-16;
+  }
+
+  .section-head {
+    @apply mb-10 max-w-2xl space-y-3 sm:mb-12;
+  }
+
+  .section-title {
+    @apply text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] font-medium tracking-tight text-balance text-foreground;
+  }
+
+  .section-lead {
+    @apply text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg;
+  }
+
+  .section-eyebrow {
+    @apply text-xs font-semibold tracking-[0.14em] text-primary uppercase;
+  }
+
+  .card-title {
+    @apply text-lg leading-snug font-medium tracking-tight text-foreground sm:text-xl;
+  }
+  .card-text {
+    @apply text-sm leading-relaxed text-pretty text-muted-foreground sm:text-base;
+  }
+
+  .tag {
+    @apply inline-flex items-center rounded-full border border-border bg-muted px-3 py-1 text-xs font-medium text-muted-foreground;
   }
 }

@@ -9,7 +9,7 @@ function ExploreLink({ label, desc, href, external }) {
     <Link
       href={href}
       className="panel-item group"
-      {...(external && { target: '_blank', rel: 'noreferrer' })}
+      // {...(external && { target: '_blank', rel: 'noreferrer' })}
     >
       <span className="min-w-0">
         <span className="panel-title flex items-center gap-1.5">

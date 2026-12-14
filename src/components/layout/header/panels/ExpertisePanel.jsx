@@ -22,7 +22,7 @@ export default function ExpertisePanel() {
                       href={link.href}
                       className="group/link inline-flex items-center gap-1.5 rounded-sm py-2 text-sm leading-snug text-muted-foreground transition-colors duration-200 outline-none hover:text-foreground focus-visible:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none"
                     >
-                      <span className="bg-[linear-gradient(var(--primary),var(--primary))] bg-size-[0_1px] bg-position-[0_100%] bg-no-repeat transition-[background-size] duration-300 group-hover/link:bg-size-[100%_1px] group-focus-visible/link:bg-size-[100%_1px] motion-reduce:transition-none">
+                      <span className="panel-title bg-[linear-gradient(var(--primary),var(--primary))] bg-size-[0_1px] bg-position-[0_100%] bg-no-repeat transition-[background-size] duration-300 group-hover/link:bg-size-[100%_1px] group-focus-visible/link:bg-size-[100%_1px] motion-reduce:transition-none">
                         {link.label}
                       </span>
                       <IconArrowUpRight

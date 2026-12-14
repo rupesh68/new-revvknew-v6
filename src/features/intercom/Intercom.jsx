@@ -25,7 +25,11 @@ const TABS = [
 ];
 
 // user (optional): { name, email } of the signed-in person
-export function Intercom({ title = 'RevKnew Assistant', calendlyUrl = '', user }) {
+export function Intercom({
+  title = 'RevKnew Assistant',
+  calendlyUrl = 'https://calendly.com/revvknew/new-meeting-1',
+  user,
+}) {
   const [open, setOpen] = useState(false);
   const [view, setView] = useState('home'); // home | messages | chat
   const chat = useChat(user);
@@ -160,7 +164,7 @@ export function Intercom({ title = 'RevKnew Assistant', calendlyUrl = '', user }
         </section>
       )}
 
-      <button
+      {/* <button
         type="button"
         onClick={toggle}
         aria-label={open ? 'Close chat' : 'Open chat'}
@@ -168,6 +172,27 @@ export function Intercom({ title = 'RevKnew Assistant', calendlyUrl = '', user }
         className={`flex size-14 cursor-pointer items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-95 ${open ? 'max-sm:hidden' : ''}`}
       >
         {open ? <IconChevronDown size={26} /> : <IconMessageCircle size={26} />}
+
+
+
+
+ 
+
+      </button> */}
+      <button
+        type="button"
+        onClick={toggle}
+        aria-label={open ? 'Close chat' : 'Open chat'}
+        aria-expanded={open}
+        className={`flex size-14 cursor-pointer items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-95 ${open ? 'max-sm:hidden' : ''}`}
+      >
+        {/* {open ? <IconChevronDown size={26} /> : <IconMessageCircle size={26} />} */}
+
+        {open ? (
+          <IconChevronDown size={40} />
+        ) : (
+          <img src="/intercom/Gemini_Generated_Image_bubxwububxwububx.png" alt="" />
+        )}
       </button>
     </div>
   );

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Loader } from '../../components/ui/Loader';
 
-const ORIGIN = 'https://calendly.com';
+const ORIGIN = 'https://calendly.com/revvknew/new-meeting-1';
 
 export default function Calendar({ url, onBooked }) {
   const frame = useRef(null);

@@ -4,6 +4,7 @@ import localFont from 'next/font/local';
 import * as rootParams from 'next/root-params';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import Link from 'next/link';
+import LenisScroll from '@/components/ui/LenisScroll';
 import { routing } from '@/features/i18n/routing';
 import { notFound } from 'next/navigation';
 import { Providers } from '@/features/theme/providers';
@@ -12,24 +13,39 @@ import { Header } from '@/components/layout/header/Header';
 import { CookieConsentProvider } from '@/features/cookie/CookieConsentProvider';
 import SitePopup from '@/components/popup/SitePopup';
 import { Intercom } from '@/features/intercom/Intercom';
-import LenisScroll from '../../src/components/ui/LenisScroll';
 
-export const chillax = localFont({
+// export const chillax = localFont({
+//   src: [
+//     { path: '../../public/fonts/chillax/Chillax-Extralight.woff2', weight: '200', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Extralight.woff', weight: '200', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Light.woff2', weight: '300', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Light.woff', weight: '300', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Regular.woff2', weight: '400', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Regular.woff', weight: '400', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Medium.woff2', weight: '500', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Medium.woff', weight: '500', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Semibold.woff2', weight: '600', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Semibold.woff', weight: '600', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Bold.woff2', weight: '700', style: 'normal' },
+//     { path: '../../public/fonts/chillax/Chillax-Bold.woff', weight: '700', style: 'normal' },
+//   ],
+//   variable: '--font-chillax',
+//   display: 'swap',
+// });
+const supreme = localFont({
   src: [
-    { path: '../../public/fonts/chillax/Chillax-Extralight.woff2', weight: '200', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Extralight.woff', weight: '200', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Light.woff2', weight: '300', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Light.woff', weight: '300', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Regular.woff2', weight: '400', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Regular.woff', weight: '400', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Medium.woff2', weight: '500', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Medium.woff', weight: '500', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Semibold.woff2', weight: '600', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Semibold.woff', weight: '600', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Bold.woff2', weight: '700', style: 'normal' },
-    { path: '../../public/fonts/chillax/Chillax-Bold.woff', weight: '700', style: 'normal' },
+    {
+      path: '../../public/fonts/supreme/Supreme-Regular.woff2',
+      weight: '400',
+      style: 'normal',
+    },
+    {
+      path: '../../public/fonts/supreme/Supreme-Regular.woff',
+      weight: '400',
+      style: 'normal',
+    },
   ],
-  variable: '--font-chillax',
+  variable: '--font-supreme',
   display: 'swap',
 });
 
@@ -52,7 +68,7 @@ export default async function RootLayout({ children }) {
   return (
     <html
       lang={locale}
-      className={`${chillax.variable} h-full antialiased`}
+      className={`${supreme.variable} h-full antialiased`}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
     >
@@ -73,7 +89,7 @@ export default async function RootLayout({ children }) {
             <Footer />
             <CookieConsentProvider />
             <SitePopup />
-            <Intercom calendlyUrl="https://calendly.com/your-team/intro" />
+            <Intercom />
           </Providers>
         </NextIntlClientProvider>
       </body>

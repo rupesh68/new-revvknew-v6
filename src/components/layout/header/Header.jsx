@@ -763,7 +763,7 @@ function DirectionalMegaMenu({ items, config, closeDelay, panelGap }) {
           >
             <div
               ref={panelRef}
-              className="w-full transform-gpu overflow-hidden rounded-xl bg-popover/95 p-5 text-popover-foreground shadow-xl backdrop-blur-md @3xl:p-8"
+              className="w-full transform-gpu overflow-hidden rounded-xl bg-popover p-5 text-popover-foreground shadow-xl backdrop-blur-md @3xl:p-8"
             >
               <div ref={viewportRef} className="relative">
                 <div
@@ -1010,12 +1010,18 @@ export function Header(props) {
     { label: t('navigation.methodologies'), customContent: <MethodologiesPanel /> },
     { label: t('navigation.verticals'), customContent: <VerticalsPanel /> },
     { label: t('navigation.impact'), customContent: <ImpactPanel /> },
-    { label: t('navigation.studio'), href: '#' },
+    { label: t('navigation.studio'), href: '/our-studio' },
   ];
 
   const actions = (
     <>
-      <Button size="md" shiny rightIcon={<IconArrowRight stroke={1.75} />} iconMotion="arrow">
+      <Button
+        href="/contact-us"
+        size="md"
+        shiny
+        rightIcon={<IconArrowRight stroke={1.75} />}
+        iconMotion="arrow"
+      >
         {t('buttons.bookCall')}
       </Button>
       <ThemeToggle />
