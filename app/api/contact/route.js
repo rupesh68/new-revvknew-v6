@@ -3,15 +3,10 @@ import { parseContact } from '@/lib/contact';
 import { prisma } from '@/lib/prisma';
 import { enqueueEmail } from '@/features/email/queue';
 import { EMAIL_TYPES } from '@/features/email/constants';
-
-// export const runtime = 'nodejs'; // bullmq/ioredis don't work on the edge runtime
+import { getClientIp } from '@/lib/client-ip';
 
 const reply = (body, status = 200) => NextResponse.json(body, { status });
 
-const getClientIp = (request) =>
-  request.headers.get('x-forwarded-for')?.split(',')[0].trim() ||
-  request.headers.get('x-real-ip') ||
-  'unknown';
 const withTimeout = (promise, ms = 3000) =>
   Promise.race([
     promise,
@@ -20,7 +15,7 @@ const withTimeout = (promise, ms = 3000) =>
 export async function POST(request) {
   const body = await request.json().catch(() => null);
 
-  if (body?.website) return reply({ success: true }); // honeypot
+  if (body?.website) return reply({ success: true });
 
   const { data, error } = parseContact(body);
   if (error) return reply({ success: false, message: error }, 400);
@@ -36,7 +31,6 @@ export async function POST(request) {
       },
     });
 
-    // Email is a side effect: never fail the request because of it
     try {
       await withTimeout(
         enqueueEmail(EMAIL_TYPES.CONTACT_FORM, {

@@ -34,10 +34,10 @@ function UpdateCard({ title, desc, href, image, imageAlt }) {
     <Link href={href} className="panel-media group min-h-40">
       <Image src={image} alt={imageAlt} width={1200} height={800} className="panel-media-img" />
       <span aria-hidden="true" className="panel-media-overlay" />
- <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/90 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/90 to-transparent" />
       {/* <p className="panel-media-title text-white">{title}</p>
       <p className=" text-xs text-white/90">{desc}</p> */}
-         <div className="absolute inset-x-0 bottom-0 px-4 py-3.5">
+      <div className="absolute inset-x-0 bottom-0 px-4 py-3.5">
         <p className="panel-card-title text-white">{title}</p>
         <p className="panel-card-desc text-white/90">{desc}</p>
       </div>

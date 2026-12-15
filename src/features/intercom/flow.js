@@ -10,7 +10,6 @@ const ISSUES = ['Campaign update', 'Technical issue', 'Billing question', 'Other
 const to = (labels, next) => Object.fromEntries(labels.map((label) => [label, next]));
 const firstName = (data) => (data.name ? ` ${data.name.split(' ')[0]}` : '');
 
-// name and email are asked once; known visitors skip them
 const askName = (next) => ({
   text: 'What is your name?',
   input: 'text',

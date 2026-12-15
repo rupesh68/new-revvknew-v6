@@ -1,6 +1,5 @@
 import { IconExternalLink } from '@tabler/icons-react';
 import Image from 'next/image';
-
 import SectionHeader from './SectionHeader';
 
 function PlatformCard({ item, cta, featured }) {
@@ -11,10 +10,8 @@ function PlatformCard({ item, cta, featured }) {
       }`}
     >
       <div className="flex h-full flex-col items-start gap-4">
-        {/* <Image src={item.logo} alt={item.company} width={160} height={36} className="h-8 w-auto" /> */}
-
         <Image
-          src={`/footer/propertylogos/media-property-light/${item.logo}`}
+          src={`/logo/media-property-light/${item.logo}`}
           alt={item.company}
           width={128}
           height={32}
@@ -23,7 +20,7 @@ function PlatformCard({ item, cta, featured }) {
         />
 
         <Image
-          src={`/footer/propertylogos/media-property-dark/${item.logo}`}
+          src={`/logo/media-property-dark/${item.logo}`}
           alt=""
           aria-hidden="true"
           width={128}

@@ -2,29 +2,17 @@ import { IconFileAnalytics, IconKey, IconScan, IconShieldCheck } from '@tabler/i
 
 export const AVATARS = [1, 2, 3].map((n) => `/home/cta/avatar-${n}.jpg`);
 
-export const AUDIENCE = { value: '5.3K', label: 'B2B audience connections' };
+export const AUDIENCE_VALUE = '5.3K';
 
 export const STATS = [
-  { value: '82%', label: 'Manual tasks eliminated' },
-  { value: '99.9%', label: 'Design consistency' },
-  { value: '520K+', label: 'Assets created' },
+  { key: 'manualTasks', value: '82%' },
+  { key: 'consistency', value: '99.9%' },
+  { key: 'assets', value: '520K+' },
 ];
 
 export const SECURITY_FEATURES = [
-  { icon: IconShieldCheck, title: 'SOC 2 Type II', description: 'Certified security controls.' },
-  {
-    icon: IconKey,
-    title: 'Scoped OAuth',
-    description: 'Least-privilege access, per tool and per user.',
-  },
-  {
-    icon: IconFileAnalytics,
-    title: 'Every action logged',
-    description: 'User, team, project, action, and outcome.',
-  },
-  {
-    icon: IconScan,
-    title: 'SSO & SCIM',
-    description: 'Single sign-on with directory-synced access.',
-  },
+  { key: 'soc2', icon: IconShieldCheck },
+  { key: 'oauth', icon: IconKey },
+  { key: 'audit', icon: IconFileAnalytics },
+  { key: 'sso', icon: IconScan },
 ];

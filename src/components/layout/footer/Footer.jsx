@@ -12,7 +12,6 @@ import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import { cacheLife } from 'next/cache';
 import Image from 'next/image';
-import { CompanyLogo } from '../../ui/CompanyLogo';
 
 async function getCopyrightYear() {
   'use cache';
@@ -74,7 +73,7 @@ function SocialIcons({ t }) {
                 aria-label={label}
                 title={label}
                 {...externalProps(href)}
-                className="inline-flex size-8 items-center justify-center rounded-lg bg-foreground/[0.035] text-muted-foreground shadow-2xs transition-[background-color,color] duration-200 outline-none hover:bg-foreground/[0.07] hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none dark:bg-foreground/4 dark:hover:bg-foreground/8"
+                className="inline-flex size-8 items-center justify-center rounded-lg bg-foreground/[0.035] text-muted-foreground transition-[background-color,color] duration-200 outline-none hover:bg-foreground/[0.07] hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none dark:bg-foreground/4 dark:hover:bg-foreground/8"
               >
                 <Icon stroke={2} className="size-4" />
               </Link>
@@ -140,10 +139,31 @@ export async function Footer() {
             <Link
               href="/"
               aria-label={t('homeAriaLabel')}
-              className="block w-fit rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="relative z-60 flex shrink-0 items-center"
             >
-              <CompanyLogo className="h-8 w-auto sm:h-10" />
+              <div className="h-10 w-28 sm:w-32">
+                {/* Light-mode logo (shown in light theme, hidden in dark theme) */}
+                <Image
+                  src="/logo/revvknewmedia_pink&black.svg"
+                  alt="logo"
+                  width={128}
+                  height={32}
+                  loading="lazy"
+                  className="block h-10 w-auto object-contain dark:hidden"
+                />
+                {/* Dark-mode logo (hidden in light theme, shown in dark theme) */}
+                <Image
+                  src="/logo/revvknewmedia_pink&white.svg"
+                  alt=""
+                  aria-hidden="true"
+                  width={128}
+                  height={32}
+                  loading="lazy"
+                  className="hidden h-10 w-auto object-contain dark:block"
+                />
+              </div>
             </Link>
+
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
               {t('description')}
             </p>
@@ -221,7 +241,7 @@ export async function Footer() {
                   <div className="h-10 w-28 sm:w-32" style={{ transform: `scale(${scale})` }}>
                     {/* Light-mode logo (shown in light theme, hidden in dark theme) */}
                     <Image
-                      src={`/footer/propertylogos/media-property-light/${logo}`}
+                      src={`/logo/media-property-light/${logo}`}
                       alt={name}
                       width={128}
                       height={32}
@@ -231,7 +251,7 @@ export async function Footer() {
 
                     {/* Dark-mode logo (hidden in light theme, shown in dark theme) */}
                     <Image
-                      src={`/footer/propertylogos/media-property-dark/${logo}`}
+                      src={`/logo/media-property-dark/${logo}`}
                       alt=""
                       aria-hidden="true"
                       width={128}
@@ -258,8 +278,8 @@ export async function Footer() {
 
       <div>
         <Image
-          src="/footer/revvknew_pink.svg"
-          alt=""
+          src="/logo/revvknew_pink.svg"
+          alt="logo"
           width={900}
           height={400}
           className="pointer-events-none mx-auto mb-[-0.18em] h-auto w-[clamp(280px,78vw,1150px)] mask-[linear-gradient(to_bottom,black,transparent_95%)] opacity-65 select-none max-md:w-[92vw]"

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getClientIp } from '@/lib/popup';
+import { getClientIp } from '@/lib/client-ip';
 import { prisma } from '@/lib/prisma';
 
 const reply = (body, status = 200) => NextResponse.json(body, { status });

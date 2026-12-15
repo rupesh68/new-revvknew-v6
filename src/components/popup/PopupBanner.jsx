@@ -5,6 +5,7 @@ import { useEffect, useRef } from 'react';
 import { Button } from '@/components/ui/Button';
 import PopupLeadForm from './PopupLeadForm';
 import { markSeen } from './popup-storage';
+import Image from 'next/image';
 
 const SIZES = {
   SMALL: 'max-w-sm',
@@ -59,8 +60,9 @@ export default function PopupBanner({ popup, onClose }) {
       className={`m-auto w-[calc(100%-2rem)] rounded-xl bg-background p-0 text-foreground transition duration-300 backdrop:bg-black/60 motion-reduce:transition-none starting:open:translate-y-4 starting:open:opacity-0 ${SIZES[size]}`}
     >
       {imageUrl && (
-        // eslint-disable-next-line @next/next/no-img-element -- any image host works
-        <img src={imageUrl} alt="" className="aspect-8/3 w-full bg-accent object-cover" />
+        <div className="relative aspect-8/3 w-full overflow-hidden bg-accent">
+          <Image src={imageUrl} alt="" fill className="object-cover" />
+        </div>
       )}
 
       <div

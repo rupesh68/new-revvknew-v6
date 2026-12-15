@@ -1,6 +1,7 @@
 'use client';
 
 import { IconArrowLeft } from '@tabler/icons-react';
+import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 
 import { Button } from '@/components/ui/Button';
@@ -25,15 +26,16 @@ export function getCalendlySrc() {
 }
 
 export default function BookCall({ src, onBack }) {
+  const t = useTranslations('Contact.book');
   const [loaded, setLoaded] = useState(false);
 
   return (
     <div className="flex h-full min-w-0 flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Book a call</h2>
+          <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('title')}</h2>
           <p className="mt-1 text-xs font-medium tracking-wider text-muted-foreground uppercase">
-            Choose a time for your invite
+            {t('eyebrow')}
           </p>
         </div>
         <Button
@@ -43,7 +45,7 @@ export default function BookCall({ src, onBack }) {
           leftIcon={<IconArrowLeft size={16} stroke={1.75} aria-hidden="true" />}
           onClick={onBack}
         >
-          Back to form
+          {t('back')}
         </Button>
       </div>
 
@@ -52,7 +54,7 @@ export default function BookCall({ src, onBack }) {
         {src && (
           <iframe
             src={src}
-            title="Book a call with our team"
+            title={t('iframeTitle')}
             onLoad={() => setLoaded(true)}
             className="absolute inset-0 size-full"
           />

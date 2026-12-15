@@ -19,22 +19,12 @@ export type ChatMessageModel = runtime.Types.Result.DefaultSelection<Prisma.$Cha
 
 export type AggregateChatMessage = {
   _count: ChatMessageCountAggregateOutputType | null;
-  _avg: ChatMessageAvgAggregateOutputType | null;
-  _sum: ChatMessageSumAggregateOutputType | null;
   _min: ChatMessageMinAggregateOutputType | null;
   _max: ChatMessageMaxAggregateOutputType | null;
 };
 
-export type ChatMessageAvgAggregateOutputType = {
-  id: number | null;
-};
-
-export type ChatMessageSumAggregateOutputType = {
-  id: number | null;
-};
-
 export type ChatMessageMinAggregateOutputType = {
-  id: number | null;
+  id: string | null;
   conversationId: string | null;
   role: string | null;
   text: string | null;
@@ -42,7 +32,7 @@ export type ChatMessageMinAggregateOutputType = {
 };
 
 export type ChatMessageMaxAggregateOutputType = {
-  id: number | null;
+  id: string | null;
   conversationId: string | null;
   role: string | null;
   text: string | null;
@@ -56,14 +46,6 @@ export type ChatMessageCountAggregateOutputType = {
   text: number;
   createdAt: number;
   _all: number;
-};
-
-export type ChatMessageAvgAggregateInputType = {
-  id?: true;
-};
-
-export type ChatMessageSumAggregateInputType = {
-  id?: true;
 };
 
 export type ChatMessageMinAggregateInputType = {
@@ -132,18 +114,6 @@ export type ChatMessageAggregateArgs<
   /**
    * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
    *
-   * Select which fields to average
-   **/
-  _avg?: ChatMessageAvgAggregateInputType;
-  /**
-   * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
-   *
-   * Select which fields to sum
-   **/
-  _sum?: ChatMessageSumAggregateInputType;
-  /**
-   * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
-   *
    * Select which fields to find the minimum value
    **/
   _min?: ChatMessageMinAggregateInputType;
@@ -174,21 +144,17 @@ export type ChatMessageGroupByArgs<
   take?: number;
   skip?: number;
   _count?: ChatMessageCountAggregateInputType | true;
-  _avg?: ChatMessageAvgAggregateInputType;
-  _sum?: ChatMessageSumAggregateInputType;
   _min?: ChatMessageMinAggregateInputType;
   _max?: ChatMessageMaxAggregateInputType;
 };
 
 export type ChatMessageGroupByOutputType = {
-  id: number;
+  id: string;
   conversationId: string;
   role: string;
   text: string;
   createdAt: Date;
   _count: ChatMessageCountAggregateOutputType | null;
-  _avg: ChatMessageAvgAggregateOutputType | null;
-  _sum: ChatMessageSumAggregateOutputType | null;
   _min: ChatMessageMinAggregateOutputType | null;
   _max: ChatMessageMaxAggregateOutputType | null;
 };
@@ -209,7 +175,7 @@ export type ChatMessageWhereInput = {
   AND?: Prisma.ChatMessageWhereInput | Prisma.ChatMessageWhereInput[];
   OR?: Prisma.ChatMessageWhereInput[];
   NOT?: Prisma.ChatMessageWhereInput | Prisma.ChatMessageWhereInput[];
-  id?: Prisma.IntFilter<'ChatMessage'> | number;
+  id?: Prisma.StringFilter<'ChatMessage'> | string;
   conversationId?: Prisma.StringFilter<'ChatMessage'> | string;
   role?: Prisma.StringFilter<'ChatMessage'> | string;
   text?: Prisma.StringFilter<'ChatMessage'> | string;
@@ -231,7 +197,7 @@ export type ChatMessageOrderByWithRelationInput = {
 
 export type ChatMessageWhereUniqueInput = Prisma.AtLeast<
   {
-    id?: number;
+    id?: string;
     AND?: Prisma.ChatMessageWhereInput | Prisma.ChatMessageWhereInput[];
     OR?: Prisma.ChatMessageWhereInput[];
     NOT?: Prisma.ChatMessageWhereInput | Prisma.ChatMessageWhereInput[];
@@ -254,10 +220,8 @@ export type ChatMessageOrderByWithAggregationInput = {
   text?: Prisma.SortOrder;
   createdAt?: Prisma.SortOrder;
   _count?: Prisma.ChatMessageCountOrderByAggregateInput;
-  _avg?: Prisma.ChatMessageAvgOrderByAggregateInput;
   _max?: Prisma.ChatMessageMaxOrderByAggregateInput;
   _min?: Prisma.ChatMessageMinOrderByAggregateInput;
-  _sum?: Prisma.ChatMessageSumOrderByAggregateInput;
 };
 
 export type ChatMessageScalarWhereWithAggregatesInput = {
@@ -268,7 +232,7 @@ export type ChatMessageScalarWhereWithAggregatesInput = {
   NOT?:
     | Prisma.ChatMessageScalarWhereWithAggregatesInput
     | Prisma.ChatMessageScalarWhereWithAggregatesInput[];
-  id?: Prisma.IntWithAggregatesFilter<'ChatMessage'> | number;
+  id?: Prisma.StringWithAggregatesFilter<'ChatMessage'> | string;
   conversationId?: Prisma.StringWithAggregatesFilter<'ChatMessage'> | string;
   role?: Prisma.StringWithAggregatesFilter<'ChatMessage'> | string;
   text?: Prisma.StringWithAggregatesFilter<'ChatMessage'> | string;
@@ -276,6 +240,7 @@ export type ChatMessageScalarWhereWithAggregatesInput = {
 };
 
 export type ChatMessageCreateInput = {
+  id?: string;
   role: string;
   text: string;
   createdAt?: Date | string;
@@ -283,7 +248,7 @@ export type ChatMessageCreateInput = {
 };
 
 export type ChatMessageUncheckedCreateInput = {
-  id?: number;
+  id?: string;
   conversationId: string;
   role: string;
   text: string;
@@ -291,6 +256,7 @@ export type ChatMessageUncheckedCreateInput = {
 };
 
 export type ChatMessageUpdateInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string;
@@ -298,7 +264,7 @@ export type ChatMessageUpdateInput = {
 };
 
 export type ChatMessageUncheckedUpdateInput = {
-  id?: Prisma.IntFieldUpdateOperationsInput | number;
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   conversationId?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
@@ -306,7 +272,7 @@ export type ChatMessageUncheckedUpdateInput = {
 };
 
 export type ChatMessageCreateManyInput = {
-  id?: number;
+  id?: string;
   conversationId: string;
   role: string;
   text: string;
@@ -314,13 +280,14 @@ export type ChatMessageCreateManyInput = {
 };
 
 export type ChatMessageUpdateManyMutationInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string;
 };
 
 export type ChatMessageUncheckedUpdateManyInput = {
-  id?: Prisma.IntFieldUpdateOperationsInput | number;
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   conversationId?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
@@ -345,10 +312,6 @@ export type ChatMessageCountOrderByAggregateInput = {
   createdAt?: Prisma.SortOrder;
 };
 
-export type ChatMessageAvgOrderByAggregateInput = {
-  id?: Prisma.SortOrder;
-};
-
 export type ChatMessageMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder;
   conversationId?: Prisma.SortOrder;
@@ -363,10 +326,6 @@ export type ChatMessageMinOrderByAggregateInput = {
   role?: Prisma.SortOrder;
   text?: Prisma.SortOrder;
   createdAt?: Prisma.SortOrder;
-};
-
-export type ChatMessageSumOrderByAggregateInput = {
-  id?: Prisma.SortOrder;
 };
 
 export type ChatMessageCreateNestedManyWithoutConversationInput = {
@@ -456,13 +415,14 @@ export type ChatMessageUncheckedUpdateManyWithoutConversationNestedInput = {
 };
 
 export type ChatMessageCreateWithoutConversationInput = {
+  id?: string;
   role: string;
   text: string;
   createdAt?: Date | string;
 };
 
 export type ChatMessageUncheckedCreateWithoutConversationInput = {
-  id?: number;
+  id?: string;
   role: string;
   text: string;
   createdAt?: Date | string;
@@ -513,7 +473,7 @@ export type ChatMessageScalarWhereInput = {
   AND?: Prisma.ChatMessageScalarWhereInput | Prisma.ChatMessageScalarWhereInput[];
   OR?: Prisma.ChatMessageScalarWhereInput[];
   NOT?: Prisma.ChatMessageScalarWhereInput | Prisma.ChatMessageScalarWhereInput[];
-  id?: Prisma.IntFilter<'ChatMessage'> | number;
+  id?: Prisma.StringFilter<'ChatMessage'> | string;
   conversationId?: Prisma.StringFilter<'ChatMessage'> | string;
   role?: Prisma.StringFilter<'ChatMessage'> | string;
   text?: Prisma.StringFilter<'ChatMessage'> | string;
@@ -521,27 +481,28 @@ export type ChatMessageScalarWhereInput = {
 };
 
 export type ChatMessageCreateManyConversationInput = {
-  id?: number;
+  id?: string;
   role: string;
   text: string;
   createdAt?: Date | string;
 };
 
 export type ChatMessageUpdateWithoutConversationInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string;
 };
 
 export type ChatMessageUncheckedUpdateWithoutConversationInput = {
-  id?: Prisma.IntFieldUpdateOperationsInput | number;
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string;
 };
 
 export type ChatMessageUncheckedUpdateManyWithoutConversationInput = {
-  id?: Prisma.IntFieldUpdateOperationsInput | number;
+  id?: Prisma.StringFieldUpdateOperationsInput | string;
   role?: Prisma.StringFieldUpdateOperationsInput | string;
   text?: Prisma.StringFieldUpdateOperationsInput | string;
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string;
@@ -628,7 +589,7 @@ export type $ChatMessagePayload<
   };
   scalars: runtime.Types.Extensions.GetPayloadResult<
     {
-      id: number;
+      id: string;
       conversationId: string;
       role: string;
       text: string;
@@ -1216,7 +1177,7 @@ export interface Prisma__ChatMessageClient<
  * Fields of the ChatMessage model
  */
 export interface ChatMessageFieldRefs {
-  readonly id: Prisma.FieldRef<'ChatMessage', 'Int'>;
+  readonly id: Prisma.FieldRef<'ChatMessage', 'String'>;
   readonly conversationId: Prisma.FieldRef<'ChatMessage', 'String'>;
   readonly role: Prisma.FieldRef<'ChatMessage', 'String'>;
   readonly text: Prisma.FieldRef<'ChatMessage', 'String'>;

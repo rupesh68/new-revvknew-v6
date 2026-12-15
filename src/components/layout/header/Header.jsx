@@ -9,9 +9,9 @@ import ExpertisePanel from './panels/ExpertisePanel';
 import MethodologiesPanel from './panels/MethodologiesPanel';
 import VerticalsPanel from './panels/VerticalsPanel';
 import ImpactPanel from './panels/ImpactPanel';
-import { CompanyLogo } from '../../ui/CompanyLogo';
 import { Button } from '../../ui/Button';
 import { ThemeToggle } from '../../../features/theme/theme-toggle';
+import Image from 'next/image';
 
 const MENU_EASE = 'power2.inOut';
 const CONTENT_FADE_DELAY = 0.06;
@@ -981,7 +981,27 @@ function DirectionalMenu({
             aria-label={t('home')}
             className="relative z-60 flex shrink-0 items-center"
           >
-            <CompanyLogo className="h-8 w-auto @3xl:h-10" aria-hidden="true" />
+            <div className="h-10 w-28 sm:w-32">
+              {/* Light-mode logo (shown in light theme, hidden in dark theme) */}
+              <Image
+                src="/logo/revvknewmedia_pink&black.svg"
+                alt="logo"
+                width={128}
+                height={32}
+                loading="lazy"
+                className="block h-10 w-auto object-contain dark:hidden"
+              />
+              {/* Dark-mode logo (hidden in light theme, shown in dark theme) */}
+              <Image
+                src="/logo/revvknewmedia_pink&white.svg"
+                alt=""
+                aria-hidden="true"
+                width={128}
+                height={32}
+                loading="lazy"
+                className="hidden h-10 w-auto object-contain dark:block"
+              />
+            </div>
           </Link>
 
           <DirectionalMegaMenu

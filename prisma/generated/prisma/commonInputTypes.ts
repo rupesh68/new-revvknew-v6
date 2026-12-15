@@ -212,6 +212,44 @@ export type IntWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedIntFilter<$PrismaModel>;
 };
 
+export type EnumMediaKitTypeFilter<$PrismaModel = never> = {
+  equals?: $Enums.MediaKitType | Prisma.EnumMediaKitTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitType[];
+  notIn?: $Enums.MediaKitType[];
+  not?: Prisma.NestedEnumMediaKitTypeFilter<$PrismaModel> | $Enums.MediaKitType;
+};
+
+export type EnumMediaKitRequestStatusFilter<$PrismaModel = never> = {
+  equals?:
+    $Enums.MediaKitRequestStatus | Prisma.EnumMediaKitRequestStatusFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitRequestStatus[];
+  notIn?: $Enums.MediaKitRequestStatus[];
+  not?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel> | $Enums.MediaKitRequestStatus;
+};
+
+export type EnumMediaKitTypeWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.MediaKitType | Prisma.EnumMediaKitTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitType[];
+  notIn?: $Enums.MediaKitType[];
+  not?: Prisma.NestedEnumMediaKitTypeWithAggregatesFilter<$PrismaModel> | $Enums.MediaKitType;
+  _count?: Prisma.NestedIntFilter<$PrismaModel>;
+  _min?: Prisma.NestedEnumMediaKitTypeFilter<$PrismaModel>;
+  _max?: Prisma.NestedEnumMediaKitTypeFilter<$PrismaModel>;
+};
+
+export type EnumMediaKitRequestStatusWithAggregatesFilter<$PrismaModel = never> = {
+  equals?:
+    $Enums.MediaKitRequestStatus | Prisma.EnumMediaKitRequestStatusFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitRequestStatus[];
+  notIn?: $Enums.MediaKitRequestStatus[];
+  not?:
+    | Prisma.NestedEnumMediaKitRequestStatusWithAggregatesFilter<$PrismaModel>
+    | $Enums.MediaKitRequestStatus;
+  _count?: Prisma.NestedIntFilter<$PrismaModel>;
+  _min?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
+  _max?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
+};
+
 export type NestedStringFilter<$PrismaModel = never> = {
   equals?: string | Prisma.StringFieldRefInput<$PrismaModel>;
   in?: string[];
@@ -400,4 +438,42 @@ export type NestedFloatFilter<$PrismaModel = never> = {
   gt?: number | Prisma.FloatFieldRefInput<$PrismaModel>;
   gte?: number | Prisma.FloatFieldRefInput<$PrismaModel>;
   not?: Prisma.NestedFloatFilter<$PrismaModel> | number;
+};
+
+export type NestedEnumMediaKitTypeFilter<$PrismaModel = never> = {
+  equals?: $Enums.MediaKitType | Prisma.EnumMediaKitTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitType[];
+  notIn?: $Enums.MediaKitType[];
+  not?: Prisma.NestedEnumMediaKitTypeFilter<$PrismaModel> | $Enums.MediaKitType;
+};
+
+export type NestedEnumMediaKitRequestStatusFilter<$PrismaModel = never> = {
+  equals?:
+    $Enums.MediaKitRequestStatus | Prisma.EnumMediaKitRequestStatusFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitRequestStatus[];
+  notIn?: $Enums.MediaKitRequestStatus[];
+  not?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel> | $Enums.MediaKitRequestStatus;
+};
+
+export type NestedEnumMediaKitTypeWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.MediaKitType | Prisma.EnumMediaKitTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitType[];
+  notIn?: $Enums.MediaKitType[];
+  not?: Prisma.NestedEnumMediaKitTypeWithAggregatesFilter<$PrismaModel> | $Enums.MediaKitType;
+  _count?: Prisma.NestedIntFilter<$PrismaModel>;
+  _min?: Prisma.NestedEnumMediaKitTypeFilter<$PrismaModel>;
+  _max?: Prisma.NestedEnumMediaKitTypeFilter<$PrismaModel>;
+};
+
+export type NestedEnumMediaKitRequestStatusWithAggregatesFilter<$PrismaModel = never> = {
+  equals?:
+    $Enums.MediaKitRequestStatus | Prisma.EnumMediaKitRequestStatusFieldRefInput<$PrismaModel>;
+  in?: $Enums.MediaKitRequestStatus[];
+  notIn?: $Enums.MediaKitRequestStatus[];
+  not?:
+    | Prisma.NestedEnumMediaKitRequestStatusWithAggregatesFilter<$PrismaModel>
+    | $Enums.MediaKitRequestStatus;
+  _count?: Prisma.NestedIntFilter<$PrismaModel>;
+  _min?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
+  _max?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
 };

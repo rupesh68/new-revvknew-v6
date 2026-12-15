@@ -15,3 +15,21 @@ export const PopupSize = {
 } as const;
 
 export type PopupSize = (typeof PopupSize)[keyof typeof PopupSize];
+
+export const MediaKitType = {
+  ENTERPRISE_CORPORATE: 'ENTERPRISE_CORPORATE',
+  PUBLISHER_MEDIA_PARTNER: 'PUBLISHER_MEDIA_PARTNER',
+  DEMAND_GEN_AGENCY: 'DEMAND_GEN_AGENCY',
+  LEAD_GEN_SPONSORSHIP: 'LEAD_GEN_SPONSORSHIP',
+} as const;
+
+export type MediaKitType = (typeof MediaKitType)[keyof typeof MediaKitType];
+
+export const MediaKitRequestStatus = {
+  PENDING: 'PENDING',
+  SENT: 'SENT',
+  FAILED: 'FAILED',
+} as const;
+
+export type MediaKitRequestStatus =
+  (typeof MediaKitRequestStatus)[keyof typeof MediaKitRequestStatus];

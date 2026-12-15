@@ -56,3 +56,8 @@ export type ChatConversation = Prisma.ChatConversationModel;
  *
  */
 export type ChatMessage = Prisma.ChatMessageModel;
+/**
+ * Model RequestMediaKit
+ *
+ */
+export type RequestMediaKit = Prisma.RequestMediaKitModel;

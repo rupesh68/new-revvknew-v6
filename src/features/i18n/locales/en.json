@@ -384,8 +384,8 @@
     }
   },
   "CtaBanner": {
-    "desktopImage": "/home/cta/cta-banner-desktop.png",
-    "mobileImage": "/home/cta/cta-banner-mobile.png",
+    "desktopImage": "/home/cta/cta-banner-desktop-3.png",
+    "mobileImage": "/home/cta/cta-banner-mobile-3.png",
     "title": "Ready to create a stronger B2B growth strategy?",
     "text": "Tell us about your marketing goals and we’ll explore how data, content and campaigns can move your brand forward.",
     "ctaLabel": "Let's connect",
@@ -588,19 +588,19 @@
       "claude": {
         "label": "Claude",
         "href": "https://claude.ai/new?q=",
-        "icon": "/footer/claude-ai-icon.svg",
+        "icon": "/logo/ai-icons/claude-ai-icon.svg",
         "invertInDark": false
       },
       "chatgpt": {
         "label": "ChatGPT",
         "href": "https://chatgpt.com/?q=",
-        "icon": "/footer/chatgpt-icon.svg",
+        "icon": "/logo/ai-icons/chatgpt-icon.svg",
         "invertInDark": true
       },
       "gemini": {
         "label": "Gemini",
         "href": "https://gemini.google.com/app?q=",
-        "icon": "/footer/google-gemini-icon.svg",
+        "icon": "/logo/ai-icons/google-gemini-icon.svg",
         "invertInDark": false
       }
     },
@@ -1011,18 +1011,233 @@
       "href": "/contact"
     }
   },
-
-
-
-
-
-
-
-
-
-
-
-
+  "Contact": {
+    "hero": {
+      "title": "Seeing is believing.",
+      "description": "We’d love to show you a demo in action. Get specific use cases, personalized pricing, and answers to all your questions.",
+      "eyebrow": "Built for creativity, loved for efficiency",
+      "audienceLabel": "B2B audience connections"
+    },
+    "stats": {
+      "manualTasks": "Manual tasks eliminated",
+      "consistency": "Design consistency",
+      "assets": "Assets created"
+    },
+    "security": {
+      "heading": "Security",
+      "items": {
+        "soc2": {
+          "title": "SOC 2 Type II",
+          "description": "Certified security controls."
+        },
+        "oauth": {
+          "title": "Scoped OAuth",
+          "description": "Least-privilege access, per tool and per user."
+        },
+        "audit": {
+          "title": "Every action logged",
+          "description": "User, team, project, action, and outcome."
+        },
+        "sso": {
+          "title": "SSO & SCIM",
+          "description": "Single sign-on with directory-synced access."
+        }
+      }
+    },
+    "links": {
+      "existing": "Existing customer or support question? <support>Support</support>",
+      "exploring": "Just exploring? <docs>Docs</docs>"
+    },
+    "flip": {
+      "title": "Let’s talk",
+      "eyebrow": "Your Needs",
+      "bookCall": "Book a call"
+    },
+    "book": {
+      "title": "Book a call",
+      "eyebrow": "Choose a time for your invite",
+      "back": "Back to form",
+      "iframeTitle": "Book a call with our team"
+    },
+    "form": {
+      "fields": {
+        "firstName": {
+          "label": "First Name",
+          "placeholder": "Enter first name"
+        },
+        "lastName": {
+          "label": "Last Name",
+          "placeholder": "Enter last name"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "you@company.com"
+        },
+        "companyName": {
+          "label": "Company Name",
+          "placeholder": "Company name"
+        },
+        "jobTitle": {
+          "label": "Job Title",
+          "placeholder": "e.g. VP of Demand Gen"
+        },
+        "phoneNumber": {
+          "label": "Phone Number",
+          "placeholder": "Enter phone number"
+        },
+        "services": {
+          "label": "What do you need help with?",
+          "placeholder": "Select services..."
+        },
+        "message": {
+          "label": "How Can We Help?",
+          "placeholder": "Tell us about your goals, target audience, or timeline..."
+        }
+      },
+      "consent": "By submitting this form, you agree to our <privacy>Privacy Policy</privacy>.",
+      "success": "Thanks, we’ll be in touch shortly.",
+      "submit": "Send Message",
+      "genericError": "Could not send your message. Please try again."
+    }
+  },
+  "MediaKit": {
+    "hero": {
+      "title": "Everything you need to feature our work",
+      "lead": "Logos, brand guidelines, audience data and project highlights for press, partners and event teams.",
+      "cta": "Download media kit"
+    },
+    "form": {
+      "intro": "Choose a media kit and tell us where to send updates. Your download starts right after.",
+      "type": "Media kit type",
+      "email": "Email",
+      "emailPlaceholder": "name@company.com",
+      "jobTitle": "Job title",
+      "jobTitlePlaceholder": "Head of Partnerships",
+      "cancel": "Cancel",
+      "submit": "Download media kit",
+      "submitting": "Preparing download",
+      "emailRequired": "Please enter your email.",
+      "error": "Something went wrong. Please try again.",
+      "successTitle": "Your media kit is downloading.",
+      "successHint": "Nothing happened?",
+      "again": "Download again"
+    },
+    "types": {
+      "ENTERPRISE_CORPORATE": "Enterprise / Corporate Media Kits",
+      "PUBLISHER_MEDIA_PARTNER": "Publisher / Media Partner Kits",
+      "DEMAND_GEN_AGENCY": "Demand Gen / Agency Capability Kits",
+      "LEAD_GEN_SPONSORSHIP": "Lead Gen / Campaign Sponsorship Kits"
+    },
+    "stats": {
+      "ariaLabel": "Media kit statistics",
+      "headline": "The numbers behind the work",
+      "tabsLabel": "Media kit categories",
+      "cta": "Get the full media kit",
+      "categories": {
+        "audience": {
+          "label": "Audience",
+          "stats": {
+            "teams": "Teams connected",
+            "readers": "Newsletter readers",
+            "decisionMakers": "Decision makers"
+          },
+          "highlights": {
+            "subscribers": "48K subscribers",
+            "operations": "Operations leads",
+            "openRate": "41% open rate",
+            "energy": "Energy managers",
+            "countries": "18 countries"
+          }
+        },
+        "reach": {
+          "label": "Reach",
+          "stats": {
+            "visits": "Yearly site visits",
+            "press": "Press features",
+            "countries": "Countries"
+          },
+          "highlights": {
+            "articles": "120+ articles",
+            "visits": "2.4M visits",
+            "time": "3.1 min on site",
+            "inboxes": "48K inboxes",
+            "followers": "310K followers"
+          }
+        },
+        "impact": {
+          "label": "Impact",
+          "stats": {
+            "capacity": "Clean capacity",
+            "co2": "CO₂ avoided",
+            "projects": "Projects delivered"
+          },
+          "highlights": {
+            "installed": "340 MW installed",
+            "co2": "1.2M t CO₂ avoided",
+            "projects": "210+ projects",
+            "countries": "18 countries",
+            "communities": "Communities served"
+          }
+        },
+        "partners": {
+          "label": "Partners",
+          "stats": {
+            "partners": "Active partners",
+            "awards": "Industry awards",
+            "repeat": "Repeat clients"
+          },
+          "highlights": {
+            "partners": "85+ partners",
+            "awards": "12 awards",
+            "repeat": "94% repeat",
+            "reports": "Co-authored reports",
+            "events": "Joint events"
+          }
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Trusted by publishers, agencies and enterprise teams",
+      "lead": "Hear how partners, press and sponsors feel about working with us.",
+      "items": {
+        "enterprise": {
+          "quote": "The media kit gave our procurement team everything they needed in one download. with no back and forth.",
+          "name": "Aisha Raman",
+          "role": "Head of Marketing, Northwind"
+        },
+        "publisher": {
+          "quote": "Clear rate cards and placements made the partnership easy to approve.",
+          "name": "Daniel Okoye",
+          "role": "Partnerships Lead, Bright Press"
+        },
+        "agency": {
+          "quote": "Our clients get consistent assets and a clear process every time.",
+          "name": "Mei Tanaka",
+          "role": "Director, Kintsugi Agency"
+        },
+        "leadgen": {
+          "quote": "The sponsorship kit showed up front, so we could plan with confidence.",
+          "name": "Lucas Meyer",
+          "role": "Demand Gen Manager, Labsbo"
+        },
+        "events": {
+          "quote": "Fast replies, accurate numbers and a team that follows through.",
+          "name": "Priya Nair",
+          "role": "Event Marketing, OdeaoLabs"
+        },
+        "reporting": {
+          "quote": "Reporting is transparent and easy to share with leadership.",
+          "name": "Tom Becker",
+          "role": "VP Growth, Boxefi"
+        },
+        "partner": {
+          "quote": "Working with this team has been one of our strongest partnerships. The audience quality, the communication for the year.",
+          "name": "Sofia Alvarez",
+          "role": "CMO, Spectrum"
+        }
+      }
+    }
+  },
 
   "Hero": {
     "videoSrc": "/home/hero/hero.mp4",
@@ -1567,9 +1782,6 @@
       ]
     }
   },
-
-
-
   "About": {
     "meta": {
       "title": "About Us | Revvknew",

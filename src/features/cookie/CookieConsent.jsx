@@ -189,7 +189,7 @@ export function CookieConsent({ labels, categories }) {
           >
             {labels.acceptAll}
           </Button>
-          <Button
+          {/* <Button
             size="sm"
             variant="outline"
             fullWidth
@@ -197,31 +197,30 @@ export function CookieConsent({ labels, categories }) {
             onClick={() => commit('reject_all', () => false)}
           >
             {labels.rejectAll}
-          </Button>
+          </Button> */}
+          {expanded ? (
+            <Button
+              size="sm"
+              variant="soft"
+              fullWidth
+              className="sm:w-auto"
+              onClick={() => commit('custom', (id) => prefs[id])}
+            >
+              {labels.save}
+            </Button>
+          ) : (
+            <Button
+              size="sm"
+              variant="ghost"
+              fullWidth
+              className="text-muted-foreground sm:ms-auto sm:w-auto"
+              leftIcon={<IconSettings size={16} stroke={1.75} />}
+              onClick={() => setExpanded(true)}
+            >
+              {labels.manage}
+            </Button>
+          )}
         </div>
-
-        {expanded ? (
-          <Button
-            size="sm"
-            variant="soft"
-            fullWidth
-            className="sm:w-auto"
-            onClick={() => commit('custom', (id) => prefs[id])}
-          >
-            {labels.save}
-          </Button>
-        ) : (
-          <Button
-            size="sm"
-            variant="ghost"
-            fullWidth
-            className="text-muted-foreground sm:ms-auto sm:w-auto"
-            leftIcon={<IconSettings size={16} stroke={1.75} />}
-            onClick={() => setExpanded(true)}
-          >
-            {labels.manage}
-          </Button>
-        )}
       </div>
     </div>
   );

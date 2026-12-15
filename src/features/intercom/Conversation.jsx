@@ -45,7 +45,7 @@ export default function Conversation({
     const value = text.trim();
     if (!value || busy) return;
     setText('');
-    if (!(await onSend(value))) setText(value); // keep the text if sending failed
+    if (!(await onSend(value))) setText(value);
   };
 
   return (

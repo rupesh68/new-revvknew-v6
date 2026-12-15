@@ -398,6 +398,7 @@ export const ModelName = {
   ChatVisitor: 'ChatVisitor',
   ChatConversation: 'ChatConversation',
   ChatMessage: 'ChatMessage',
+  RequestMediaKit: 'RequestMediaKit',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -425,7 +426,8 @@ export type TypeMap<
       | 'contactUs'
       | 'chatVisitor'
       | 'chatConversation'
-      | 'chatMessage';
+      | 'chatMessage'
+      | 'requestMediaKit';
     txIsolationLevel: TransactionIsolationLevel;
   };
   model: {
@@ -1023,6 +1025,81 @@ export type TypeMap<
         };
       };
     };
+    RequestMediaKit: {
+      payload: Prisma.$RequestMediaKitPayload<ExtArgs>;
+      fields: Prisma.RequestMediaKitFieldRefs;
+      operations: {
+        findUnique: {
+          args: Prisma.RequestMediaKitFindUniqueArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload> | null;
+        };
+        findUniqueOrThrow: {
+          args: Prisma.RequestMediaKitFindUniqueOrThrowArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>;
+        };
+        findFirst: {
+          args: Prisma.RequestMediaKitFindFirstArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload> | null;
+        };
+        findFirstOrThrow: {
+          args: Prisma.RequestMediaKitFindFirstOrThrowArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>;
+        };
+        findMany: {
+          args: Prisma.RequestMediaKitFindManyArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>[];
+        };
+        create: {
+          args: Prisma.RequestMediaKitCreateArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>;
+        };
+        createMany: {
+          args: Prisma.RequestMediaKitCreateManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        createManyAndReturn: {
+          args: Prisma.RequestMediaKitCreateManyAndReturnArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>[];
+        };
+        delete: {
+          args: Prisma.RequestMediaKitDeleteArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>;
+        };
+        update: {
+          args: Prisma.RequestMediaKitUpdateArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>;
+        };
+        deleteMany: {
+          args: Prisma.RequestMediaKitDeleteManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        updateMany: {
+          args: Prisma.RequestMediaKitUpdateManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        updateManyAndReturn: {
+          args: Prisma.RequestMediaKitUpdateManyAndReturnArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>[];
+        };
+        upsert: {
+          args: Prisma.RequestMediaKitUpsertArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$RequestMediaKitPayload>;
+        };
+        aggregate: {
+          args: Prisma.RequestMediaKitAggregateArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.AggregateRequestMediaKit>;
+        };
+        groupBy: {
+          args: Prisma.RequestMediaKitGroupByArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.RequestMediaKitGroupByOutputType>[];
+        };
+        count: {
+          args: Prisma.RequestMediaKitCountArgs<ExtArgs>;
+          result:
+            runtime.Types.Utils.Optional<Prisma.RequestMediaKitCountAggregateOutputType> | number;
+        };
+      };
+    };
   };
 } & {
   other: {
@@ -1176,6 +1253,21 @@ export const ChatMessageScalarFieldEnum = {
 export type ChatMessageScalarFieldEnum =
   (typeof ChatMessageScalarFieldEnum)[keyof typeof ChatMessageScalarFieldEnum];
 
+export const RequestMediaKitScalarFieldEnum = {
+  id: 'id',
+  email: 'email',
+  jobTitle: 'jobTitle',
+  mediaKitType: 'mediaKitType',
+  message: 'message',
+  ipAddress: 'ipAddress',
+  status: 'status',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type RequestMediaKitScalarFieldEnum =
+  (typeof RequestMediaKitScalarFieldEnum)[keyof typeof RequestMediaKitScalarFieldEnum];
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc',
@@ -1249,6 +1341,22 @@ export type EnumPopupSizeFieldRefInput<$PrismaModel> = FieldRefInputType<$Prisma
  * Reference to a field of type 'Int'
  */
 export type IntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int'>;
+
+/**
+ * Reference to a field of type 'MediaKitType'
+ */
+export type EnumMediaKitTypeFieldRefInput<$PrismaModel> = FieldRefInputType<
+  $PrismaModel,
+  'MediaKitType'
+>;
+
+/**
+ * Reference to a field of type 'MediaKitRequestStatus'
+ */
+export type EnumMediaKitRequestStatusFieldRefInput<$PrismaModel> = FieldRefInputType<
+  $PrismaModel,
+  'MediaKitRequestStatus'
+>;
 
 /**
  * Reference to a field of type 'Float'
@@ -1420,6 +1528,7 @@ export type GlobalOmitConfig = {
   chatVisitor?: Prisma.ChatVisitorOmit;
   chatConversation?: Prisma.ChatConversationOmit;
   chatMessage?: Prisma.ChatMessageOmit;
+  requestMediaKit?: Prisma.RequestMediaKitOmit;
 };
 
 /* Types for Logging */

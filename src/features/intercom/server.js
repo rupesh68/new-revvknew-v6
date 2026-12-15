@@ -25,8 +25,14 @@ export const withMessages = { messages: { orderBy: { id: 'asc' } } };
 
 export const toClient = (conversation) => ({
   id: conversation.id,
+  createdAt: conversation.createdAt,
   updatedAt: conversation.updatedAt,
-  messages: conversation.messages.map(({ id, role, text }) => ({ id, role, text })),
+  messages: conversation.messages.map(({ id, role, text, createdAt }) => ({
+    id,
+    role,
+    text,
+    createdAt,
+  })),
   prompt: promptOf(conversation.step),
 });
 

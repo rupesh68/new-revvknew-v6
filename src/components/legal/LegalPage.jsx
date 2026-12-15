@@ -151,7 +151,7 @@ export default async function LegalPage({ namespace, variant }) {
                 <p className="text-sm font-medium text-accent-foreground">{help.title}</p>
                 <p className="text-xs leading-relaxed">{help.text}</p>
                 {help.button && <CookieSettingsButton>{help.button}</CookieSettingsButton>}
-                
+
                 <Button
                   href={help.href}
                   variant="link"

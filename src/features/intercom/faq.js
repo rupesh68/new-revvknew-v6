@@ -1,4 +1,3 @@
-// Answers for typed questions. Edit freely: the first matching entry wins.
 export const FAQ = [
   {
     match: /\b(price|pricing|cost|budget|quote)\b/i,

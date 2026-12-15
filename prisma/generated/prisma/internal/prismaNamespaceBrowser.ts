@@ -56,6 +56,7 @@ export const ModelName = {
   ChatVisitor: 'ChatVisitor',
   ChatConversation: 'ChatConversation',
   ChatMessage: 'ChatMessage',
+  RequestMediaKit: 'RequestMediaKit',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -187,6 +188,21 @@ export const ChatMessageScalarFieldEnum = {
 
 export type ChatMessageScalarFieldEnum =
   (typeof ChatMessageScalarFieldEnum)[keyof typeof ChatMessageScalarFieldEnum];
+
+export const RequestMediaKitScalarFieldEnum = {
+  id: 'id',
+  email: 'email',
+  jobTitle: 'jobTitle',
+  mediaKitType: 'mediaKitType',
+  message: 'message',
+  ipAddress: 'ipAddress',
+  status: 'status',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type RequestMediaKitScalarFieldEnum =
+  (typeof RequestMediaKitScalarFieldEnum)[keyof typeof RequestMediaKitScalarFieldEnum];
 
 export const SortOrder = {
   asc: 'asc',

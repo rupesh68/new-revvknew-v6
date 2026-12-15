@@ -1,5 +1,6 @@
 'use client';
 
+import { useTranslations } from 'next-intl';
 import Select from 'react-select';
 
 import { SERVICES } from '@/lib/contact';
@@ -28,8 +29,9 @@ const classNames = {
     }`,
   noOptionsMessage: () => 'p-3 text-sm text-muted-foreground',
 };
-
 export default function ServiceSelect({ value, onChange }) {
+  const t = useTranslations('Contact.form.fields.services');
+
   return (
     <Select
       unstyled
@@ -41,7 +43,7 @@ export default function ServiceSelect({ value, onChange }) {
       onChange={(selected) => onChange(selected.map((o) => o.value))}
       closeMenuOnSelect={false}
       hideSelectedOptions={false}
-      placeholder="Select services..."
+      placeholder={t('placeholder')}
       classNames={classNames}
     />
   );

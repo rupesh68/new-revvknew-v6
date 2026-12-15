@@ -5,14 +5,13 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { chatApi } from './api';
 
 export function useChat(user) {
-  const [home, setHome] = useState(null); // { visitor, conversations }
+  const [home, setHome] = useState(null);
   const [conversation, setConversation] = useState(null);
   const [busy, setBusy] = useState(false);
-  const [pending, setPending] = useState(''); // the message being sent
+  const [pending, setPending] = useState('');
   const [error, setError] = useState('');
   const lock = useRef(false);
 
-  // runs one request at a time and reports errors in one place
   const run = useCallback(async (task) => {
     if (lock.current) return false;
     lock.current = true;
@@ -39,7 +38,6 @@ export function useChat(user) {
     [],
   );
 
-  // prefetch the visitor in the background, so the chat opens ready
   useEffect(() => {
     const timer = setTimeout(loadHome, 1500);
     return () => clearTimeout(timer);

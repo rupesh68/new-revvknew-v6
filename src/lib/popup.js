@@ -33,6 +33,3 @@ export function parsePopup(input, { partial = false } = {}) {
   if (!Object.keys(data).length) return { error: 'Nothing to save' };
   return { data };
 }
-
-export const getClientIp = (request) =>
-  request.headers.get('x-forwarded-for')?.split(',')[0].trim() || null;

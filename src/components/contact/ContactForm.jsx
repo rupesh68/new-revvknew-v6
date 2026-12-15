@@ -1,6 +1,7 @@
 'use client';
 
 import { IconArrowRight, IconCheck } from '@tabler/icons-react';
+import { useTranslations } from 'next-intl';
 import Link from 'next/link';
 import { useState } from 'react';
 
@@ -23,6 +24,7 @@ const EMPTY = {
 };
 
 export default function ContactForm() {
+  const t = useTranslations('Contact.form');
   const [values, setValues] = useState(EMPTY);
   const [status, setStatus] = useState('idle');
   const [error, setError] = useState('');
@@ -39,6 +41,7 @@ export default function ContactForm() {
     value: values[name],
     onChange: (e) => set(name, e.target.value),
     className: inputClass,
+    placeholder: t(`fields.${name}.placeholder`),
   });
 
   const submit = async (e) => {
@@ -61,66 +64,46 @@ export default function ContactForm() {
       setStatus('sent');
     } catch (err) {
       setStatus('idle');
-      setError(err.message || 'Could not send your message. Please try again.');
+      setError(err.message || t('genericError'));
     }
   };
 
   return (
     <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2 sm:gap-5">
-      <Field id="firstName" label="First Name" required>
-        <input
-          {...bind('firstName', MAX.name)}
-          required
-          autoComplete="given-name"
-          placeholder="Enter first name"
-        />
+      <Field id="firstName" label={t('fields.firstName.label')} required>
+        <input {...bind('firstName', MAX.name)} required autoComplete="given-name" />
       </Field>
-      <Field id="lastName" label="Last Name" required>
-        <input
-          {...bind('lastName', MAX.name)}
-          required
-          autoComplete="family-name"
-          placeholder="Enter last name"
-        />
+      <Field id="lastName" label={t('fields.lastName.label')} required>
+        <input {...bind('lastName', MAX.name)} required autoComplete="family-name" />
       </Field>
-      <Field id="email" label="Email Address" required className="sm:col-span-2">
-        <input
-          {...bind('email', MAX.email)}
-          type="email"
-          required
-          autoComplete="email"
-          placeholder="you@company.com"
-        />
+      <Field id="email" label={t('fields.email.label')} required className="sm:col-span-2">
+        <input {...bind('email', MAX.email)} type="email" required autoComplete="email" />
       </Field>
-      <Field id="companyName" label="Company Name">
-        <input
-          {...bind('companyName', MAX.work)}
-          autoComplete="organization"
-          placeholder="Company name"
-        />
+      <Field id="companyName" label={t('fields.companyName.label')}>
+        <input {...bind('companyName', MAX.work)} autoComplete="organization" />
       </Field>
-      <Field id="jobTitle" label="Job Title">
-        <input
-          {...bind('jobTitle', MAX.work)}
-          autoComplete="organization-title"
-          placeholder="e.g. VP of Demand Gen"
-        />
+      <Field id="jobTitle" label={t('fields.jobTitle.label')}>
+        <input {...bind('jobTitle', MAX.work)} autoComplete="organization-title" />
       </Field>
-      <Field id="phoneNumber" label="Phone Number" required className="sm:col-span-2">
+      <Field
+        id="phoneNumber"
+        label={t('fields.phoneNumber.label')}
+        required
+        className="sm:col-span-2"
+      >
         <PhoneField
           id="phoneNumber"
           value={values.phoneNumber}
           onChange={(phone) => set('phoneNumber', phone)}
         />
       </Field>
-      <Field id="services" label="What do you need help with?" className="sm:col-span-2">
+      <Field id="services" label={t('fields.services.label')} className="sm:col-span-2">
         <ServiceSelect value={values.services} onChange={(s) => set('services', s)} />
       </Field>
-      <Field id="message" label="How Can We Help?" className="sm:col-span-2">
+      <Field id="message" label={t('fields.message.label')} className="sm:col-span-2">
         <textarea
           {...bind('message', MAX.message)}
           rows={4}
-          placeholder="Tell us about your goals, target audience, or timeline..."
           className={`${inputClass} h-auto resize-y py-3 leading-relaxed`}
         />
       </Field>
@@ -136,11 +119,17 @@ export default function ContactForm() {
       />
 
       <p className="text-xs text-muted-foreground sm:col-span-2">
-        By submitting this form, you agree to our{' '}
-        <Link href="/privacy" target="_blank" className="text-primary underline underline-offset-4">
-          Privacy Policy
-        </Link>
-        .
+        {t.rich('consent', {
+          privacy: (chunks) => (
+            <Link
+              href="/privacy"
+              target="_blank"
+              className="text-primary underline underline-offset-4"
+            >
+              {chunks}
+            </Link>
+          ),
+        })}
       </p>
 
       {error && (
@@ -157,7 +146,7 @@ export default function ContactForm() {
           {status === 'sent' && (
             <>
               <IconCheck size={16} stroke={2} aria-hidden="true" />
-              Thanks, we&rsquo;ll be in touch shortly.
+              {t('success')}
             </>
           )}
         </p>
@@ -170,7 +159,7 @@ export default function ContactForm() {
           iconMotion="arrow"
           className="w-full sm:w-auto"
         >
-          Send Message
+          {t('submit')}
         </Button>
       </div>
     </form>

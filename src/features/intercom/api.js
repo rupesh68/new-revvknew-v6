@@ -1,4 +1,3 @@
-// small fetch wrapper for the chat endpoints
 export async function chatApi(path = '', body) {
   const res = await fetch(`/api/intercom${path}`, {
     method: body ? 'POST' : 'GET',

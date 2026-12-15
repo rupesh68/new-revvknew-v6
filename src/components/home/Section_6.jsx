@@ -42,7 +42,7 @@ function CaseStudyLogo({ src, company, className = '' }) {
 
     <>
       <Image
-        src={`/footer/propertylogos/media-property-light/${src}`}
+        src={`/logo/media-property-light/${src}`}
         alt={company}
         width={128}
         height={32}
@@ -51,7 +51,7 @@ function CaseStudyLogo({ src, company, className = '' }) {
       />
 
       <Image
-        src={`/footer/propertylogos/media-property-dark/${src}`}
+        src={`/logo/media-property-dark/${src}`}
         alt=""
         aria-hidden="true"
         width={128}

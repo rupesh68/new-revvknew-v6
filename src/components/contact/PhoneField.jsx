@@ -1,5 +1,6 @@
 'use client';
 
+import { useTranslations } from 'next-intl';
 import PhoneInput from 'react-phone-number-input';
 import flags from 'react-phone-number-input/flags';
 import 'react-phone-number-input/style.css';
@@ -7,6 +8,8 @@ import 'react-phone-number-input/style.css';
 import { inputClass } from './Field';
 
 export default function PhoneField({ id, value, onChange }) {
+  const t = useTranslations('Contact.form.fields.phoneNumber');
+
   return (
     <PhoneInput
       id={id}
@@ -16,7 +19,7 @@ export default function PhoneField({ id, value, onChange }) {
       flags={flags}
       required
       autoComplete="tel"
-      placeholder="Enter phone number"
+      placeholder={t('placeholder')}
       value={value}
       onChange={(phone) => onChange(phone ?? '')}
       numberInputProps={{ className: `${inputClass} min-w-0 flex-1` }}

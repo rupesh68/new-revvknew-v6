@@ -126,7 +126,7 @@ model ChatConversation {
 }
 
 model ChatMessage {
-  id             Int              @id @default(autoincrement())
+  id             String           @id @default(cuid())
   conversationId String
   conversation   ChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
   role           String
@@ -134,4 +134,33 @@ model ChatMessage {
   createdAt      DateTime         @default(now())
 
   @@index([conversationId])
+}
+
+enum MediaKitType {
+  ENTERPRISE_CORPORATE
+  PUBLISHER_MEDIA_PARTNER
+  DEMAND_GEN_AGENCY
+  LEAD_GEN_SPONSORSHIP
+}
+
+enum MediaKitRequestStatus {
+  PENDING
+  SENT
+  FAILED
+}
+
+model RequestMediaKit {
+  id           String                @id @default(cuid())
+  email        String
+  jobTitle     String?
+  mediaKitType MediaKitType
+  message      String?
+  ipAddress    String?
+  status       MediaKitRequestStatus @default(PENDING)
+  createdAt    DateTime              @default(now())
+  updatedAt    DateTime              @updatedAt
+
+  @@index([email])
+  @@index([status, createdAt])
+  @@index([mediaKitType])
 }
