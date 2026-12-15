@@ -35,26 +35,50 @@ function NavItem({ label, desc, icon: Icon, href }) {
   );
 }
 
+// function PromoCard({ title, desc, image, imageAlt, href }) {
+//   return (
+//     <Link href={href} className="panel-card group">
+//       <div className="px-4 py-3.5">
+//         <p className="panel-card-title">{title}</p>
+//         <p className="panel-card-desc">{desc}</p>
+//       </div>
+//       <div className="panel-thumb relative h-38">
+//         <Image
+//           src={image}
+//           alt={imageAlt}
+//           fill
+//           sizes="(max-width: 768px) 100vw, 33vw"
+//           className="panel-card-img"
+//         />
+//       </div>
+//     </Link>
+//   );
+// }
 function PromoCard({ title, desc, image, imageAlt, href }) {
   return (
-    <Link href={href} className="panel-card group">
-      <div className="px-4 py-3.5">
-        <p className="panel-card-title">{title}</p>
-        <p className="panel-card-desc">{desc}</p>
-      </div>
-      <div className="panel-thumb relative h-38">
+    <Link href={href} className="panel-card group relative overflow-hidden">
+      {/* Image fills the whole card */}
+      <div className="panel-thumb relative h-full min-h-50">
         <Image
           src={image}
           alt={imageAlt}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
-          className="panel-card-img"
+          className="panel-card-img object-cover"
         />
+      </div>
+
+      {/* Bottom-to-top shadow, 25% of card height */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/90 to-transparent" />
+
+      {/* Title + description over the image */}
+      <div className="absolute inset-x-0 bottom-0 px-4 py-3.5">
+        <p className="panel-card-title text-white">{title}</p>
+        <p className="panel-card-desc text-white/90">{desc}</p>
       </div>
     </Link>
   );
 }
-
 export default function VerticalsPanel() {
   const messages = useMessages();
   const { productsTitle, platformTitle, products, platform, guide, cards } =
