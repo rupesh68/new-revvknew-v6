@@ -41,3 +41,12 @@ export const PageType = {
 } as const;
 
 export type PageType = (typeof PageType)[keyof typeof PageType];
+
+export const ResourceType = {
+  BLOG: 'BLOG',
+  CASESTUDIES: 'CASESTUDIES',
+  RESEARCH: 'RESEARCH',
+  WHITEPAPER: 'WHITEPAPER',
+} as const;
+
+export type ResourceType = (typeof ResourceType)[keyof typeof ResourceType];

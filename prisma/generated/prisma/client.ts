@@ -94,3 +94,8 @@ export type RequestMediaKit = Prisma.RequestMediaKitModel;
  *
  */
 export type ServicePage = Prisma.ServicePageModel;
+/**
+ * Model ResourcePage
+ *
+ */
+export type ResourcePage = Prisma.ResourcePageModel;

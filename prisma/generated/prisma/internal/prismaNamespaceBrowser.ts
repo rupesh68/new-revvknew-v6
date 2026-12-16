@@ -58,6 +58,7 @@ export const ModelName = {
   ChatMessage: 'ChatMessage',
   RequestMediaKit: 'RequestMediaKit',
   ServicePage: 'ServicePage',
+  ResourcePage: 'ResourcePage',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -221,6 +222,27 @@ export const ServicePageScalarFieldEnum = {
 export type ServicePageScalarFieldEnum =
   (typeof ServicePageScalarFieldEnum)[keyof typeof ServicePageScalarFieldEnum];
 
+export const ResourcePageScalarFieldEnum = {
+  id: 'id',
+  type: 'type',
+  slug: 'slug',
+  title: 'title',
+  excerpt: 'excerpt',
+  imageUrl: 'imageUrl',
+  fileUrl: 'fileUrl',
+  content: 'content',
+  author: 'author',
+  tags: 'tags',
+  seo: 'seo',
+  metadata: 'metadata',
+  publishedAt: 'publishedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type ResourcePageScalarFieldEnum =
+  (typeof ResourcePageScalarFieldEnum)[keyof typeof ResourcePageScalarFieldEnum];
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc',
@@ -233,6 +255,14 @@ export const JsonNullValueInput = {
 } as const;
 
 export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput];
+
+export const NullableJsonNullValueInput = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+} as const;
+
+export type NullableJsonNullValueInput =
+  (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput];
 
 export const NullsOrder = {
   first: 'first',

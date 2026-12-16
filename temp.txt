@@ -52,3 +52,23 @@
     }
   ]
 }
+
+
+{
+  "type": "BLOG",
+  "title": "How to Generate B2B Leads with Email Marketing",
+  "excerpt": "A practical guide to email campaigns that bring in qualified B2B leads.",
+  "imageUrl": "https://picsum.photos/seed/blog/1200/630",
+  "content": [
+    { "id": "b1", "type": "heading", "data": { "level": 2, "text": "Why email works for B2B" } },
+    { "id": "b2", "type": "paragraph", "data": { "text": "Email lets you reach decision-makers directly and nurture them through a long buying cycle." } },
+    { "id": "b3", "type": "image", "data": { "url": "https://picsum.photos/seed/funnel/800/450", "alt": "Email marketing funnel", "caption": "From prospect to qualified lead" } },
+    { "id": "b4", "type": "list", "data": { "style": "ordered", "items": ["Define your ideal customer profile", "Build a verified contact list", "Segment by industry", "Run a nurture sequence"] } },
+    { "id": "b5", "type": "code", "data": { "language": "html", "code": "<a href=\"https://example.com/demo?utm_source=email\">Book a demo</a>" } }
+  ],
+  "author": { "name": "Priya Sharma", "role": "Demand Gen Manager", "avatarUrl": "https://i.pravatar.cc/150?img=5" },
+  "tags": ["b2b", "email-marketing", "lead-generation"],
+  "seo": { "title": "B2B Lead Generation with Email Marketing", "description": "Learn how to generate qualified B2B leads with email." },
+  "metadata": { "industry": "SaaS" },
+  "publishedAt": "2026-12-01T10:00:00.000Z"
+}

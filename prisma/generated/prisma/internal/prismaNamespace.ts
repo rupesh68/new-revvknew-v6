@@ -400,6 +400,7 @@ export const ModelName = {
   ChatMessage: 'ChatMessage',
   RequestMediaKit: 'RequestMediaKit',
   ServicePage: 'ServicePage',
+  ResourcePage: 'ResourcePage',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -429,7 +430,8 @@ export type TypeMap<
       | 'chatConversation'
       | 'chatMessage'
       | 'requestMediaKit'
-      | 'servicePage';
+      | 'servicePage'
+      | 'resourcePage';
     txIsolationLevel: TransactionIsolationLevel;
   };
   model: {
@@ -1176,6 +1178,81 @@ export type TypeMap<
         };
       };
     };
+    ResourcePage: {
+      payload: Prisma.$ResourcePagePayload<ExtArgs>;
+      fields: Prisma.ResourcePageFieldRefs;
+      operations: {
+        findUnique: {
+          args: Prisma.ResourcePageFindUniqueArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload> | null;
+        };
+        findUniqueOrThrow: {
+          args: Prisma.ResourcePageFindUniqueOrThrowArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>;
+        };
+        findFirst: {
+          args: Prisma.ResourcePageFindFirstArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload> | null;
+        };
+        findFirstOrThrow: {
+          args: Prisma.ResourcePageFindFirstOrThrowArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>;
+        };
+        findMany: {
+          args: Prisma.ResourcePageFindManyArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>[];
+        };
+        create: {
+          args: Prisma.ResourcePageCreateArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>;
+        };
+        createMany: {
+          args: Prisma.ResourcePageCreateManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        createManyAndReturn: {
+          args: Prisma.ResourcePageCreateManyAndReturnArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>[];
+        };
+        delete: {
+          args: Prisma.ResourcePageDeleteArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>;
+        };
+        update: {
+          args: Prisma.ResourcePageUpdateArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>;
+        };
+        deleteMany: {
+          args: Prisma.ResourcePageDeleteManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        updateMany: {
+          args: Prisma.ResourcePageUpdateManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        updateManyAndReturn: {
+          args: Prisma.ResourcePageUpdateManyAndReturnArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>[];
+        };
+        upsert: {
+          args: Prisma.ResourcePageUpsertArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ResourcePagePayload>;
+        };
+        aggregate: {
+          args: Prisma.ResourcePageAggregateArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.AggregateResourcePage>;
+        };
+        groupBy: {
+          args: Prisma.ResourcePageGroupByArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.ResourcePageGroupByOutputType>[];
+        };
+        count: {
+          args: Prisma.ResourcePageCountArgs<ExtArgs>;
+          result:
+            runtime.Types.Utils.Optional<Prisma.ResourcePageCountAggregateOutputType> | number;
+        };
+      };
+    };
   };
 } & {
   other: {
@@ -1360,6 +1437,27 @@ export const ServicePageScalarFieldEnum = {
 export type ServicePageScalarFieldEnum =
   (typeof ServicePageScalarFieldEnum)[keyof typeof ServicePageScalarFieldEnum];
 
+export const ResourcePageScalarFieldEnum = {
+  id: 'id',
+  type: 'type',
+  slug: 'slug',
+  title: 'title',
+  excerpt: 'excerpt',
+  imageUrl: 'imageUrl',
+  fileUrl: 'fileUrl',
+  content: 'content',
+  author: 'author',
+  tags: 'tags',
+  seo: 'seo',
+  metadata: 'metadata',
+  publishedAt: 'publishedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type ResourcePageScalarFieldEnum =
+  (typeof ResourcePageScalarFieldEnum)[keyof typeof ResourcePageScalarFieldEnum];
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc',
@@ -1372,6 +1470,14 @@ export const JsonNullValueInput = {
 } as const;
 
 export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput];
+
+export const NullableJsonNullValueInput = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+} as const;
+
+export type NullableJsonNullValueInput =
+  (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput];
 
 export const NullsOrder = {
   first: 'first',
@@ -1454,6 +1560,14 @@ export type EnumMediaKitRequestStatusFieldRefInput<$PrismaModel> = FieldRefInput
  * Reference to a field of type 'PageType'
  */
 export type EnumPageTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'PageType'>;
+
+/**
+ * Reference to a field of type 'ResourceType'
+ */
+export type EnumResourceTypeFieldRefInput<$PrismaModel> = FieldRefInputType<
+  $PrismaModel,
+  'ResourceType'
+>;
 
 /**
  * Reference to a field of type 'Float'
@@ -1627,6 +1741,7 @@ export type GlobalOmitConfig = {
   chatMessage?: Prisma.ChatMessageOmit;
   requestMediaKit?: Prisma.RequestMediaKitOmit;
   servicePage?: Prisma.ServicePageOmit;
+  resourcePage?: Prisma.ResourcePageOmit;
 };
 
 /* Types for Logging */
