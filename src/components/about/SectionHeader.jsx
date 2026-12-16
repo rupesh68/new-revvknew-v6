@@ -1,13 +1,20 @@
-export default function SectionHeader({ id, eyebrow, title, description }) {
+import { cn } from '@/lib/cn';
+
+export default function SectionHeader({
+  id,
+  eyebrow,
+  title,
+  description,
+  align = 'left',
+  className,
+}) {
   return (
-    <header className="mx-auto mb-10 max-w-2xl text-center sm:mb-14">
-      <p className="mb-3 text-xs font-semibold tracking-widest text-primary uppercase">{eyebrow}</p>
-      <h2 id={id} className="text-3xl font-medium tracking-tight text-balance sm:text-5xl">
+    <div className={cn('section-head', align === 'center' && 'mx-auto text-center', className)}>
+      {eyebrow && <p className="section-eyebrow">{eyebrow}</p>}
+      <h2 id={id} className="section-title">
         {title}
       </h2>
-      {description && (
-        <p className="mt-4 text-base text-pretty text-muted-foreground sm:text-lg">{description}</p>
-      )}
-    </header>
+      {description && <p className="section-lead">{description}</p>}
+    </div>
   );
 }

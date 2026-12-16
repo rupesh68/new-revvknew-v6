@@ -1,7 +1,6 @@
 'use client';
 
 import { IconSettings } from '@tabler/icons-react';
-
 import { Button } from '@/components/ui/Button';
 import { openCookieSettings } from '@/features/cookie/CookieConsent';
 

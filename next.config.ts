@@ -16,6 +16,14 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+      },
+    ],
+  },
 };
 const withNextIntl = createNextIntlPlugin('./src/features/i18n/request.js');
 

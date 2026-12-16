@@ -1238,6 +1238,292 @@
       }
     }
   },
+  "About": {
+    "intro": {
+      "eyebrow": "About Lumen Studio",
+      "title": "We design digital products people actually enjoy using",
+      "description": "Lumen is an independent studio of designers, motion artists and engineers. We help ambitious teams turn fuzzy ideas into products that look sharp, feel alive and ship on time.",
+      "primary_label": "See our results",
+      "primary_href": "#results",
+      "secondary_label": "How we work",
+      "secondary_href": "#workflow",
+      "pillars": ["Brand", "Product", "Motion", "Engineering"],
+      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80",
+      "image_alt": "The Lumen team collaborating around laptops in a bright studio"
+    },
+    "numbers": {
+      "eyebrow": "Our impact",
+      "title_1": "We partner with founders",
+      "title_2": "and product teams",
+      "title_3": "to ship work that moves the needle.",
+      "pill_images": [
+        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+      ],
+      "description": "Fourteen years, one idea: great craft compounds. Here is what that looks like in numbers.",
+      "stats": [
+        { "value": "120+", "label": "Projects shipped" },
+        { "value": "14", "label": "Years in business" },
+        { "value": "98%", "label": "Client retention" },
+        { "value": "$48M", "label": "Revenue influenced" }
+      ],
+      "testimonials": [
+        {
+          "quote": "Lumen felt like an extension of our own team. They challenged our assumptions and still hit every deadline.",
+          "name": "Priya Nair",
+          "role": "Head of Product, Finlo"
+        },
+        {
+          "quote": "The motion system they built is the reason our product finally feels premium. Support tickets about confusion dropped overnight.",
+          "name": "Marcus Heller",
+          "role": "CEO, Orbitly"
+        }
+      ]
+    },
+    "services": {
+      "label": "(Services)",
+      "intro": "From core brand foundations to cross-functional moments.",
+      "cta_label": "Let's work together",
+      "cta_href": "#contact",
+      "items": [
+        {
+          "id": "identities",
+          "indexLabel": "1",
+          "category": "(Identities)",
+          "headline": "Creating motion identities that are compelling and distinct.",
+          "description": "We craft motion identities that embody the core and character of brands. Each identity is created with intention: distinct, differentiated and scalable into broader systems.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Designer sketching a brand identity at a desk"
+          }
+        },
+        {
+          "id": "systems",
+          "indexLabel": "2",
+          "category": "(Systems)",
+          "headline": "Building motion systems that scale your identity.",
+          "description": "We build motion systems that scale across formats, teams and touchpoints, keeping everything consistent through detailed guidelines and toolkits.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Team reviewing a design system on laptops"
+          }
+        },
+        {
+          "id": "guidelines",
+          "indexLabel": "3",
+          "category": "(Guidelines)",
+          "headline": "Developing motion guidelines that ensure consistency and excellence.",
+          "description": "We write best practices and documentation that empower internal and external teams to keep the identity consistent and the output at the highest standard.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Laptop showing documentation and code"
+          }
+        },
+        {
+          "id": "toolkits",
+          "indexLabel": "4",
+          "category": "(Toolkits)",
+          "headline": "Delivering production-ready motion toolkits for product teams.",
+          "description": "We translate motion principles into reusable code tokens, easing curves and component libraries, bridging design and engineering without friction.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Developers working on a component library"
+          }
+        },
+        {
+          "id": "direction",
+          "indexLabel": "5",
+          "category": "(Direction)",
+          "headline": "Directing launch films and kinetic moments that move audiences.",
+          "description": "We art-direct flagship brand films, product reveals and interactive web moments built to capture attention and elevate every launch.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Presenter showing a brand film on a large screen"
+          }
+        },
+        {
+          "id": "prototyping",
+          "indexLabel": "6",
+          "category": "(Prototyping)",
+          "headline": "Validating tactile micro-interactions before a single line ships.",
+          "description": "We build high-frequency interactive prototypes with real physics, gesture responsiveness and haptic timing to de-risk complex product flows.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Laptop and devices used for interactive prototyping"
+          }
+        },
+        {
+          "id": "spatial",
+          "indexLabel": "7",
+          "category": "(3D & WebGL)",
+          "headline": "Crafting real-time shaders and spatial experiences for the web.",
+          "description": "We blend GPU-accelerated shaders, depth-aware lighting and 60fps canvas choreography to create signature digital flagships.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Close-up of a circuit board representing GPU hardware"
+          }
+        },
+        {
+          "id": "designops",
+          "indexLabel": "8",
+          "category": "(Design Ops)",
+          "headline": "Automating motion tokens from Figma straight to production repos.",
+          "description": "We wire versioned animation specs, spring presets and automated visual regression pipelines so design and code never drift apart.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Analytics dashboard on a laptop screen"
+          }
+        }
+      ]
+    },
+    "principles": {
+      "eyebrow": "How we think",
+      "title": "Six principles behind every project",
+      "description": "Tools change every year. These habits do not, and they are why clients keep coming back.",
+      "items": [
+        {
+          "icon": "IconTopologyStar3",
+          "title": "Start from the system",
+          "description": "We map the whole product before designing a single screen, so every decision fits a bigger picture."
+        },
+        {
+          "icon": "IconFileCode2",
+          "title": "Design and code stay in sync",
+          "description": "Designers and engineers share one source of truth, so what ships matches what was approved."
+        },
+        {
+          "icon": "IconActivity",
+          "title": "Progress you can see",
+          "description": "Weekly demos on a live build mean no surprises, and feedback always lands on something real."
+        },
+        {
+          "icon": "IconKey",
+          "title": "Ownership is yours",
+          "description": "Every file, token and line of code is handed over cleanly. You never depend on us to keep shipping."
+        },
+        {
+          "icon": "IconBolt",
+          "title": "Small teams, fast loops",
+          "description": "A senior crew of four to six people moves faster than a bench of twenty, with less overhead."
+        },
+        {
+          "icon": "IconTerminal2",
+          "title": "Measured outcomes",
+          "description": "We agree on success metrics up front and report against them after launch, not just at kickoff."
+        }
+      ]
+    },
+    "workflow": {
+      "eyebrow": "Our process",
+      "title": "A clear path from first call to launch",
+      "description": "Four steps, one team, no handoff gaps. Here is how an engagement usually unfolds.",
+      "steps": [
+        {
+          "title": "Discover",
+          "body": "We interview stakeholders, audit what exists and define the problem worth solving, then agree on goals and metrics.",
+          "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+          "image_alt": "Team discussing goals around a table"
+        },
+        {
+          "title": "Design",
+          "body": "Concepts become clickable prototypes quickly. We test with real users and refine until the direction is obvious.",
+          "image": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80",
+          "image_alt": "Designer refining interface concepts"
+        },
+        {
+          "title": "Build",
+          "body": "Engineers work next to designers in the same sprint. Components, motion and content ship together in production code.",
+          "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+          "image_alt": "Developer coding on a laptop"
+        },
+        {
+          "title": "Launch and learn",
+          "body": "We release, measure and iterate. After launch we stay on to tune performance and train your team to run it alone.",
+          "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80",
+          "image_alt": "Presentation of launch results to a team"
+        }
+      ]
+    },
+    "results": {
+      "eyebrow": "Case studies",
+      "title": "Real results for real teams",
+      "description": "A few of the outcomes our clients are proudest of, in their own words.",
+      "items": [
+        {
+          "id": 1,
+          "headline": "Unified design system workflow",
+          "quote": "Lumen gave our design and engineering teams one shared language. Components are reusable and consistent, and we now ship features noticeably faster.",
+          "name": "Aarav Mehta",
+          "role": "Frontend Lead, Finlo",
+          "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
+          "icon": "IconDeviceDesktop",
+          "metrics": [
+            { "value": "40%", "label": "Faster delivery", "sub": "Feature shipping speed" },
+            { "value": "95%", "label": "Developer satisfaction", "sub": "Based on internal survey" }
+          ]
+        },
+        {
+          "id": 2,
+          "headline": "Intuitive dashboard experience",
+          "quote": "The new dashboard removed the constant context switching. Our ops team has far better clarity across every project we run.",
+          "name": "Sophia Patel",
+          "role": "Operations Manager, Orbitly",
+          "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80",
+          "icon": "IconLayoutDashboard",
+          "metrics": [
+            { "value": "3.5x", "label": "Efficiency gain", "sub": "Across workflows" },
+            { "value": "70%", "label": "Fewer errors", "sub": "In daily reporting" }
+          ]
+        },
+        {
+          "id": 3,
+          "headline": "Seamless team collaboration",
+          "quote": "The collaboration tooling changed how we communicate. Everything is more transparent and new hires are productive in days, not weeks.",
+          "name": "David Liu",
+          "role": "Team Lead, Northbeam",
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80",
+          "icon": "IconUsers",
+          "metrics": [
+            { "value": "2x", "label": "Faster onboarding", "sub": "For new hires" },
+            { "value": "88%", "label": "Collaboration boost", "sub": "Teamwide adoption" }
+          ]
+        }
+      ]
+    },
+    "network": {
+      "eyebrow": "Our media network",
+      "title": "Ideas and insights across industries",
+      "description": "Focused platforms covering technology, leadership and business trends.",
+      "cta": "Explore platform",
+      "platforms": [
+        {
+          "company": "CXO Tech Hub",
+          "logo": "cxotechhub.svg",
+          "image": "/about/shader-banner.jpg",
+          "link": "https://example.com",
+          "tags": "Technology / Business leadership",
+          "title": "Technology insights for modern leaders",
+          "subtitle": "Innovation, leadership and enterprise technology."
+        },
+        {
+          "company": "Data Center Allianz",
+          "logo": "datacenterallianz.svg",
+          "link": "https://example.com",
+          "tags": "Data centers / Digital infrastructure",
+          "title": "Inside the future of digital infrastructure",
+          "subtitle": "Data centers, cloud and infrastructure trends."
+        },
+        {
+          "company": "Digital Technologi",
+          "logo": "digitaltechnologi.svg",
+          "link": "https://example.com",
+          "tags": "Digital innovation / Emerging technology",
+          "title": "Ideas shaping digital business",
+          "subtitle": "New technology and what it means for companies."
+        }
+      ]
+    }
+  },
 
   "Hero": {
     "videoSrc": "/home/hero/hero.mp4",
@@ -1780,123 +2066,6 @@
           "img": "/home/section_10/image-5.jpg"
         }
       ]
-    }
-  },
-  "About": {
-    "meta": {
-      "title": "About Us | Revvknew",
-      "description": "Revvknew helps B2B teams reach the right accounts through demand generation, content and our own media platforms."
-    },
-    "hero": {
-      "eyebrow": "About Revvknew",
-      "title": "We help B2B teams reach the buyers who matter.",
-      "description": "Revvknew brings demand generation, account data and industry media together, so your marketing reaches the right companies and your sales team gets conversations worth having.",
-      "primary_label": "Talk to our team",
-      "primary_href": "/contact-us",
-      "secondary_label": "See how we work",
-      "secondary_href": "#how-we-work",
-      "image": "/about/hero-banner.webp",
-      "image_alt": "People working together",
-      "pillars": ["Demand generation", "Lead generation", "Content syndication", "Intent data"]
-    },
-    "impact": {
-      "eyebrow": "Our impact",
-      "title_1": "We work with growing companies",
-      "title_2": "and the teams behind them",
-      "title_3": "to turn interest into pipeline.",
-      "description": "We stay close to your sales and marketing teams, from the first target list to the follow-up.",
-      "stats": [
-        {
-          "value": "300+",
-          "label": "Companies supported"
-        },
-        {
-          "value": "800+",
-          "label": "Projects completed"
-        },
-        {
-          "value": "99%",
-          "label": "Happy customers"
-        },
-        {
-          "value": "10+",
-          "label": "Industry awards"
-        }
-      ],
-      "testimonials": []
-    },
-    "process": {
-      "eyebrow": "How we work",
-      "title": "From target list to sales conversation",
-      "description": "Four clear steps. Scroll to see each one.",
-      "steps": [
-        {
-          "title": "Find the right accounts",
-          "body": "We agree on your ideal customer, then build an account list around industry, size, role and intent signals.",
-          "image": "/about/step-1.svg",
-          "image_alt": "A list of target accounts"
-        },
-        {
-          "title": "Reach them with useful content",
-          "body": "Email, content syndication and our media platforms put your message in front of the people who make the decision.",
-          "image": "/about/step-2.svg",
-          "image_alt": "Content being sent to several channels"
-        },
-        {
-          "title": "Qualify every lead",
-          "body": "We check each response against criteria you approve, such as budget, authority, need and timing.",
-          "image": "/about/step-3.svg",
-          "image_alt": "Leads passing through a qualification funnel"
-        },
-        {
-          "title": "Measure and improve",
-          "body": "You see what is working, and we adjust the audience, message and channels as the campaign runs.",
-          "image": "/about/step-4.svg",
-          "image_alt": "A rising performance chart"
-        }
-      ]
-    },
-    "network": {
-      "eyebrow": "Our media network",
-      "title": "Ideas and insights across industries",
-      "description": "Focused platforms covering technology, leadership and business trends.",
-      "cta": "Explore platform",
-      "platforms": [
-        {
-          "company": "CXO Tech Hub",
-          "logo": "cxotechhub.svg",
-          "image": "/about/shader-banner.jpg",
-          "link": "https://example.com",
-          "tags": "Technology / Business leadership",
-          "title": "Technology insights for modern leaders",
-          "subtitle": "Innovation, leadership and enterprise technology."
-        },
-        {
-          "company": "Data Center Allianz",
-          "logo": "datacenterallianz.svg",
-          "link": "https://example.com",
-          "tags": "Data centers / Digital infrastructure",
-          "title": "Inside the future of digital infrastructure",
-          "subtitle": "Data centers, cloud and infrastructure trends."
-        },
-        {
-          "company": "Digital Technologi",
-          "logo": "digitaltechnologi.svg",
-          "link": "https://example.com",
-          "tags": "Digital innovation / Emerging technology",
-          "title": "Ideas shaping digital business",
-          "subtitle": "New technology and what it means for companies."
-        }
-      ]
-    },
-    "contact": {
-      "eyebrow": "Work with us",
-      "title": "Ready to reach your next accounts?",
-      "description": "Tell us who you want to reach. We will suggest a practical first step.",
-      "primary_label": "Start a project",
-      "primary_href": "/contact",
-      "secondary_label": "Book a call",
-      "secondary_href": "https://calendly.com/revvknew/new-meeting-1"
     }
   }
 }

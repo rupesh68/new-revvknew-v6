@@ -1,0 +1,95 @@
+import { IconDeviceDesktop, IconLayoutDashboard, IconUsers } from '@tabler/icons-react';
+import Image from 'next/image';
+import { cn } from '@/lib/cn';
+import CountUpValue from './CountUpValue';
+import SectionHeader from './SectionHeader';
+
+const ICONS = { IconDeviceDesktop, IconLayoutDashboard, IconUsers };
+
+function MetricStat({ value, label, sub }) {
+  return (
+    <div className="flex flex-col gap-2 p-6 text-left">
+      <p className="text-3xl font-medium tracking-tight text-primary sm:text-4xl">
+        <CountUpValue value={value} />
+      </p>
+      <p className="font-medium text-foreground">{label}</p>
+      {sub && <p className="text-sm text-muted-foreground">{sub}</p>}
+    </div>
+  );
+}
+
+export default function AboutResults({ data }) {
+  return (
+    <section
+      id="results"
+      aria-labelledby="about-results-title"
+      className="section-padding scroll-mt-24 bg-background text-foreground"
+    >
+      <div className="content-container">
+        <SectionHeader
+          id="about-results-title"
+          align="center"
+          eyebrow={data.eyebrow}
+          title={data.title}
+          description={data.description}
+        />
+
+        <div className="flex flex-col gap-16">
+          {data.items.map((study, idx) => {
+            const reversed = idx % 2 === 1;
+            const Icon = ICONS[study.icon] ?? IconDeviceDesktop;
+
+            return (
+              <article
+                key={study.id}
+                className="grid items-center gap-12 border-b border-border pb-12 last:border-b-0 last:pb-0 lg:grid-cols-3 xl:gap-20"
+              >
+                {/* Portrait + quote */}
+                <div
+                  className={cn(
+                    'flex flex-col gap-8 text-left sm:flex-row lg:col-span-2 lg:border-r lg:border-border lg:pr-12 xl:pr-16',
+                    reversed && 'lg:order-2 lg:border-r-0 lg:border-l lg:pr-0 lg:pl-12 xl:pl-16',
+                  )}
+                >
+                  <div className="relative aspect-29/35 w-full max-w-60 shrink-0 overflow-hidden rounded-xl bg-muted ring-1 ring-border">
+                    <Image
+                      src={study.image}
+                      alt={`Portrait of ${study.name}`}
+                      fill
+                      sizes="(min-width: 640px) 240px, 100vw"
+                      className="object-cover transition-transform duration-300 hover:scale-105 motion-reduce:transition-none"
+                    />
+                  </div>
+
+                  <figure className="flex flex-col justify-between gap-8">
+                    <div className="space-y-3">
+                      <div className="inline-flex items-center gap-2">
+                        <span className="inline-flex size-7 items-center justify-center rounded-full bg-accent text-accent-foreground">
+                          <Icon className="size-4" stroke={1.8} aria-hidden="true" />
+                        </span>
+                        <h3 className="card-title">{study.headline}</h3>
+                      </div>
+                      <blockquote className="card-text">{study.quote}</blockquote>
+                    </div>
+
+                    <figcaption className="flex flex-col gap-0.5">
+                      <span className="text-base font-medium">{study.name}</span>
+                      <span className="text-sm text-muted-foreground">{study.role}</span>
+                    </figcaption>
+                  </figure>
+                </div>
+
+                {/* Metrics */}
+                <div className={cn('grid grid-cols-1 gap-6 self-center', reversed && 'lg:order-1')}>
+                  {study.metrics.map((metric) => (
+                    <MetricStat key={`${study.id}-${metric.label}`} {...metric} />
+                  ))}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
