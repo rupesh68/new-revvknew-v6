@@ -9,10 +9,7 @@ import { formatValue, runLogic } from './run-logic';
 import ToolCard from './ToolCard';
 import { imageOf } from './tool-meta';
 
-const control =
-  'w-full rounded-lg bg-background px-4 py-3 text-base outline-none placeholder:text-muted-foreground/60 focus-visible:outline-2 focus-visible:outline-primary';
-
-export default function ToolDetail({ tool, related }) {
+export function ToolDetail({ tool, related }) {
   const [values, setValues] = useState({});
   const [results, setResults] = useState(null);
   const [error, setError] = useState('');
@@ -72,7 +69,8 @@ export default function ToolDetail({ tool, related }) {
               value: values[field.id] ?? '',
               onChange: (e) => setValue(field.id, e.target.value),
               'aria-describedby': field.hint ? `${id}-hint` : undefined,
-              className: control,
+              className:
+                'w-full rounded-lg bg-background px-4 py-3 text-base outline-none placeholder:text-muted-foreground/60 focus-visible:outline-2 focus-visible:outline-primary',
             };
 
             return (

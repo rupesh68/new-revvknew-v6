@@ -1,6 +1,7 @@
 import { IconExternalLink } from '@tabler/icons-react';
 import Image from 'next/image';
 import SectionHeader from './SectionHeader';
+import { useTranslations } from 'next-intl';
 
 function PlatformCard({ item, cta, featured }) {
   return (
@@ -66,19 +67,24 @@ function PlatformCard({ item, cta, featured }) {
   );
 }
 
-export default function NetworkSection({ data }) {
+export function NetworkSection() {
+  const t = useTranslations('About.network');
+  const rawPlatforms = t.raw('platforms');
+  const platforms = Array.isArray(rawPlatforms) ? rawPlatforms : [];
+  const cta = t('cta');
+
   return (
     <section aria-labelledby="network-title" className="content-container section-padding">
       <SectionHeader
         id="network-title"
-        eyebrow={data.eyebrow}
-        title={data.title}
-        description={data.description}
+        eyebrow={t('eyebrow')}
+        title={t('title')}
+        description={t('description')}
       />
       <ul className="grid gap-4 md:grid-cols-2">
-        {data.platforms.map((item, i) => (
+        {platforms.map((item, i) => (
           <li key={item.company} className={i === 0 ? 'md:col-span-2' : ''}>
-            <PlatformCard item={item} cta={data.cta} featured={i === 0} />
+            <PlatformCard item={item} cta={cta} featured={i === 0} />
           </li>
         ))}
       </ul>

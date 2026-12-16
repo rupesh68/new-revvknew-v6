@@ -1,10 +1,13 @@
 'use client';
 
 import dynamic from 'next/dynamic';
-import { useReducedMotion } from 'framer-motion';
+import { useReducedMotion } from 'motion/react';
 import { cn } from '@/lib/cn';
 
-const CountUp = dynamic(() => import('react-countup'), { ssr: false });
+const CountUp = dynamic(() => import('react-countup'), {
+  ssr: false,
+  loading: () => <span>0</span>,
+});
 
 export function parseMetric(raw) {
   const value = String(raw ?? '').trim();

@@ -43,4 +43,4 @@ const shutdown = async () => {
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
 
-console.log('📨 Email worker started');
+console.log('Email worker started');

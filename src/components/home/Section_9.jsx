@@ -3,7 +3,7 @@ import { DestinationRow } from './DestinationRow';
 const DESTINATION_KEYS = ['alpineLodge', 'desertOasis', 'coastalVilla', 'urbanLoft'];
 
 export async function Section_9() {
-  const t = await getTranslations('Section_9');
+  const t = await getTranslations('Home.Section_9');
   const cta = t('cta');
 
   const destinations = DESTINATION_KEYS.map((key) => {

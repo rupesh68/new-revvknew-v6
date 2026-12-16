@@ -137,7 +137,7 @@ function Label({ point, text, active, position }) {
 }
 
 function WorldMap({ locations = LOCATIONS, children }) {
-  const t = useTranslations('Section_7');
+  const t = useTranslations('Home.Section_7');
   const ref = useRef(null);
   const reduce = useReducedMotion();
   const seen = useInView(ref, { once: true, amount: 0.3 });
@@ -229,7 +229,7 @@ const MAP_SVG = new DottedMap({ height: 100, grid: 'diagonal' })
   .replace('<svg', '<svg preserveAspectRatio="none"');
 
 export function Section_7() {
-  const t = useTranslations('Section_7');
+  const t = useTranslations('Home.Section_7');
 
   return (
     <section id="markets" aria-labelledby="markets-title" className="section-padding">

@@ -33,3 +33,11 @@ export const MediaKitRequestStatus = {
 
 export type MediaKitRequestStatus =
   (typeof MediaKitRequestStatus)[keyof typeof MediaKitRequestStatus];
+
+export const PageType = {
+  EXPERTISE: 'EXPERTISE',
+  METHODOLOGY: 'METHODOLOGY',
+  VERTICAL: 'VERTICAL',
+} as const;
+
+export type PageType = (typeof PageType)[keyof typeof PageType];

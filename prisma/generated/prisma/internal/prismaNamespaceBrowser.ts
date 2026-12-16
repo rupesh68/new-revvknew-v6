@@ -57,6 +57,7 @@ export const ModelName = {
   ChatConversation: 'ChatConversation',
   ChatMessage: 'ChatMessage',
   RequestMediaKit: 'RequestMediaKit',
+  ServicePage: 'ServicePage',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -203,6 +204,22 @@ export const RequestMediaKitScalarFieldEnum = {
 
 export type RequestMediaKitScalarFieldEnum =
   (typeof RequestMediaKitScalarFieldEnum)[keyof typeof RequestMediaKitScalarFieldEnum];
+
+export const ServicePageScalarFieldEnum = {
+  id: 'id',
+  type: 'type',
+  locale: 'locale',
+  slug: 'slug',
+  title: 'title',
+  seo: 'seo',
+  blocks: 'blocks',
+  published: 'published',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type ServicePageScalarFieldEnum =
+  (typeof ServicePageScalarFieldEnum)[keyof typeof ServicePageScalarFieldEnum];
 
 export const SortOrder = {
   asc: 'asc',

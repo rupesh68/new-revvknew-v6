@@ -1,67 +1,63 @@
 import { IconArrowRight } from '@tabler/icons-react';
 import Image from 'next/image';
 import { Button } from '../ui/Button';
+import { useTranslations } from 'next-intl';
 
-export default function AboutIntro({ data }) {
+export function AboutIntro() {
+  const t = useTranslations('About.intro');
+
   return (
     <section
       aria-labelledby="about-intro-title"
-      className="relative overflow-hidden bg-secondary text-secondary-foreground"
+      className="relative w-full overflow-hidden bg-secondary text-secondary-foreground"
     >
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-radial-[at_90%_10%] from-primary/45 to-transparent to-60%"
+        className="pointer-events-none absolute inset-0 bg-radial-[at_15%_70%] from-primary/60 to-transparent to-65%"
       />
 
-      <div className="content-container section-padding relative grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
-        <div>
-          <p className="section-eyebrow mb-4">{data.eyebrow}</p>
-          <h1
-            id="about-intro-title"
-            className="text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.08] font-medium tracking-tight text-balance"
-          >
-            {data.title}
-          </h1>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-pretty text-secondary-foreground/75 sm:text-lg">
-            {data.description}
-          </p>
+      <div className="relative grid grid-cols-1 md:min-h-136 md:grid-cols-12 lg:min-h-160">
+        <div className="flex items-center px-4 py-12 sm:px-6 md:col-span-6 md:py-20 md:pr-10 md:pl-[max(--spacing(6),calc((100vw-80rem)/2+var(--spacing)*8))]">
+          <div className="w-full max-w-xl">
+            <p className="section-eyebrow mb-5">{t('eyebrow')}</p>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button
-              href={data.primary_href}
-              size="lg"
-              pill
-              shiny
-              rightIcon={<IconArrowRight stroke={2} aria-hidden="true" />}
-              iconMotion="arrow"
+            <h1
+              id="about-intro-title"
+              className="text-[clamp(2.25rem,4.6vw,4rem)] leading-[1.06] font-medium tracking-tighter text-balance"
             >
-              {data.primary_label}
-            </Button>
-            <Button as="a" href={data.secondary_href} variant="white" size="lg" pill>
-              {data.secondary_label}
-            </Button>
-          </div>
+              {t('title')}
+            </h1>
 
-          <ul className="mt-8 flex flex-wrap gap-2">
-            {data.pillars.map((pillar) => (
-              <li
-                key={pillar}
-                className="rounded-full bg-secondary-foreground/10 px-4 py-1.5 text-xs font-medium"
+            <p className="section-lead mt-6 max-w-xl text-pretty text-secondary-foreground/75">
+              {' '}
+              {t('description')}
+            </p>
+
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+              <Button
+                href={t('primary_href')}
+                size="lg"
+                pill
+                shiny
+                rightIcon={<IconArrowRight stroke={2} aria-hidden="true" />}
+                iconMotion="arrow"
               >
-                {pillar}
-              </li>
-            ))}
-          </ul>
+                {t('primary_label')}
+              </Button>
+              <Button as="a" href={t('secondary_href')} variant="white" size="lg" pill>
+                {t('secondary_label')}
+              </Button>
+            </div>
+          </div>
         </div>
 
-        <div className="relative aspect-4/3 overflow-hidden rounded-xl bg-secondary-foreground/10">
+        <div className="relative h-94 w-full md:col-span-6 md:h-auto">
           <Image
-            src={data.image}
-            alt={data.image_alt}
+            src={t('image')}
+            alt={t('image_alt')}
             fill
-            priority
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover"
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="rounded-t-4xl object-cover object-center md:rounded-t-none md:rounded-l-4xl"
           />
         </div>
       </div>

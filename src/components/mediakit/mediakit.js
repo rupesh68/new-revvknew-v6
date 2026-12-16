@@ -9,6 +9,7 @@ import {
   IconUsers,
   IconWorld,
 } from '@tabler/icons-react';
+
 export const MEDIA_KITS = [
   { value: 'ENTERPRISE_CORPORATE', file: '/downloads/enterprise-corporate-media-kit.pdf' },
   { value: 'PUBLISHER_MEDIA_PARTNER', file: '/downloads/publisher-media-partner-kit.pdf' },

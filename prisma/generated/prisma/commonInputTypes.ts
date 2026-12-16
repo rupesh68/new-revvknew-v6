@@ -250,6 +250,23 @@ export type EnumMediaKitRequestStatusWithAggregatesFilter<$PrismaModel = never> 
   _max?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
 };
 
+export type EnumPageTypeFilter<$PrismaModel = never> = {
+  equals?: $Enums.PageType | Prisma.EnumPageTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.PageType[];
+  notIn?: $Enums.PageType[];
+  not?: Prisma.NestedEnumPageTypeFilter<$PrismaModel> | $Enums.PageType;
+};
+
+export type EnumPageTypeWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.PageType | Prisma.EnumPageTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.PageType[];
+  notIn?: $Enums.PageType[];
+  not?: Prisma.NestedEnumPageTypeWithAggregatesFilter<$PrismaModel> | $Enums.PageType;
+  _count?: Prisma.NestedIntFilter<$PrismaModel>;
+  _min?: Prisma.NestedEnumPageTypeFilter<$PrismaModel>;
+  _max?: Prisma.NestedEnumPageTypeFilter<$PrismaModel>;
+};
+
 export type NestedStringFilter<$PrismaModel = never> = {
   equals?: string | Prisma.StringFieldRefInput<$PrismaModel>;
   in?: string[];
@@ -476,4 +493,21 @@ export type NestedEnumMediaKitRequestStatusWithAggregatesFilter<$PrismaModel = n
   _count?: Prisma.NestedIntFilter<$PrismaModel>;
   _min?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
   _max?: Prisma.NestedEnumMediaKitRequestStatusFilter<$PrismaModel>;
+};
+
+export type NestedEnumPageTypeFilter<$PrismaModel = never> = {
+  equals?: $Enums.PageType | Prisma.EnumPageTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.PageType[];
+  notIn?: $Enums.PageType[];
+  not?: Prisma.NestedEnumPageTypeFilter<$PrismaModel> | $Enums.PageType;
+};
+
+export type NestedEnumPageTypeWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.PageType | Prisma.EnumPageTypeFieldRefInput<$PrismaModel>;
+  in?: $Enums.PageType[];
+  notIn?: $Enums.PageType[];
+  not?: Prisma.NestedEnumPageTypeWithAggregatesFilter<$PrismaModel> | $Enums.PageType;
+  _count?: Prisma.NestedIntFilter<$PrismaModel>;
+  _min?: Prisma.NestedEnumPageTypeFilter<$PrismaModel>;
+  _max?: Prisma.NestedEnumPageTypeFilter<$PrismaModel>;
 };

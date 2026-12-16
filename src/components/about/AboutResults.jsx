@@ -1,8 +1,9 @@
 import { IconDeviceDesktop, IconLayoutDashboard, IconUsers } from '@tabler/icons-react';
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { cn } from '@/lib/cn';
-import CountUpValue from './CountUpValue';
 import SectionHeader from './SectionHeader';
+import CountUpValue from '../ui/CountUpValue';
 
 const ICONS = { IconDeviceDesktop, IconLayoutDashboard, IconUsers };
 
@@ -18,7 +19,11 @@ function MetricStat({ value, label, sub }) {
   );
 }
 
-export default function AboutResults({ data }) {
+export function AboutResults() {
+  const t = useTranslations('About.results');
+  const rawItems = t.raw('items');
+  const items = Array.isArray(rawItems) ? rawItems : [];
+
   return (
     <section
       id="results"
@@ -29,13 +34,13 @@ export default function AboutResults({ data }) {
         <SectionHeader
           id="about-results-title"
           align="center"
-          eyebrow={data.eyebrow}
-          title={data.title}
-          description={data.description}
+          eyebrow={t('eyebrow')}
+          title={t('title')}
+          description={t('description')}
         />
 
         <div className="flex flex-col gap-16">
-          {data.items.map((study, idx) => {
+          {items.map((study, idx) => {
             const reversed = idx % 2 === 1;
             const Icon = ICONS[study.icon] ?? IconDeviceDesktop;
 

@@ -59,7 +59,7 @@ function ProjectCard({ title, description, image, tags, href }) {
 }
 
 export async function Section_2() {
-  const t = await getTranslations('Section_2');
+  const t = await getTranslations('Home.Section_2');
 
   const projects = PROJECT_KEYS.map((key) => {
     const rawTags = t.raw(`projects.${key}.tags`);

@@ -148,7 +148,7 @@ export async function Footer() {
                   alt="logo"
                   width={128}
                   height={32}
-                  loading="lazy"
+                  loading="eager"
                   className="block h-10 w-auto object-contain dark:hidden"
                 />
                 {/* Dark-mode logo (hidden in light theme, shown in dark theme) */}
@@ -158,7 +158,7 @@ export async function Footer() {
                   aria-hidden="true"
                   width={128}
                   height={32}
-                  loading="lazy"
+                  loading="eager"
                   className="hidden h-10 w-auto object-contain dark:block"
                 />
               </div>

@@ -12,6 +12,7 @@ const withTimeout = (promise, ms = 3000) =>
     promise,
     new Promise((_, reject) => setTimeout(() => reject(new Error('Queue timeout')), ms)),
   ]);
+
 export async function POST(request) {
   const body = await request.json().catch(() => null);
 

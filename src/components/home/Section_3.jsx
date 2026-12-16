@@ -24,7 +24,7 @@ function Photo({ src, alt, className = '' }) {
 }
 
 export async function Section_3() {
-  const t = await getTranslations('Section_3');
+  const t = await getTranslations('Home.Section_3');
 
   const images = {
     main: {

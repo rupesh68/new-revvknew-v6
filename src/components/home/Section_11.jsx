@@ -8,7 +8,11 @@ import { IconPlus } from '@tabler/icons-react';
 import { cn } from '@/lib/cn';
 import { Reveal } from '../ui/Reveal';
 
-export function Section_11({ items: itemsProp, defaultOpen = 0, namespace = 'Section_10.faq' }) {
+export function Section_11({
+  items: itemsProp,
+  defaultOpen = 0,
+  namespace = 'Home.Section_10.faq',
+}) {
   const t = useTranslations(namespace);
   const uid = useId();
   const [open, setOpen] = useState(defaultOpen);

@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
 
-import ToolDetail from '@/components/tools/ToolDetail';
+import { ToolDetail } from '@/components/tools/ToolDetail';
 import { getRelatedTools, getTool } from '@/components/tools/tools';
 import { Loader } from '@/components/ui/Loader';
 

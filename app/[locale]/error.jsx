@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { useEffect } from 'react';
-import { Button } from '../../src/components/ui/Button';
+import { Button } from '@/components/ui/Button';
 
 export default function Error({ error, reset }) {
   const t = useTranslations('Error');

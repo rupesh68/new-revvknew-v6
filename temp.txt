@@ -1,0 +1,54 @@
+{
+  "type": "methodologies",
+  "locale": "en",
+  "title": "Real Estate & Infrastructure",
+  "seo": {
+    "title": "Real Estate & Infrastructure Marketing | Paidin",
+    "description": "Growth strategies for real estate and infrastructure brands.",
+    "keywords": [
+      "real estate",
+      "infrastructure"
+    ]
+  },
+  "blocks": [
+    {
+      "key": "hero",
+      "data": {
+        "heading": "Build demand for every project",
+        "lead": "Dummy lead text"
+      }
+    },
+    {
+      "key": "stats",
+      "data": {
+        "items": [
+          {
+            "value": "120+",
+            "label": "Projects"
+          },
+          {
+            "value": "35%",
+            "label": "More leads"
+          }
+        ]
+      }
+    },
+    {
+      "key": "process",
+      "data": {
+        "steps": [
+          "Research",
+          "Plan",
+          "Launch"
+        ]
+      }
+    },
+    {
+      "key": "cta",
+      "data": {
+        "heading": "Let's talk",
+        "buttonText": "Book a call"
+      }
+    }
+  ]
+}

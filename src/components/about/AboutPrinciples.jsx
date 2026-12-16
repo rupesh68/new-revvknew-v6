@@ -8,6 +8,7 @@ import {
   IconTerminal2,
   IconTopologyStar3,
 } from '@tabler/icons-react';
+import { useTranslations } from 'next-intl';
 import { cn } from '@/lib/cn';
 import SectionHeader from './SectionHeader';
 
@@ -82,24 +83,29 @@ function PrincipleCard({ item }) {
   );
 }
 
-export default function AboutPrinciples({ data }) {
+export function AboutPrinciples({ className, ...rest }) {
+  const t = useTranslations('About.principles');
+  const rawItems = t.raw('items');
+  const items = Array.isArray(rawItems) ? rawItems : [];
+
   return (
     <section
       aria-labelledby="about-principles-title"
-      className="section-padding bg-background text-foreground"
+      className={cn('section-padding bg-background text-foreground', className)}
+      {...rest}
     >
       <div className="content-container">
         <SectionHeader
           id="about-principles-title"
           align="center"
-          eyebrow={data.eyebrow}
-          title={data.title}
-          description={data.description}
+          eyebrow={t('eyebrow')}
+          title={t('title')}
+          description={t('description')}
           className="max-w-3xl"
         />
 
         <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {data.items.map((item) => (
+          {items.map((item) => (
             <PrincipleCard key={item.title} item={item} />
           ))}
         </div>

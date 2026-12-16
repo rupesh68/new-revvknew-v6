@@ -89,3 +89,8 @@ export type ChatMessage = Prisma.ChatMessageModel;
  *
  */
 export type RequestMediaKit = Prisma.RequestMediaKitModel;
+/**
+ * Model ServicePage
+ *
+ */
+export type ServicePage = Prisma.ServicePageModel;

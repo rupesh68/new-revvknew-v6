@@ -59,7 +59,7 @@ export default function DownloadGate() {
   const t = useTranslations('MediaKit');
   const uid = useId();
   const emailRef = useRef(null);
-  const [step, setStep] = useState('cta'); // 'cta' | 'form' | 'done'
+  const [step, setStep] = useState('cta');
   const [values, setValues] = useState({
     mediaKitType: MEDIA_KITS[0].value,
     email: '',

@@ -1,28 +1,21 @@
-import { getTranslations } from 'next-intl/server';
-import {
-  AboutIntro,
-  AboutNumbers,
-  AboutPrinciples,
-  AboutResults,
-  AboutServices,
-  AboutWorkflow,
-  NetworkSection,
-} from '@/components/about';
+import { AboutIntro } from '@/components/about/AboutIntro';
 import { CtaBanner } from '@/components/home/CtaBanner';
+import { AboutNumbers } from '@/components/about/AboutNumbers';
+import { NetworkSection } from '@/components/about/NetworkSection';
+import { AboutResults } from '@/components/about/AboutResults';
+import { AboutPrinciples } from '@/components/about/AboutPrinciples';
+import { AboutServices } from '@/components/about/AboutServices';
 
 export default async function AboutPage() {
-  const t = await getTranslations('About');
-
   return (
-    <main>
-      <AboutIntro data={t.raw('intro')} />
-      <AboutNumbers data={t.raw('numbers')} />
-      <AboutServices data={t.raw('services')} />
-      <AboutPrinciples data={t.raw('principles')} />
-      <AboutWorkflow data={t.raw('workflow')} />
-      <AboutResults data={t.raw('results')} />
-      <NetworkSection data={t.raw('network')} />
+    <>
+      <AboutIntro />
+      <AboutNumbers />
+      <AboutServices />
+      <AboutPrinciples />
+      <AboutResults />
+      <NetworkSection />
       <CtaBanner />
-    </main>
+    </>
   );
 }

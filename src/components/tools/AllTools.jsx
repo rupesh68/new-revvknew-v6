@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { Button } from '../ui/Button';
 import ToolCard from './ToolCard';
 
-export default function AllTools({ tools, initialQuery = '', initialCategory = 'all' }) {
+export function AllTools({ tools, initialQuery = '', initialCategory = 'all' }) {
   const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState(initialCategory);
 

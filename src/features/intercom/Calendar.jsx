@@ -9,7 +9,6 @@ export default function Calendar({ url, onBooked }) {
   const frame = useRef(null);
   const [loaded, setLoaded] = useState(false);
 
-  // Calendly only reports bookings when it knows it is embedded
   const src = `${url}?embed_type=Inline&embed_domain=${window.location.hostname}&hide_gdpr_banner=1`;
 
   useEffect(() => {

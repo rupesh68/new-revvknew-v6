@@ -92,7 +92,7 @@ function CourseCard({ card }) {
           )}
         </div>
 
-        {card.cta?.text && (
+        {/* {card.cta?.text && (
           <Button
             size="md"
             variant="secondary"
@@ -106,7 +106,7 @@ function CourseCard({ card }) {
           >
             {card.cta.text}
           </Button>
-        )}
+        )} */}
       </div>
       {/* </div> */}
     </article>
@@ -189,7 +189,7 @@ function Hero08({ eyebrow, title, description, socialProof, avatars = [], cards 
 }
 
 export function Section_8() {
-  const t = useTranslations('Section_8');
+  const t = useTranslations('Home.Section_8');
 
   const avatars = AVATAR_KEYS.map((key) => ({
     src: t.raw(`avatars.${key}.src`) ?? '',

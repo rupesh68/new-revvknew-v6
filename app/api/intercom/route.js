@@ -1,4 +1,4 @@
-import { advance, STEPS, textOf } from '../../../src/features/intercom/flow';
+import { advance, STEPS, textOf } from '@/features/intercom/flow';
 import {
   findVisitor,
   readValue,
@@ -6,13 +6,12 @@ import {
   setVisitorCookie,
   toClient,
   withMessages,
-} from '../../../src/features/intercom/server';
+} from '@/features/intercom/server';
 import { prisma } from '@/lib/prisma';
 
 const MAX_CONVERSATIONS = 30;
 const clean = (value, max) => (typeof value === 'string' ? value.trim().slice(0, max) : '') || null;
 
-// GET /api/chat -> the visitor and their past conversations
 export async function GET(request) {
   try {
     const visitor = await findVisitor(request);
@@ -40,7 +39,6 @@ export async function GET(request) {
   }
 }
 
-// POST /api/chat { value?, user? } -> starts a conversation
 export async function POST(request) {
   try {
     const { value, user } = await readValue(request);
@@ -61,7 +59,6 @@ export async function POST(request) {
       return reply({ success: false, message: 'Please continue an existing conversation' }, 429);
     }
 
-    // prefill what we already know, so it is not asked again
     let data = {};
     const name = visitor.name ?? known.name;
     const email = visitor.email ?? known.email;

@@ -1,4 +1,4 @@
-import LegalPage from '@/components/legal/LegalPage';
+import { LegalPage } from '@/components/legal/LegalPage';
 
 export default function PrivacyPage() {
   return <LegalPage namespace="Privacy" variant="privacy" />;

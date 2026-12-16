@@ -16,4 +16,5 @@ export type * from './models/ChatVisitor.ts';
 export type * from './models/ChatConversation.ts';
 export type * from './models/ChatMessage.ts';
 export type * from './models/RequestMediaKit.ts';
+export type * from './models/ServicePage.ts';
 export type * from './commonInputTypes.ts';

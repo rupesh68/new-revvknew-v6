@@ -5,7 +5,7 @@ import { Section_11 } from './Section_11';
 import { Section_12 } from './Section_12';
 
 function ShaderBanner() {
-  const t = useTranslations('Section_10.banner');
+  const t = useTranslations('Home.Section_10.banner');
 
   return (
     <section

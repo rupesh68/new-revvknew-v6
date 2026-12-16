@@ -1262,10 +1262,22 @@
       ],
       "description": "Fourteen years, one idea: great craft compounds. Here is what that looks like in numbers.",
       "stats": [
-        { "value": "120+", "label": "Projects shipped" },
-        { "value": "14", "label": "Years in business" },
-        { "value": "98%", "label": "Client retention" },
-        { "value": "$48M", "label": "Revenue influenced" }
+        {
+          "value": "120+",
+          "label": "Projects shipped"
+        },
+        {
+          "value": "14",
+          "label": "Years in business"
+        },
+        {
+          "value": "98%",
+          "label": "Client retention"
+        },
+        {
+          "value": "$48M",
+          "label": "Revenue influenced"
+        }
       ],
       "testimonials": [
         {
@@ -1329,50 +1341,6 @@
             "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1280&q=80",
             "alt": "Developers working on a component library"
           }
-        },
-        {
-          "id": "direction",
-          "indexLabel": "5",
-          "category": "(Direction)",
-          "headline": "Directing launch films and kinetic moments that move audiences.",
-          "description": "We art-direct flagship brand films, product reveals and interactive web moments built to capture attention and elevate every launch.",
-          "image": {
-            "src": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1280&q=80",
-            "alt": "Presenter showing a brand film on a large screen"
-          }
-        },
-        {
-          "id": "prototyping",
-          "indexLabel": "6",
-          "category": "(Prototyping)",
-          "headline": "Validating tactile micro-interactions before a single line ships.",
-          "description": "We build high-frequency interactive prototypes with real physics, gesture responsiveness and haptic timing to de-risk complex product flows.",
-          "image": {
-            "src": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1280&q=80",
-            "alt": "Laptop and devices used for interactive prototyping"
-          }
-        },
-        {
-          "id": "spatial",
-          "indexLabel": "7",
-          "category": "(3D & WebGL)",
-          "headline": "Crafting real-time shaders and spatial experiences for the web.",
-          "description": "We blend GPU-accelerated shaders, depth-aware lighting and 60fps canvas choreography to create signature digital flagships.",
-          "image": {
-            "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1280&q=80",
-            "alt": "Close-up of a circuit board representing GPU hardware"
-          }
-        },
-        {
-          "id": "designops",
-          "indexLabel": "8",
-          "category": "(Design Ops)",
-          "headline": "Automating motion tokens from Figma straight to production repos.",
-          "description": "We wire versioned animation specs, spring presets and automated visual regression pipelines so design and code never drift apart.",
-          "image": {
-            "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1280&q=80",
-            "alt": "Analytics dashboard on a laptop screen"
-          }
         }
       ]
     },
@@ -1420,25 +1388,49 @@
       "steps": [
         {
           "title": "Discover",
+          "duration": "Week 1–2",
           "body": "We interview stakeholders, audit what exists and define the problem worth solving, then agree on goals and metrics.",
+          "highlights": [
+            "Stakeholder workshops & user research synthesis",
+            "Technical, UX & analytics baseline audit",
+            "Scoped roadmap with measurable KPIs"
+          ],
           "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
           "image_alt": "Team discussing goals around a table"
         },
         {
           "title": "Design",
+          "duration": "Week 3–4",
           "body": "Concepts become clickable prototypes quickly. We test with real users and refine until the direction is obvious.",
+          "highlights": [
+            "Interactive Figma prototypes & user flows",
+            "Moderated usability testing & rapid iteration",
+            "Tokenized UI kit & motion specifications"
+          ],
           "image": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=80",
           "image_alt": "Designer refining interface concepts"
         },
         {
           "title": "Build",
+          "duration": "Week 5–8",
           "body": "Engineers work next to designers in the same sprint. Components, motion and content ship together in production code.",
+          "highlights": [
+            "Accessible, responsive component architecture",
+            "CMS, API & third-party service integrations",
+            "Automated QA, performance & Core Web Vitals checks"
+          ],
           "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
           "image_alt": "Developer coding on a laptop"
         },
         {
           "title": "Launch and learn",
+          "duration": "Week 9+",
           "body": "We release, measure and iterate. After launch we stay on to tune performance and train your team to run it alone.",
+          "highlights": [
+            "Zero-downtime deployment & monitoring setup",
+            "Post-launch conversion & funnel optimization",
+            "Live handoff training & team documentation"
+          ],
           "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80",
           "image_alt": "Presentation of launch results to a team"
         }
@@ -1458,8 +1450,16 @@
           "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
           "icon": "IconDeviceDesktop",
           "metrics": [
-            { "value": "40%", "label": "Faster delivery", "sub": "Feature shipping speed" },
-            { "value": "95%", "label": "Developer satisfaction", "sub": "Based on internal survey" }
+            {
+              "value": "40%",
+              "label": "Faster delivery",
+              "sub": "Feature shipping speed"
+            },
+            {
+              "value": "95%",
+              "label": "Developer satisfaction",
+              "sub": "Based on internal survey"
+            }
           ]
         },
         {
@@ -1471,8 +1471,16 @@
           "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80",
           "icon": "IconLayoutDashboard",
           "metrics": [
-            { "value": "3.5x", "label": "Efficiency gain", "sub": "Across workflows" },
-            { "value": "70%", "label": "Fewer errors", "sub": "In daily reporting" }
+            {
+              "value": "3.5x",
+              "label": "Efficiency gain",
+              "sub": "Across workflows"
+            },
+            {
+              "value": "70%",
+              "label": "Fewer errors",
+              "sub": "In daily reporting"
+            }
           ]
         },
         {
@@ -1484,8 +1492,16 @@
           "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80",
           "icon": "IconUsers",
           "metrics": [
-            { "value": "2x", "label": "Faster onboarding", "sub": "For new hires" },
-            { "value": "88%", "label": "Collaboration boost", "sub": "Teamwide adoption" }
+            {
+              "value": "2x",
+              "label": "Faster onboarding",
+              "sub": "For new hires"
+            },
+            {
+              "value": "88%",
+              "label": "Collaboration boost",
+              "sub": "Teamwide adoption"
+            }
           ]
         }
       ]
@@ -1524,548 +1540,549 @@
       ]
     }
   },
-
-  "Hero": {
-    "videoSrc": "/home/hero/hero.mp4",
-    "posterSrc": "/home/hero/hero-banner.png",
-    "headline": "Real buyer signals. Enterprise demand that follows.",
-    "copy": "Enterprise buyers signal intent long before they reply. We help your team read those signals and respond with content and programs that educate, engage, and build pipeline.",
-    "primaryCta": "Let's talk",
-    "primaryCtaHref": "/contact-us",
-    "secondaryCta": "Explore media kit",
-    "secondaryCtaHref": "/media-kit",
-    "playVideoLabel": "Play video",
-    "pauseVideoLabel": "Pause video",
-    "stats": {
-      "bookedMeetings": {
-        "value": "237M+",
-        "label": "Verified contacts in our global database"
-      },
-      "replyRate": {
-        "value": "4M+",
-        "label": "Tele-connects made every year"
-      },
-      "firstMeeting": {
-        "value": "160+",
-        "label": "Professionals supporting enterprise programs"
-      }
-    }
-  },
-  "Section_2": {
-    "title": "Our Expertise. Built for Enterprise Growth.",
-    "lead": "Every program is designed around your market, your buyers, and your business objectives, transforming insight into focused action.",
-    "projects": {
-      "saasPipeline": {
-        "image": "/home/section_2/cabri-caldwell-iv-n0ovjgcs-unsplash.webp",
-        "href": "#client-success-stories",
-        "title": "Enterprise Tech Demand",
-        "description": "A multi-channel program that helps enterprise technology brands reach qualified decision-makers and build a consistent pipeline.",
-        "tags": ["Tech Marketing", "Demand Generation"]
-      },
-      "fintechExecutive": {
-        "image": "/home/section_2/austin-distel-mpn7xjkq-ns-unsplash.webp",
-        "href": "#client-success-stories",
-        "title": "Financial Services Targeting",
-        "description": "A focused account-based program that helps financial services teams identify and engage key decision-makers with precision.",
-        "tags": ["Account Intelligence", "ABM"]
-      },
-      "healthcareWebinar": {
-        "image": "/home/section_2/carlos-gil-nujx4f9s-mo-unsplash.webp",
-        "href": "#client-success-stories",
-        "title": "Healthcare Buyer Education",
-        "description": "A content-led program that connects healthcare brands with relevant audiences through educational and informative resources.",
-        "tags": ["Content Syndication", "Email Marketing"]
-      }
-    }
-  },
-  "Section_3": {
-    "eyebrow": "Our approach",
-    "title": "Every strategy starts with understanding",
-    "lead": "Meaningful growth begins with knowing your audience. We combine market research, account intelligence, and relevant messaging to build campaigns around real buyer needs. From planning to reporting, every step has a clear purpose.",
-    "outputPrefix": "The outcome: ",
-    "cta": "Discuss your goals",
-    "ctaHref": "https://example.com",
-    "images": {
-      "main": {
-        "src": "/home/section_3/pawel-czerwinski-6lqdfgob1iw-unsplash.webp",
-        "alt": "Our team discussing B2B marketing strategy"
-      },
-      "one": {
-        "src": "/home/section_3/stripped-compressed-pink-themed-corporate-training-seminar.webp",
-        "alt": "Marketing intelligence and campaign performance dashboard"
-      },
-      "two": {
-        "src": "/home/section_3/stripped_compressed_Vibrant Pink Collaborative Tech Office.png",
-        "alt": "A marketing team planning content and campaign messaging"
-      },
-      "banner": {
-        "src": "/home/section_3/15-demand-generation-statistics.webp",
-        "alt": "B2B demand generation insights and statistics",
-        "width": 1200,
-        "height": 630
+  "Home": {
+    "Hero": {
+      "videoSrc": "/home/hero/hero.mp4",
+      "posterSrc": "/home/hero/hero-banner.png",
+      "headline": "Real buyer signals. Enterprise demand that follows.",
+      "copy": "Enterprise buyers signal intent long before they reply. We help your team read those signals and respond with content and programs that educate, engage, and build pipeline.",
+      "primaryCta": "Let's talk",
+      "primaryCtaHref": "/contact-us",
+      "secondaryCta": "Explore media kit",
+      "secondaryCtaHref": "/media-kit",
+      "playVideoLabel": "Play video",
+      "pauseVideoLabel": "Pause video",
+      "stats": {
+        "bookedMeetings": {
+          "value": "237M+",
+          "label": "Verified contacts in our global database"
+        },
+        "replyRate": {
+          "value": "4M+",
+          "label": "Tele-connects made every year"
+        },
+        "firstMeeting": {
+          "value": "160+",
+          "label": "Professionals supporting enterprise programs"
+        }
       }
     },
-    "stats": {
-      "replyRate": {
-        "value": "4–8%",
-        "label": "Positive engagement benchmark"
-      },
-      "meetings": {
-        "value": "20+",
-        "label": "Buyer conversations to explore"
-      },
-      "firstMeeting": {
-        "value": "21 days",
-        "label": "From strategy to activation"
+    "Section_2": {
+      "title": "Our Expertise. Built for Enterprise Growth.",
+      "lead": "Every program is designed around your market, your buyers, and your business objectives, transforming insight into focused action.",
+      "projects": {
+        "saasPipeline": {
+          "image": "/home/section_2/cabri-caldwell-iv-n0ovjgcs-unsplash.webp",
+          "href": "#client-success-stories",
+          "title": "Enterprise Tech Demand",
+          "description": "A multi-channel program that helps enterprise technology brands reach qualified decision-makers and build a consistent pipeline.",
+          "tags": ["Tech Marketing", "Demand Generation"]
+        },
+        "fintechExecutive": {
+          "image": "/home/section_2/austin-distel-mpn7xjkq-ns-unsplash.webp",
+          "href": "#client-success-stories",
+          "title": "Financial Services Targeting",
+          "description": "A focused account-based program that helps financial services teams identify and engage key decision-makers with precision.",
+          "tags": ["Account Intelligence", "ABM"]
+        },
+        "healthcareWebinar": {
+          "image": "/home/section_2/carlos-gil-nujx4f9s-mo-unsplash.webp",
+          "href": "#client-success-stories",
+          "title": "Healthcare Buyer Education",
+          "description": "A content-led program that connects healthcare brands with relevant audiences through educational and informative resources.",
+          "tags": ["Content Syndication", "Email Marketing"]
+        }
       }
     },
-    "steps": {
-      "audience": {
-        "name": "Research",
-        "when": "Week 1",
-        "text": "We understand your market, define your ideal customer profile, and identify relevant accounts and decision-makers. We examine available data and buyer signals to create a clear foundation for your marketing program.",
-        "output": "Audience insights + target account plan"
-      },
-      "messaging": {
-        "name": "Strategy",
-        "when": "Week 2",
-        "text": "We shape campaign messaging, content themes, and channel priorities around your audience. Each touchpoint is designed to address buyer needs and communicate a relevant value proposition.",
-        "output": "Campaign strategy + content direction"
-      },
-      "launch": {
-        "name": "Activation",
-        "when": "Week 3",
-        "text": "We activate campaigns across relevant channels and bring your content to the right audiences. Engagement is monitored throughout the campaign so the team can identify opportunities and refine execution.",
-        "output": "Live campaigns + audience engagement"
-      },
-      "reporting": {
-        "name": "Optimization",
-        "when": "Ongoing",
-        "text": "We review campaign activity, audience engagement, and performance indicators to understand what is working. Regular reporting helps your team make informed decisions and plan the next steps.",
-        "output": "Performance insights + growth roadmap"
-      }
-    },
-    "quote": {
-      "text": "Strong marketing begins with a clear understanding of the audience. When data, content, and campaign execution work together, every interaction becomes more relevant and meaningful.",
-      "name": "Our perspective",
-      "role": "Revknew Media"
-    }
-  },
-  "Section_4": {
-    "title": "Driving meaningful growth through",
-    "titleAccent": "connected marketing",
-    "description": "Bringing audience intelligence, strategic campaigns, and media reach together to create value for enterprise brands.",
-    "footnote": "A snapshot of our marketing capabilities and global media network.",
-    "metrics": {
-      "qualifiedLeads": {
-        "value": 237,
-        "suffix": "M+",
-        "label": "Database contacts",
-        "tag": "Reach",
-        "note": "Connecting enterprise brands with relevant audiences through targeted campaigns."
-      },
-      "campaignsOnSchedule": {
-        "value": 98,
-        "suffix": "K+",
-        "label": "Campaigns delivered",
-        "note": "Coordinated planning and execution across campaign milestones."
-      },
-      "returnOnSpend": {
-        "value": 4,
-        "suffix": "M+",
-        "label": "Tele-connects annually",
-        "note": "A focus on meaningful engagement, campaign insights, and growth opportunities."
-      },
-      "industriesServed": {
-        "value": 12,
-        "suffix": "+",
-        "label": "Industries served",
-        "note": "Relevant marketing perspectives across technology and enterprise markets."
-      },
-      "mediaProperties": {
-        "value": 5,
-        "suffix": "",
-        "label": "Global offices",
-        "note": "Specialized teams covering technology, business, and marketing."
-      }
-    }
-  },
-  "Section_5": {
-    "rows": {
-      "demandGen": {
-        "tone": "primary",
-        "ctaHref": "#bant-lead-gen",
-        "eyebrow": "For marketing teams",
-        "title": "Build campaigns around the right audience",
-        "body": "From audience research to lead qualification, every campaign is shaped to connect your brand with relevant business buyers.",
-        "ctaLabel": "Explore demand generation",
-        "visual": {
-          "title": "Campaign readiness checklist",
-          "rows": {
-            "audienceMatch": {
-              "label": "Audience alignment",
-              "value": "Approved"
-            },
-            "bantCriteria": {
-              "label": "Buyer qualification",
-              "value": "Verified"
-            },
-            "leadValidation": {
-              "label": "Data validation",
-              "value": "Quality checked"
-            },
-            "crmHandoff": {
-              "label": "Sales alignment",
-              "value": "Confirmed"
-            }
-          },
-          "stat": {
-            "value": 98,
-            "suffix": "%",
-            "label": "Campaign quality score"
-          }
+    "Section_3": {
+      "eyebrow": "Our approach",
+      "title": "Every strategy starts with understanding",
+      "lead": "Meaningful growth begins with knowing your audience. We combine market research, account intelligence, and relevant messaging to build campaigns around real buyer needs. From planning to reporting, every step has a clear purpose.",
+      "outputPrefix": "The outcome: ",
+      "cta": "Discuss your goals",
+      "ctaHref": "https://example.com",
+      "images": {
+        "main": {
+          "src": "/home/section_3/pawel-czerwinski-6lqdfgob1iw-unsplash.webp",
+          "alt": "Our team discussing B2B marketing strategy"
+        },
+        "one": {
+          "src": "/home/section_3/stripped-compressed-pink-themed-corporate-training-seminar.webp",
+          "alt": "Marketing intelligence and campaign performance dashboard"
+        },
+        "two": {
+          "src": "/home/section_3/stripped_compressed_Vibrant Pink Collaborative Tech Office.png",
+          "alt": "A marketing team planning content and campaign messaging"
+        },
+        "banner": {
+          "src": "/home/section_3/15-demand-generation-statistics.webp",
+          "alt": "B2B demand generation insights and statistics",
+          "width": 1200,
+          "height": 630
         }
-      },
-      "growthLeaders": {
-        "tone": "surface",
-        "reverse": true,
-        "ctaHref": "#our-philosophy",
-        "eyebrow": "For growth leaders",
-        "title": "Turn marketing insight into action",
-        "body": "We bring research, strategy, and campaign execution into one connected process, giving every stakeholder a clear view of the next step.",
-        "ctaLabel": "Explore our approach",
-        "visual": {
-          "title": "Your path to engagement",
-          "weeksUnit": "{count} weeks",
-          "total": 5,
-          "stages": {
-            "discovery": {
-              "label": "Research & strategy",
-              "weeks": 2
-            },
-            "launch": {
-              "label": "Activate & optimize",
-              "weeks": 3
-            }
-          },
-          "thenBadge": "Next",
-          "note": "A clearer view of your audience and growth opportunities"
-        }
-      }
-    }
-  },
-  "Section_6": {
-    "eyebrow": "Our media network",
-    "title": "Ideas and insights across industries",
-    "description": "A network of focused media platforms sharing perspectives on technology, leadership, and emerging business trends.",
-    "cta": "Explore platform",
-    "featured": {
-      "company": "CXO Tech Hub",
-      "logo": "cxotechhub.svg",
-      "image": "/home/section_6/anthony-rosset-5r5554u-mho-unsplash.webp",
-      "link": "https://example.com",
-      "tags": "Technology / Business Leadership",
-      "title": "Technology insights for modern leaders.",
-      "subtitle": "Exploring innovation, leadership, and enterprise technology."
-    },
-    "items": {
-      "dataCenterAllianz": {
-        "company": "Data Center Allianz",
-        "logo": "datacenterallianz.svg",
-        "image": "",
-        "link": "https://example.com",
-        "tags": "Data Centers / Digital Infrastructure",
-        "title": "Inside the future of digital infrastructure.",
-        "subtitle": "Exploring data centers, cloud, and infrastructure trends."
-      },
-      "digitalTechnologi": {
-        "company": "Digital Technologi",
-        "logo": "digitaltechnologi.svg",
-        "image": "",
-        "link": "https://example.com",
-        "tags": "Digital Innovation / Emerging Technology",
-        "title": "Ideas shaping the digital business landscape.",
-        "subtitle": "Understanding technology and its business impact."
-      }
-    }
-  },
-  "Section_7": {
-    "eyebrow": "Global perspective",
-    "title": "Connecting brands across 5 markets",
-    "lead": "Our work and media perspectives connect with business audiences across India, North America, Europe, the Middle East, and Asia-Pacific.",
-    "mapAriaLabel": "Connections between {countries}",
-    "locations": {
-      "india": "India",
-      "unitedStates": "United States",
-      "unitedKingdom": "United Kingdom",
-      "uae": "UAE",
-      "philippines": "Philippines"
-    }
-  },
-  "Section_8": {
-    "eyebrow": "Knowledge & insights",
-    "title": "Explore ideas shaping modern marketing",
-    "description": "Practical perspectives on B2B growth, buyer intelligence, and the changing world of marketing.",
-    "socialProof": "Explore ideas for the next era of B2B marketing",
-    "avatars": {
-      "jd": {
-        "fallback": "JD",
-        "src": "/home/section_8/avatar-1.jpg"
-      },
-      "sl": {
-        "fallback": "SL",
-        "src": "/home/section_8/avatar-2.jpg/"
-      },
-      "mv": {
-        "fallback": "MV",
-        "src": "/home/section_8/avatar-3.jpg"
-      }
-    },
-    "cards": {
-      "designFundamentals": {
-        "image": "/home/section_8/stripped-compressed-pink-themed-corporate-training-seminar.webp",
-        "invert": true,
-        "ctaLink": "#",
-        "tag": "B2B Marketing",
-        "title": "Understanding B2B Buyer Intent",
-        "subtitle": "Explore how buyer behaviour, account activity, and multiple intent signals help marketing teams understand where prospects are in their decision-making journey.",
-        "imageAlt": "Marketing professionals exploring B2B buyer intelligence",
-        "ctaText": "Explore insights"
-      },
-      "advancedMotion": {
-        "image": "/home/section_8/stripped-compressed-vibrant-pink-collaborative-tech-office.webp",
-        "invert": true,
-        "ctaLink": "#",
-        "tag": "AI & Marketing",
-        "title": "AI in Modern B2B Marketing",
-        "subtitle": "Discover how artificial intelligence is influencing content creation, marketing intelligence, audience research, and the way B2B brands connect with buyers.",
-        "imageAlt": "Marketing professional exploring AI-powered marketing",
-        "ctaText": "Explore insights"
-      }
-    }
-  },
-  "Section_9": {
-    "eyebrow": "Our media network",
-    "title": "Explore our media properties",
-    "cta": "Explore property",
-    "items": {
-      "alpineLodge": {
-        "id": "01",
-        "href": "/destinations/alpine-lodge",
-        "src": "/home/section_9/stripped-compressed-magenta-workshop-carpenter-at-work.webp",
-        "title": "CXO Tech Hub",
-        "location": "Technology & Leadership",
-        "description": "A platform exploring enterprise technology, business leadership, digital transformation, and the ideas shaping modern organizations.",
-        "alt": "Technology and business leadership",
-        "stats": {
-          "elevation": {
-            "label": "Focus",
-            "value": "CXO"
-          },
-          "suites": {
-            "label": "Audience",
-            "value": "Leaders"
-          },
-          "rating": {
-            "label": "Coverage",
-            "value": "Global"
-          }
-        }
-      },
-      "desertOasis": {
-        "id": "02",
-        "href": "/destinations/desert-oasis",
-        "src": "/home/section_9/stripped-compressed-pink-themed-corporate-conference-room.webp",
-        "title": "Data Center Allianz",
-        "location": "Digital Infrastructure",
-        "description": "A focused destination for data center developments, cloud infrastructure, enterprise technology, and the evolving digital ecosystem.",
-        "alt": "Digital infrastructure and data centers",
-        "stats": {
-          "area": {
-            "label": "Focus",
-            "value": "Data"
-          },
-          "villas": {
-            "label": "Sector",
-            "value": "Cloud"
-          },
-          "rating": {
-            "label": "Coverage",
-            "value": "Global"
-          }
-        }
-      },
-      "coastalVilla": {
-        "id": "03",
-        "href": "/destinations/coastal-villa",
-        "src": "/home/section_9/stripped_compressed_Modern Magenta Café Interior.png",
-        "title": "Digital Technologi",
-        "location": "Digital Innovation",
-        "description": "A platform covering emerging technologies, digital transformation, business innovation, and developments across the technology landscape.",
-        "alt": "Digital technology and innovation",
-        "stats": {
-          "seaView": {
-            "label": "Focus",
-            "value": "360°"
-          },
-          "suites": {
-            "label": "Topics",
-            "value": "Tech"
-          },
-          "rating": {
-            "label": "Coverage",
-            "value": "Global"
-          }
-        }
-      },
-      "urbanLoft": {
-        "id": "04",
-        "href": "/destinations/urban-loft",
-        "src": "/home/section_9/the-blu-group-advertising-marketing-billboards-big-city-1160x662.jpg",
-        "title": "MarTech Avenue",
-        "location": "Marketing Technology",
-        "description": "A resource for marketing technology, automation, analytics, and the tools transforming modern marketing teams and customer experiences.",
-        "alt": "Marketing technology and analytics",
-        "stats": {
-          "floor": {
-            "label": "Focus",
-            "value": "MarTech"
-          },
-          "space": {
-            "label": "Topics",
-            "value": "Growth"
-          },
-          "rating": {
-            "label": "Coverage",
-            "value": "Global"
-          }
-        }
-      }
-    }
-  },
-  "Section_10": {
-    "reviews": {
-      "eyebrow": "Our perspective",
-      "heading": "Ideas that move B2B marketing forward.",
-      "labels": {
-        "previous": "Previous insight",
-        "next": "Next insight",
-        "pin": "Show the insight from"
       },
       "stats": {
-        "reviews": "{count, plural, one {insight} other {insights}}",
-        "average": "perspective",
-        "countries": "{count, plural, one {market} other {markets}}"
+        "replyRate": {
+          "value": "4–8%",
+          "label": "Positive engagement benchmark"
+        },
+        "meetings": {
+          "value": "20+",
+          "label": "Buyer conversations to explore"
+        },
+        "firstMeeting": {
+          "value": "21 days",
+          "label": "From strategy to activation"
+        }
       },
-      "items": {
-        "london": {
-          "quote": "Relevant data gives marketing teams a clearer picture of the accounts and people they need to reach.",
-          "name": "B2B Marketing",
-          "role": "Audience Intelligence",
-          "company": "Revknew Media",
-          "city": "London"
+      "steps": {
+        "audience": {
+          "name": "Research",
+          "when": "Week 1",
+          "text": "We understand your market, define your ideal customer profile, and identify relevant accounts and decision-makers. We examine available data and buyer signals to create a clear foundation for your marketing program.",
+          "output": "Audience insights + target account plan"
         },
-        "saoPaulo": {
-          "quote": "Strong content helps brands create useful conversations and build familiarity throughout the buyer journey.",
-          "name": "Content Strategy",
-          "role": "Brand Communication",
-          "company": "Revknew Media",
-          "city": "São Paulo"
+        "messaging": {
+          "name": "Strategy",
+          "when": "Week 2",
+          "text": "We shape campaign messaging, content themes, and channel priorities around your audience. Each touchpoint is designed to address buyer needs and communicate a relevant value proposition.",
+          "output": "Campaign strategy + content direction"
         },
-        "toronto": {
-          "quote": "Understanding account activity helps teams recognize meaningful patterns and make more informed marketing decisions.",
-          "name": "Account Intelligence",
-          "role": "B2B Data",
-          "company": "Revknew Media",
-          "city": "Toronto"
+        "launch": {
+          "name": "Activation",
+          "when": "Week 3",
+          "text": "We activate campaigns across relevant channels and bring your content to the right audiences. Engagement is monitored throughout the campaign so the team can identify opportunities and refine execution.",
+          "output": "Live campaigns + audience engagement"
         },
-        "sanFrancisco": {
-          "quote": "AI creates new possibilities for research, content development, and more relevant marketing experiences.",
-          "name": "AI Marketing",
-          "role": "Marketing Innovation",
-          "company": "Revknew Media",
-          "city": "San Francisco"
+        "reporting": {
+          "name": "Optimization",
+          "when": "Ongoing",
+          "text": "We review campaign activity, audience engagement, and performance indicators to understand what is working. Regular reporting helps your team make informed decisions and plan the next steps.",
+          "output": "Performance insights + growth roadmap"
+        }
+      },
+      "quote": {
+        "text": "Strong marketing begins with a clear understanding of the audience. When data, content, and campaign execution work together, every interaction becomes more relevant and meaningful.",
+        "name": "Our perspective",
+        "role": "Revknew Media"
+      }
+    },
+    "Section_4": {
+      "title": "Driving meaningful growth through",
+      "titleAccent": "connected marketing",
+      "description": "Bringing audience intelligence, strategic campaigns, and media reach together to create value for enterprise brands.",
+      "footnote": "A snapshot of our marketing capabilities and global media network.",
+      "metrics": {
+        "qualifiedLeads": {
+          "value": 237,
+          "suffix": "M+",
+          "label": "Database contacts",
+          "tag": "Reach",
+          "note": "Connecting enterprise brands with relevant audiences through targeted campaigns."
         },
-        "sydney": {
-          "quote": "A clear strategy connects audience understanding, relevant messaging, and consistent campaign execution.",
-          "name": "Demand Generation",
-          "role": "Campaign Strategy",
-          "company": "Revknew Media",
-          "city": "Sydney"
+        "campaignsOnSchedule": {
+          "value": 98,
+          "suffix": "K+",
+          "label": "Campaigns delivered",
+          "note": "Coordinated planning and execution across campaign milestones."
         },
-        "seoul": {
-          "quote": "Marketing and sales alignment starts with a shared understanding of the audience, the message, and the opportunity.",
-          "name": "Sales Alignment",
-          "role": "Revenue Marketing",
-          "company": "Revknew Media",
-          "city": "Seoul"
+        "returnOnSpend": {
+          "value": 4,
+          "suffix": "M+",
+          "label": "Tele-connects annually",
+          "note": "A focus on meaningful engagement, campaign insights, and growth opportunities."
         },
-        "singapore": {
-          "quote": "Buyer intent becomes more useful when teams consider multiple signals instead of relying on one interaction.",
-          "name": "Buyer Intent",
-          "role": "Marketing Intelligence",
-          "company": "Revknew Media",
-          "city": "Singapore"
+        "industriesServed": {
+          "value": 12,
+          "suffix": "+",
+          "label": "Industries served",
+          "note": "Relevant marketing perspectives across technology and enterprise markets."
         },
-        "mumbai": {
-          "quote": "Good reporting turns campaign activity into insights that help teams understand progress and identify opportunities.",
-          "name": "Marketing Analytics",
-          "role": "Data & Insights",
-          "company": "Revknew Media",
-          "city": "Mumbai"
-        },
-        "nairobi": {
-          "quote": "A well-defined audience gives every campaign a stronger foundation and makes communication more relevant.",
-          "name": "Audience Strategy",
-          "role": "B2B Marketing",
-          "company": "Revknew Media",
-          "city": "Nairobi"
-        },
-        "capeTown": {
-          "quote": "The future of B2B discovery is changing, making useful content and clear brand communication more important.",
-          "name": "GEO & Discovery",
-          "role": "Content Intelligence",
-          "company": "Revknew Media",
-          "city": "Cape Town"
+        "mediaProperties": {
+          "value": 5,
+          "suffix": "",
+          "label": "Global offices",
+          "note": "Specialized teams covering technology, business, and marketing."
         }
       }
     },
-    "banner": {
-      "eyebrow": "Our philosophy",
-      "text": "Better insights, relevant content, and connected campaigns. That is how B2B brands build meaningful growth."
-    },
-    "faq": {
-      "eyebrow": "FAQ",
-      "title": "Questions about how we work",
-      "lead": "A few answers about our approach to B2B marketing, data intelligence, and campaign strategy.",
-      "stillHaveQuestion": "Still have a question? Talk to <link>our team</link>.",
-      "items": [
-        {
-          "question": "What does Revknew Media do?",
-          "answer": "Revknew Media works across B2B marketing, demand generation, account intelligence, and media. We bring together audience insights, content strategy, and campaign execution to help brands reach relevant business audiences and build stronger market visibility.",
-          "img": "/home/section_10/image-1.jpg"
+    "Section_5": {
+      "rows": {
+        "demandGen": {
+          "tone": "primary",
+          "ctaHref": "#bant-lead-gen",
+          "eyebrow": "For marketing teams",
+          "title": "Build campaigns around the right audience",
+          "body": "From audience research to lead qualification, every campaign is shaped to connect your brand with relevant business buyers.",
+          "ctaLabel": "Explore demand generation",
+          "visual": {
+            "title": "Campaign readiness checklist",
+            "rows": {
+              "audienceMatch": {
+                "label": "Audience alignment",
+                "value": "Approved"
+              },
+              "bantCriteria": {
+                "label": "Buyer qualification",
+                "value": "Verified"
+              },
+              "leadValidation": {
+                "label": "Data validation",
+                "value": "Quality checked"
+              },
+              "crmHandoff": {
+                "label": "Sales alignment",
+                "value": "Confirmed"
+              }
+            },
+            "stat": {
+              "value": 98,
+              "suffix": "%",
+              "label": "Campaign quality score"
+            }
+          }
         },
-        {
-          "question": "Which industries do you work with?",
-          "answer": "Our focus includes technology, SaaS, FinTech, data centers, healthcare, and other B2B sectors. We shape our approach around each market, its audience, buying journey, and communication needs.",
-          "img": "/home/section_10/image-2.jpg"
-        },
-        {
-          "question": "What is demand generation?",
-          "answer": "Demand generation is the process of building awareness, interest, and engagement among potential buyers. It combines content, campaigns, audience research, and ongoing communication to support a stronger and more informed buying journey.",
-          "img": "/home/section_10/image-3.jpg"
-        },
-        {
-          "question": "How do you approach account intelligence?",
-          "answer": "Account intelligence brings together company information, audience profiles, and relevant engagement signals. It helps marketing and sales teams understand target accounts, recognize potential interest, and prioritize more relevant conversations.",
-          "img": "/home/section_10/image-4.jpg"
-        },
-        {
-          "question": "How do you measure campaign performance?",
-          "answer": "Campaign performance can be understood through audience reach, engagement, lead quality, conversions, and pipeline contribution. We focus on the indicators that align with campaign objectives and provide useful direction for future optimization.",
-          "img": "/home/section_10/image-5.jpg"
+        "growthLeaders": {
+          "tone": "surface",
+          "reverse": true,
+          "ctaHref": "#our-philosophy",
+          "eyebrow": "For growth leaders",
+          "title": "Turn marketing insight into action",
+          "body": "We bring research, strategy, and campaign execution into one connected process, giving every stakeholder a clear view of the next step.",
+          "ctaLabel": "Explore our approach",
+          "visual": {
+            "title": "Your path to engagement",
+            "weeksUnit": "{count} weeks",
+            "total": 5,
+            "stages": {
+              "discovery": {
+                "label": "Research & strategy",
+                "weeks": 2
+              },
+              "launch": {
+                "label": "Activate & optimize",
+                "weeks": 3
+              }
+            },
+            "thenBadge": "Next",
+            "note": "A clearer view of your audience and growth opportunities"
+          }
         }
-      ]
+      }
+    },
+    "Section_6": {
+      "eyebrow": "Our media network",
+      "title": "Ideas and insights across industries",
+      "description": "A network of focused media platforms sharing perspectives on technology, leadership, and emerging business trends.",
+      "cta": "Explore platform",
+      "featured": {
+        "company": "CXO Tech Hub",
+        "logo": "cxotechhub.svg",
+        "image": "/home/section_6/anthony-rosset-5r5554u-mho-unsplash.webp",
+        "link": "https://example.com",
+        "tags": "Technology / Business Leadership",
+        "title": "Technology insights for modern leaders.",
+        "subtitle": "Exploring innovation, leadership, and enterprise technology."
+      },
+      "items": {
+        "dataCenterAllianz": {
+          "company": "Data Center Allianz",
+          "logo": "datacenterallianz.svg",
+          "image": "",
+          "link": "https://example.com",
+          "tags": "Data Centers / Digital Infrastructure",
+          "title": "Inside the future of digital infrastructure.",
+          "subtitle": "Exploring data centers, cloud, and infrastructure trends."
+        },
+        "digitalTechnologi": {
+          "company": "Digital Technologi",
+          "logo": "digitaltechnologi.svg",
+          "image": "",
+          "link": "https://example.com",
+          "tags": "Digital Innovation / Emerging Technology",
+          "title": "Ideas shaping the digital business landscape.",
+          "subtitle": "Understanding technology and its business impact."
+        }
+      }
+    },
+    "Section_7": {
+      "eyebrow": "Global perspective",
+      "title": "Connecting brands across 5 markets",
+      "lead": "Our work and media perspectives connect with business audiences across India, North America, Europe, the Middle East, and Asia-Pacific.",
+      "mapAriaLabel": "Connections between {countries}",
+      "locations": {
+        "india": "India",
+        "unitedStates": "United States",
+        "unitedKingdom": "United Kingdom",
+        "uae": "UAE",
+        "philippines": "Philippines"
+      }
+    },
+    "Section_8": {
+      "eyebrow": "Knowledge & insights",
+      "title": "Explore ideas shaping modern marketing",
+      "description": "Practical perspectives on B2B growth, buyer intelligence, and the changing world of marketing.",
+      "socialProof": "Explore ideas for the next era of B2B marketing",
+      "avatars": {
+        "jd": {
+          "fallback": "JD",
+          "src": "/home/section_8/avatar-1.jpg"
+        },
+        "sl": {
+          "fallback": "SL",
+          "src": "/home/section_8/avatar-2.jpg/"
+        },
+        "mv": {
+          "fallback": "MV",
+          "src": "/home/section_8/avatar-3.jpg"
+        }
+      },
+      "cards": {
+        "designFundamentals": {
+          "image": "/home/section_8/stripped-compressed-pink-themed-corporate-training-seminar.webp",
+          "invert": true,
+          "ctaLink": "#",
+          "tag": "B2B Marketing",
+          "title": "Understanding B2B Buyer Intent",
+          "subtitle": "Explore how buyer behaviour, account activity, and multiple intent signals help marketing teams understand where prospects are in their decision-making journey.",
+          "imageAlt": "Marketing professionals exploring B2B buyer intelligence",
+          "ctaText": "Explore insights"
+        },
+        "advancedMotion": {
+          "image": "/home/section_8/stripped-compressed-vibrant-pink-collaborative-tech-office.webp",
+          "invert": true,
+          "ctaLink": "#",
+          "tag": "AI & Marketing",
+          "title": "AI in Modern B2B Marketing",
+          "subtitle": "Discover how artificial intelligence is influencing content creation, marketing intelligence, audience research, and the way B2B brands connect with buyers.",
+          "imageAlt": "Marketing professional exploring AI-powered marketing",
+          "ctaText": "Explore insights"
+        }
+      }
+    },
+    "Section_9": {
+      "eyebrow": "Our media network",
+      "title": "Explore our media properties",
+      "cta": "Explore property",
+      "items": {
+        "alpineLodge": {
+          "id": "01",
+          "href": "/destinations/alpine-lodge",
+          "src": "/home/section_9/stripped-compressed-magenta-workshop-carpenter-at-work.webp",
+          "title": "CXO Tech Hub",
+          "location": "Technology & Leadership",
+          "description": "A platform exploring enterprise technology, business leadership, digital transformation, and the ideas shaping modern organizations.",
+          "alt": "Technology and business leadership",
+          "stats": {
+            "elevation": {
+              "label": "Focus",
+              "value": "CXO"
+            },
+            "suites": {
+              "label": "Audience",
+              "value": "Leaders"
+            },
+            "rating": {
+              "label": "Coverage",
+              "value": "Global"
+            }
+          }
+        },
+        "desertOasis": {
+          "id": "02",
+          "href": "/destinations/desert-oasis",
+          "src": "/home/section_9/stripped-compressed-pink-themed-corporate-conference-room.webp",
+          "title": "Data Center Allianz",
+          "location": "Digital Infrastructure",
+          "description": "A focused destination for data center developments, cloud infrastructure, enterprise technology, and the evolving digital ecosystem.",
+          "alt": "Digital infrastructure and data centers",
+          "stats": {
+            "area": {
+              "label": "Focus",
+              "value": "Data"
+            },
+            "villas": {
+              "label": "Sector",
+              "value": "Cloud"
+            },
+            "rating": {
+              "label": "Coverage",
+              "value": "Global"
+            }
+          }
+        },
+        "coastalVilla": {
+          "id": "03",
+          "href": "/destinations/coastal-villa",
+          "src": "/home/section_9/stripped_compressed_Modern Magenta Café Interior.png",
+          "title": "Digital Technologi",
+          "location": "Digital Innovation",
+          "description": "A platform covering emerging technologies, digital transformation, business innovation, and developments across the technology landscape.",
+          "alt": "Digital technology and innovation",
+          "stats": {
+            "seaView": {
+              "label": "Focus",
+              "value": "360°"
+            },
+            "suites": {
+              "label": "Topics",
+              "value": "Tech"
+            },
+            "rating": {
+              "label": "Coverage",
+              "value": "Global"
+            }
+          }
+        },
+        "urbanLoft": {
+          "id": "04",
+          "href": "/destinations/urban-loft",
+          "src": "/home/section_9/the-blu-group-advertising-marketing-billboards-big-city-1160x662.jpg",
+          "title": "MarTech Avenue",
+          "location": "Marketing Technology",
+          "description": "A resource for marketing technology, automation, analytics, and the tools transforming modern marketing teams and customer experiences.",
+          "alt": "Marketing technology and analytics",
+          "stats": {
+            "floor": {
+              "label": "Focus",
+              "value": "MarTech"
+            },
+            "space": {
+              "label": "Topics",
+              "value": "Growth"
+            },
+            "rating": {
+              "label": "Coverage",
+              "value": "Global"
+            }
+          }
+        }
+      }
+    },
+    "Section_10": {
+      "reviews": {
+        "eyebrow": "Our perspective",
+        "heading": "Ideas that move B2B marketing forward.",
+        "labels": {
+          "previous": "Previous insight",
+          "next": "Next insight",
+          "pin": "Show the insight from"
+        },
+        "stats": {
+          "reviews": "{count, plural, one {insight} other {insights}}",
+          "average": "perspective",
+          "countries": "{count, plural, one {market} other {markets}}"
+        },
+        "items": {
+          "london": {
+            "quote": "Relevant data gives marketing teams a clearer picture of the accounts and people they need to reach.",
+            "name": "B2B Marketing",
+            "role": "Audience Intelligence",
+            "company": "Revknew Media",
+            "city": "London"
+          },
+          "saoPaulo": {
+            "quote": "Strong content helps brands create useful conversations and build familiarity throughout the buyer journey.",
+            "name": "Content Strategy",
+            "role": "Brand Communication",
+            "company": "Revknew Media",
+            "city": "São Paulo"
+          },
+          "toronto": {
+            "quote": "Understanding account activity helps teams recognize meaningful patterns and make more informed marketing decisions.",
+            "name": "Account Intelligence",
+            "role": "B2B Data",
+            "company": "Revknew Media",
+            "city": "Toronto"
+          },
+          "sanFrancisco": {
+            "quote": "AI creates new possibilities for research, content development, and more relevant marketing experiences.",
+            "name": "AI Marketing",
+            "role": "Marketing Innovation",
+            "company": "Revknew Media",
+            "city": "San Francisco"
+          },
+          "sydney": {
+            "quote": "A clear strategy connects audience understanding, relevant messaging, and consistent campaign execution.",
+            "name": "Demand Generation",
+            "role": "Campaign Strategy",
+            "company": "Revknew Media",
+            "city": "Sydney"
+          },
+          "seoul": {
+            "quote": "Marketing and sales alignment starts with a shared understanding of the audience, the message, and the opportunity.",
+            "name": "Sales Alignment",
+            "role": "Revenue Marketing",
+            "company": "Revknew Media",
+            "city": "Seoul"
+          },
+          "singapore": {
+            "quote": "Buyer intent becomes more useful when teams consider multiple signals instead of relying on one interaction.",
+            "name": "Buyer Intent",
+            "role": "Marketing Intelligence",
+            "company": "Revknew Media",
+            "city": "Singapore"
+          },
+          "mumbai": {
+            "quote": "Good reporting turns campaign activity into insights that help teams understand progress and identify opportunities.",
+            "name": "Marketing Analytics",
+            "role": "Data & Insights",
+            "company": "Revknew Media",
+            "city": "Mumbai"
+          },
+          "nairobi": {
+            "quote": "A well-defined audience gives every campaign a stronger foundation and makes communication more relevant.",
+            "name": "Audience Strategy",
+            "role": "B2B Marketing",
+            "company": "Revknew Media",
+            "city": "Nairobi"
+          },
+          "capeTown": {
+            "quote": "The future of B2B discovery is changing, making useful content and clear brand communication more important.",
+            "name": "GEO & Discovery",
+            "role": "Content Intelligence",
+            "company": "Revknew Media",
+            "city": "Cape Town"
+          }
+        }
+      },
+      "banner": {
+        "eyebrow": "Our philosophy",
+        "text": "Better insights, relevant content, and connected campaigns. That is how B2B brands build meaningful growth."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions about how we work",
+        "lead": "A few answers about our approach to B2B marketing, data intelligence, and campaign strategy.",
+        "stillHaveQuestion": "Still have a question? Talk to <link>our team</link>.",
+        "items": [
+          {
+            "question": "What does Revknew Media do?",
+            "answer": "Revknew Media works across B2B marketing, demand generation, account intelligence, and media. We bring together audience insights, content strategy, and campaign execution to help brands reach relevant business audiences and build stronger market visibility.",
+            "img": "/home/section_10/image-1.jpg"
+          },
+          {
+            "question": "Which industries do you work with?",
+            "answer": "Our focus includes technology, SaaS, FinTech, data centers, healthcare, and other B2B sectors. We shape our approach around each market, its audience, buying journey, and communication needs.",
+            "img": "/home/section_10/image-2.jpg"
+          },
+          {
+            "question": "What is demand generation?",
+            "answer": "Demand generation is the process of building awareness, interest, and engagement among potential buyers. It combines content, campaigns, audience research, and ongoing communication to support a stronger and more informed buying journey.",
+            "img": "/home/section_10/image-3.jpg"
+          },
+          {
+            "question": "How do you approach account intelligence?",
+            "answer": "Account intelligence brings together company information, audience profiles, and relevant engagement signals. It helps marketing and sales teams understand target accounts, recognize potential interest, and prioritize more relevant conversations.",
+            "img": "/home/section_10/image-4.jpg"
+          },
+          {
+            "question": "How do you measure campaign performance?",
+            "answer": "Campaign performance can be understood through audience reach, engagement, lead quality, conversions, and pipeline contribution. We focus on the indicators that align with campaign objectives and provide useful direction for future optimization.",
+            "img": "/home/section_10/image-5.jpg"
+          }
+        ]
+      }
     }
   }
 }

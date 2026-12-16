@@ -2,6 +2,7 @@
 @import './button.css';
 @import './header.css';
 @import './hero.css';
+@import './section-4.css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -160,7 +161,7 @@
   }
 
   .section-padding {
-    @apply py-6 sm:py-10 lg:py-16;
+    @apply py-8 sm:py-12 lg:py-18;
   }
 
   .section-head {

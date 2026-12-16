@@ -292,7 +292,7 @@ function FeatureRow({ eyebrow, title, body, cta, visual, data, reverse, tone }) 
 }
 
 export function Section_5() {
-  const t = useTranslations('Section_5');
+  const t = useTranslations('Home.Section_5');
 
   const rows = useMemo(() => {
     const demandGenTotalWeeks = Number(t.raw('rows.demandGen.visual.stat.value') ?? 98);

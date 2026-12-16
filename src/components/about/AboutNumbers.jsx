@@ -1,5 +1,6 @@
 import Image from 'next/image';
-import CountUpValue from './CountUpValue';
+import CountUpValue from '../ui/CountUpValue';
+import { useTranslations } from 'next-intl';
 
 function PhotoPill({ src }) {
   return (
@@ -23,32 +24,32 @@ function TextWithPill({ text, src }) {
   );
 }
 
-export default function AboutNumbers({ data }) {
+export function AboutNumbers() {
+  const t = useTranslations('About.numbers');
+  const pillImages = t.raw('pill_images');
+  const stats = t.raw('stats');
+  const testimonials = t.raw('testimonials');
+
   return (
     <section
       aria-labelledby="about-numbers-title"
       className="section-padding bg-muted/50 text-foreground"
     >
       <div className="content-container text-center">
-        <p className="section-eyebrow mb-5">{data.eyebrow}</p>
-
         <h2
           id="about-numbers-title"
           className="mx-auto max-w-5xl text-2xl leading-snug font-medium tracking-tight text-balance sm:text-4xl lg:text-5xl lg:leading-tight"
         >
-          <TextWithPill text={data.title_1} src={data.pill_images[0]} />
-          <TextWithPill text={data.title_2} src={data.pill_images[1]} />
-          {data.title_3}
+          <TextWithPill text={t('title_1')} src={pillImages[0]} />
+          <TextWithPill text={t('title_2')} src={pillImages[1]} />
+          {t('title_3')}
         </h2>
 
-        <p className="section-lead mx-auto mt-6 max-w-2xl">{data.description}</p>
+        <p className="section-lead mx-auto mt-6 max-w-2xl">{t('description')}</p>
 
         <dl className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-          {data.stats.map((stat) => (
-            <div
-              key={stat.label}
-              className="flex flex-col-reverse rounded-xl border border-border bg-card p-5 sm:p-8"
-            >
+          {stats.map((stat) => (
+            <div key={stat.label} className="flex flex-col-reverse rounded-xl bg-card p-5 sm:p-8">
               <dt className="mt-2 text-sm text-muted-foreground">{stat.label}</dt>
               <dd className="text-3xl font-semibold tracking-tight text-primary sm:text-5xl">
                 <CountUpValue value={stat.value} />
@@ -57,11 +58,11 @@ export default function AboutNumbers({ data }) {
           ))}
         </dl>
 
-        {data.testimonials?.length > 0 && (
+        {testimonials?.length > 0 && (
           <ul className="mt-4 grid gap-4 text-left md:grid-cols-2">
-            {data.testimonials.map((item) => (
+            {testimonials.map((item) => (
               <li key={item.name}>
-                <figure className="h-full rounded-xl border border-border bg-card p-6 sm:p-8">
+                <figure className="h-full rounded-xl bg-card p-6 sm:p-8">
                   <blockquote className="card-text text-foreground!">“{item.quote}”</blockquote>
                   <figcaption className="mt-4 text-sm">
                     <span className="block font-medium">{item.name}</span>

@@ -6,9 +6,6 @@ import Link from 'next/link';
 import { IconArrowLeft, IconHome } from '@tabler/icons-react';
 import { Button } from '@/components/ui/Button';
 
-const ENTER =
-  'animate-in fade-in slide-in-from-bottom-4 duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] fill-mode-both motion-reduce:animate-none';
-
 export default function NotFound() {
   const t = useTranslations('NotFound');
   const router = useRouter();
@@ -29,25 +26,25 @@ export default function NotFound() {
       <div className="content-container max-w-2xl">
         <div className="flex flex-col items-start gap-5">
           <span
-            className={`${ENTER} inline-flex items-center rounded-full border border-border bg-muted px-3 py-1 text-xs font-medium tracking-[0.14em] text-primary uppercase`}
+            className={`animate-in fade-in slide-in-from-bottom-4 fill-mode-both inline-flex items-center rounded-full bg-muted px-3 py-1 text-lg font-medium tracking-[0.14em] text-primary uppercase duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:animate-none`}
           >
             {t('code')}
           </span>
 
           <h1
-            className={`${ENTER} text-4xl leading-[1.08] font-medium tracking-tight text-foreground [animation-delay:60ms] sm:text-5xl md:text-6xl`}
+            className={`animate-in fade-in slide-in-from-bottom-4 fill-mode-both text-4xl leading-[1.08] font-medium tracking-tight text-foreground duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [animation-delay:60ms] motion-reduce:animate-none sm:text-5xl md:text-6xl`}
           >
             {t('title')}
           </h1>
 
           <p
-            className={`${ENTER} max-w-md text-base leading-relaxed text-muted-foreground [animation-delay:120ms] sm:text-lg`}
+            className={`animate-in fade-in slide-in-from-bottom-4 fill-mode-both max-w-md text-base leading-relaxed text-muted-foreground duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [animation-delay:120ms] motion-reduce:animate-none sm:text-lg`}
           >
             {t('body')}
           </p>
 
           <div
-            className={`${ENTER} mt-2 flex flex-wrap items-center gap-3 [animation-delay:180ms]`}
+            className={`animate-in fade-in slide-in-from-bottom-4 fill-mode-both mt-2 flex flex-wrap items-center gap-3 duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [animation-delay:180ms] motion-reduce:animate-none`}
           >
             <Button
               as={Link}

@@ -1,16 +1,9 @@
-import { advance, confirmBooking } from '../../../../src/features/intercom/flow';
-import {
-  findVisitor,
-  readValue,
-  reply,
-  toClient,
-  withMessages,
-} from '../../../../src/features/intercom/server';
+import { advance, confirmBooking } from '@/features/intercom/flow';
+import { findVisitor, readValue, reply, toClient, withMessages } from '@/features/intercom/server';
 import { prisma } from '@/lib/prisma';
 
 const MAX_MESSAGES = 200;
 
-// visitors can only open their own conversations
 async function load(request, params) {
   const { id } = await params;
   const visitor = await findVisitor(request);
@@ -36,7 +29,6 @@ export async function GET(request, { params }) {
   }
 }
 
-// POST /api/chat/:id { value } or { event: "booked" }
 export async function POST(request, { params }) {
   try {
     const { visitor, conversation } = await load(request, params);

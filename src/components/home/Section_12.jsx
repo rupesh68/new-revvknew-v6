@@ -1479,7 +1479,7 @@ const REVIEW_META = [
 ];
 
 export function Section_12({ autoplay = true }) {
-  const t = useTranslations('Section_10.reviews');
+  const t = useTranslations('Home.Section_10.reviews');
 
   const items = React.useMemo(
     () =>

@@ -1,4 +1,4 @@
-import LegalPage from '@/components/legal/LegalPage';
+import { LegalPage } from '@/components/legal/LegalPage';
 
 export default function CookiePolicyPage() {
   return <LegalPage namespace="Cookies" variant="cookies" />;

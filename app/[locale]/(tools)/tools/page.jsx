@@ -1,6 +1,6 @@
 import { Suspense } from 'react';
 
-import AllTools from '@/components/tools/AllTools';
+import { AllTools } from '@/components/tools/AllTools';
 import { getAllTools } from '@/components/tools/tools';
 import { Loader } from '@/components/ui/Loader';
 

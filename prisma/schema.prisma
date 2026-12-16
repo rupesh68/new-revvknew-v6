@@ -164,3 +164,25 @@ model RequestMediaKit {
   @@index([status, createdAt])
   @@index([mediaKitType])
 }
+
+enum PageType {
+  EXPERTISE
+  METHODOLOGY
+  VERTICAL
+}
+
+model ServicePage {
+  id        String   @id @default(cuid())
+  type      PageType
+  locale    String   @default("en")
+  slug      String
+  title     String
+  seo       Json
+  blocks    Json
+  published Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([type, slug, locale])
+  @@index([type, locale])
+}

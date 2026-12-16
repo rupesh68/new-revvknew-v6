@@ -399,6 +399,7 @@ export const ModelName = {
   ChatConversation: 'ChatConversation',
   ChatMessage: 'ChatMessage',
   RequestMediaKit: 'RequestMediaKit',
+  ServicePage: 'ServicePage',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -427,7 +428,8 @@ export type TypeMap<
       | 'chatVisitor'
       | 'chatConversation'
       | 'chatMessage'
-      | 'requestMediaKit';
+      | 'requestMediaKit'
+      | 'servicePage';
     txIsolationLevel: TransactionIsolationLevel;
   };
   model: {
@@ -1100,6 +1102,80 @@ export type TypeMap<
         };
       };
     };
+    ServicePage: {
+      payload: Prisma.$ServicePagePayload<ExtArgs>;
+      fields: Prisma.ServicePageFieldRefs;
+      operations: {
+        findUnique: {
+          args: Prisma.ServicePageFindUniqueArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload> | null;
+        };
+        findUniqueOrThrow: {
+          args: Prisma.ServicePageFindUniqueOrThrowArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>;
+        };
+        findFirst: {
+          args: Prisma.ServicePageFindFirstArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload> | null;
+        };
+        findFirstOrThrow: {
+          args: Prisma.ServicePageFindFirstOrThrowArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>;
+        };
+        findMany: {
+          args: Prisma.ServicePageFindManyArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>[];
+        };
+        create: {
+          args: Prisma.ServicePageCreateArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>;
+        };
+        createMany: {
+          args: Prisma.ServicePageCreateManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        createManyAndReturn: {
+          args: Prisma.ServicePageCreateManyAndReturnArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>[];
+        };
+        delete: {
+          args: Prisma.ServicePageDeleteArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>;
+        };
+        update: {
+          args: Prisma.ServicePageUpdateArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>;
+        };
+        deleteMany: {
+          args: Prisma.ServicePageDeleteManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        updateMany: {
+          args: Prisma.ServicePageUpdateManyArgs<ExtArgs>;
+          result: BatchPayload;
+        };
+        updateManyAndReturn: {
+          args: Prisma.ServicePageUpdateManyAndReturnArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>[];
+        };
+        upsert: {
+          args: Prisma.ServicePageUpsertArgs<ExtArgs>;
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ServicePagePayload>;
+        };
+        aggregate: {
+          args: Prisma.ServicePageAggregateArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.AggregateServicePage>;
+        };
+        groupBy: {
+          args: Prisma.ServicePageGroupByArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.ServicePageGroupByOutputType>[];
+        };
+        count: {
+          args: Prisma.ServicePageCountArgs<ExtArgs>;
+          result: runtime.Types.Utils.Optional<Prisma.ServicePageCountAggregateOutputType> | number;
+        };
+      };
+    };
   };
 } & {
   other: {
@@ -1268,6 +1344,22 @@ export const RequestMediaKitScalarFieldEnum = {
 export type RequestMediaKitScalarFieldEnum =
   (typeof RequestMediaKitScalarFieldEnum)[keyof typeof RequestMediaKitScalarFieldEnum];
 
+export const ServicePageScalarFieldEnum = {
+  id: 'id',
+  type: 'type',
+  locale: 'locale',
+  slug: 'slug',
+  title: 'title',
+  seo: 'seo',
+  blocks: 'blocks',
+  published: 'published',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type ServicePageScalarFieldEnum =
+  (typeof ServicePageScalarFieldEnum)[keyof typeof ServicePageScalarFieldEnum];
+
 export const SortOrder = {
   asc: 'asc',
   desc: 'desc',
@@ -1357,6 +1449,11 @@ export type EnumMediaKitRequestStatusFieldRefInput<$PrismaModel> = FieldRefInput
   $PrismaModel,
   'MediaKitRequestStatus'
 >;
+
+/**
+ * Reference to a field of type 'PageType'
+ */
+export type EnumPageTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'PageType'>;
 
 /**
  * Reference to a field of type 'Float'
@@ -1529,6 +1626,7 @@ export type GlobalOmitConfig = {
   chatConversation?: Prisma.ChatConversationOmit;
   chatMessage?: Prisma.ChatMessageOmit;
   requestMediaKit?: Prisma.RequestMediaKitOmit;
+  servicePage?: Prisma.ServicePageOmit;
 };
 
 /* Types for Logging */

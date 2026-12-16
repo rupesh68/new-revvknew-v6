@@ -27,7 +27,7 @@ function buildToc({ sections, contact }) {
   ];
 }
 
-export default async function LegalPage({ namespace, variant }) {
+export async function LegalPage({ namespace, variant }) {
   const page = (await getMessages())[namespace];
   const { hero, breadcrumb, sections, contact, help, related, columns, tocTitle } = page;
   const tocItems = buildToc(page);

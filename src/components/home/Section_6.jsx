@@ -44,8 +44,8 @@ function CaseStudyLogo({ src, company, className = '' }) {
       <Image
         src={`/logo/media-property-light/${src}`}
         alt={company}
-        width={128}
-        height={32}
+        width={160}
+        height={46}
         loading="lazy"
         className={`${className} block dark:hidden`}
       />
@@ -54,8 +54,8 @@ function CaseStudyLogo({ src, company, className = '' }) {
         src={`/logo/media-property-dark/${src}`}
         alt=""
         aria-hidden="true"
-        width={128}
-        height={32}
+        width={160}
+        height={46}
         loading="lazy"
         className={`${className} hidden dark:block`}
       />
@@ -88,7 +88,7 @@ function FeaturedCaseStudy({ item, ctaLabel }) {
       className={`${cardBase} grid gap-8 bg-card p-6 sm:p-8 lg:grid-cols-2 lg:items-center lg:gap-12 lg:p-12`}
     >
       <div className="flex flex-col justify-between gap-8 sm:gap-10">
-        <CaseStudyLogo src={item.logo} company={item.company} className="h-9 self-start" />
+        <CaseStudyLogo src={item.logo} company={item.company} className="h-12 self-start" />
 
         <div>
           {item.tags && <p className="tag mb-4">{item.tags}</p>}
@@ -108,7 +108,7 @@ function FeaturedCaseStudy({ item, ctaLabel }) {
               alt=""
               fill
               sizes="(min-width: 1280px) 540px, (min-width: 1024px) 45vw, 100vw"
-              className="object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+              className="object-cover transition-transform duration-700 ease-out motion-reduce:transition-none motion-reduce:group-hover:scale-100"
             />
           </Reveal>
         </div>
@@ -123,7 +123,7 @@ function CaseStudyCard({ item, ctaLabel }) {
       className={`${cardBase} flex h-full flex-col justify-between gap-8 bg-background p-6 sm:gap-10 sm:p-8 xl:gap-12`}
     >
       <div className="grid gap-6">
-        <CaseStudyLogo src={item.logo} company={item.company} className="h-8 self-start" />
+        <CaseStudyLogo src={item.logo} company={item.company} className="h-12 self-start" />
         {item.image && (
           <div className="relative isolate aspect-16/10 overflow-hidden rounded-lg border border-border bg-card">
             <Reveal effect="aperture" className="absolute inset-0">
@@ -175,7 +175,7 @@ function Casestudy5({
         <p className="section-lead">{description}</p>
       </header>
 
-      <div className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+      <div className="overflow-hidden rounded-xl border border-border bg-card">
         <FeaturedCaseStudy item={featuredCasestudy} ctaLabel={ctaLabel} />
 
         {casestudies.length > 0 && (
@@ -199,7 +199,7 @@ function Casestudy5({
 }
 
 export async function Section_6() {
-  const t = await getTranslations('Section_6');
+  const t = await getTranslations('Home.Section_6');
 
   const featured = {
     key: 'featured',

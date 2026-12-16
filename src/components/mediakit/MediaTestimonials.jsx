@@ -78,7 +78,6 @@ const SIZES = {
 const gridBackdrop =
   '[background-image:linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] [background-size:50px_56px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]';
 
-// true once the element has scrolled into view (and stays true)
 function useInView(threshold = 0.25) {
   const ref = useRef(null);
   const [shown, setShown] = useState(false);
@@ -162,7 +161,6 @@ export function MediaTestimonials({ columns = TESTIMONIAL_COLUMNS, className }) 
     <section aria-labelledby={titleId} className={cn('section-padding', className)}>
       <div className="content-container">
         <header className="section-head mx-auto text-center">
-          {/* <p className="section-eyebrow">{t('eyebrow')}</p> */}
           <h2 id={titleId} className="section-title">
             {t('title')}
           </h2>

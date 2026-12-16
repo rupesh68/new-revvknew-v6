@@ -144,7 +144,7 @@ function useScrollProgressFallback(sectionRef, enabled) {
 }
 
 function PlayToggle({ playing, onToggle, className = '' }) {
-  const t = useTranslations('Hero');
+  const t = useTranslations('Home.Hero');
 
   return (
     <button
@@ -163,7 +163,7 @@ function PlayToggle({ playing, onToggle, className = '' }) {
 }
 
 function Stats({ className = '' }) {
-  const t = useTranslations('Hero');
+  const t = useTranslations('Home.Hero');
 
   return (
     <dl className={`flex items-start gap-8 ${className}`}>
@@ -232,7 +232,7 @@ function HeroMedia({
 }
 
 function HeroCopy({ onVideo = false }) {
-  const t = useTranslations('Hero');
+  const t = useTranslations('Home.Hero');
   const primaryHref = t.raw('primaryCtaHref') ?? '#contact';
   const secondaryHref = t.raw('secondaryCtaHref') ?? '#work';
 
@@ -276,7 +276,7 @@ function HeroCopy({ onVideo = false }) {
 }
 
 function StaticHero({ reduced, enabled, videoSrc, posterSrc }) {
-  const t = useTranslations('Hero');
+  const t = useTranslations('Home.Hero');
   const { attachVideo, playing, ready, toggle, events } = useVideoToggle(!reduced);
 
   return (
@@ -316,7 +316,7 @@ function StaticHero({ reduced, enabled, videoSrc, posterSrc }) {
 }
 
 function PinnedHero({ enabled, videoSrc, posterSrc }) {
-  const t = useTranslations('Hero');
+  const t = useTranslations('Home.Hero');
   const sectionRef = useRef(null);
   const { attachVideo, playing, ready, toggle, events } = useVideoToggle(true);
 
@@ -369,7 +369,7 @@ function PinnedHero({ enabled, videoSrc, posterSrc }) {
 }
 
 export function Hero() {
-  const t = useTranslations('Hero');
+  const t = useTranslations('Home.Hero');
   const reduced = useMediaQuery('(prefers-reduced-motion: reduce)');
   const isWide = useMediaQuery('(min-width: 640px)');
   const hydrated = useHydrated();

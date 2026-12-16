@@ -1,12 +1,12 @@
 import '../styles/globals.css';
 import localFont from 'next/font/local';
-
 import * as rootParams from 'next/root-params';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
+
 import LenisScroll from '@/components/ui/LenisScroll';
 import { routing } from '@/features/i18n/routing';
-import { notFound } from 'next/navigation';
 import { Providers } from '@/features/theme/providers';
 import { Footer } from '@/components/layout/footer/Footer';
 import { Header } from '@/components/layout/header/Header';
@@ -14,24 +14,6 @@ import { CookieConsentProvider } from '@/features/cookie/CookieConsentProvider';
 import SitePopup from '@/components/popup/SitePopup';
 import { Intercom } from '@/features/intercom/Intercom';
 
-// export const chillax = localFont({
-//   src: [
-//     { path: '../../public/fonts/chillax/Chillax-Extralight.woff2', weight: '200', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Extralight.woff', weight: '200', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Light.woff2', weight: '300', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Light.woff', weight: '300', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Regular.woff2', weight: '400', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Regular.woff', weight: '400', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Medium.woff2', weight: '500', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Medium.woff', weight: '500', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Semibold.woff2', weight: '600', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Semibold.woff', weight: '600', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Bold.woff2', weight: '700', style: 'normal' },
-//     { path: '../../public/fonts/chillax/Chillax-Bold.woff', weight: '700', style: 'normal' },
-//   ],
-//   variable: '--font-chillax',
-//   display: 'swap',
-// });
 const supreme = localFont({
   src: [
     {
