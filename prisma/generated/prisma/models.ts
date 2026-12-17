@@ -18,4 +18,5 @@ export type * from './models/ChatMessage.ts';
 export type * from './models/RequestMediaKit.ts';
 export type * from './models/ServicePage.ts';
 export type * from './models/ResourcePage.ts';
+export type * from './models/NewsLetter.ts';
 export type * from './commonInputTypes.ts';

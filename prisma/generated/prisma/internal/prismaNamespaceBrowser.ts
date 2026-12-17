@@ -59,6 +59,7 @@ export const ModelName = {
   RequestMediaKit: 'RequestMediaKit',
   ServicePage: 'ServicePage',
   ResourcePage: 'ResourcePage',
+  NewsLetter: 'NewsLetter',
 } as const;
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName];
@@ -230,6 +231,7 @@ export const ResourcePageScalarFieldEnum = {
   excerpt: 'excerpt',
   imageUrl: 'imageUrl',
   fileUrl: 'fileUrl',
+  locale: 'locale',
   content: 'content',
   author: 'author',
   tags: 'tags',
@@ -242,6 +244,18 @@ export const ResourcePageScalarFieldEnum = {
 
 export type ResourcePageScalarFieldEnum =
   (typeof ResourcePageScalarFieldEnum)[keyof typeof ResourcePageScalarFieldEnum];
+
+export const NewsLetterScalarFieldEnum = {
+  id: 'id',
+  email: 'email',
+  jobTitle: 'jobTitle',
+  ipAddress: 'ipAddress',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+} as const;
+
+export type NewsLetterScalarFieldEnum =
+  (typeof NewsLetterScalarFieldEnum)[keyof typeof NewsLetterScalarFieldEnum];
 
 export const SortOrder = {
   asc: 'asc',

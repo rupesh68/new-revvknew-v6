@@ -9,11 +9,13 @@ import { Section_8 } from '@/components/home/Section_8';
 import { Section_9 } from '@/components/home/Section_9';
 import { Section_10 } from '@/components/home/Section_10';
 import { CtaBanner } from '@/components/home/CtaBanner';
+import { NewsLetter } from '../../src/components/home/NewsLetter';
 
 export default function Home() {
   return (
     <>
-      <Hero />
+      <NewsLetter />
+      {/* <Hero />
       <Section_2 />
       <Section_4 />
       <Section_7 />
@@ -23,7 +25,7 @@ export default function Home() {
       <Section_6 />
       <Section_8 />
       <Section_10 />
-      <CtaBanner />
+      <CtaBanner /> */}
     </>
   );
 }

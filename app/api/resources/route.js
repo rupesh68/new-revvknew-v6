@@ -7,53 +7,6 @@ const TYPES = ['BLOG', 'CASESTUDIES', 'RESEARCH', 'WHITEPAPER'];
 
 const error = (message, status = 400) => NextResponse.json({ success: false, message }, { status });
 
-// export async function GET(request) {
-//   try {
-//     const { searchParams } = new URL(request.url);
-//     const type = searchParams.get('type');
-//     const slug = searchParams.get('slug');
-//     const page = Math.max(1, parseInt(searchParams.get('page'), 10) || 1);
-//     const limit = Math.min(50, Math.max(1, parseInt(searchParams.get('limit'), 10) || 10));
-
-//     if (type && !TYPES.includes(type)) return error('Invalid type');
-
-//     const published = { publishedAt: { not: null, lte: new Date() } };
-
-//     if (slug) {
-//       if (!type) return error('type is required with slug');
-
-//       const resource = await prisma.resourcePage.findFirst({
-//         where: { type, slug, ...published },
-//       });
-//       if (!resource) return error('Resource not found', 404);
-
-//       return NextResponse.json({ success: true, data: resource });
-//     }
-
-//     const where = { ...published, ...(type && { type }) };
-
-//     const [data, total] = await prisma.$transaction([
-//       prisma.resourcePage.findMany({
-//         where,
-//         omit: { content: true, fileUrl: true },
-//         orderBy: [{ publishedAt: 'desc' }, { id: 'desc' }],
-//         skip: (page - 1) * limit,
-//         take: limit,
-//       }),
-//       prisma.resourcePage.count({ where }),
-//     ]);
-
-//     return NextResponse.json({
-//       success: true,
-//       data,
-//       pagination: { page, limit, total, totalPages: Math.ceil(total / limit) },
-//     });
-//   } catch (e) {
-//     console.error('GET /api/resources:', e);
-//     return error('Internal server error', 500);
-//   }
-// }
-
 export async function POST(request) {
   let body;
   try {
@@ -82,9 +35,7 @@ export async function POST(request) {
 
   if (!TYPES.includes(type)) return error('Invalid type');
   if (typeof title !== 'string' || !title.trim()) return error('title is required');
-  //   if (typeof slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
-  //     return error('slug must be lowercase letters, numbers and hyphens');
-  //   }
+
   const slug = slugify(title, { lower: true, strict: true, trim: true });
   if (!slug) return error('Could not generate a slug from this title');
 

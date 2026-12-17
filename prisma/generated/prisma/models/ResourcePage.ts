@@ -31,6 +31,7 @@ export type ResourcePageMinAggregateOutputType = {
   excerpt: string | null;
   imageUrl: string | null;
   fileUrl: string | null;
+  locale: string | null;
   publishedAt: Date | null;
   createdAt: Date | null;
   updatedAt: Date | null;
@@ -44,6 +45,7 @@ export type ResourcePageMaxAggregateOutputType = {
   excerpt: string | null;
   imageUrl: string | null;
   fileUrl: string | null;
+  locale: string | null;
   publishedAt: Date | null;
   createdAt: Date | null;
   updatedAt: Date | null;
@@ -57,6 +59,7 @@ export type ResourcePageCountAggregateOutputType = {
   excerpt: number;
   imageUrl: number;
   fileUrl: number;
+  locale: number;
   content: number;
   author: number;
   tags: number;
@@ -76,6 +79,7 @@ export type ResourcePageMinAggregateInputType = {
   excerpt?: true;
   imageUrl?: true;
   fileUrl?: true;
+  locale?: true;
   publishedAt?: true;
   createdAt?: true;
   updatedAt?: true;
@@ -89,6 +93,7 @@ export type ResourcePageMaxAggregateInputType = {
   excerpt?: true;
   imageUrl?: true;
   fileUrl?: true;
+  locale?: true;
   publishedAt?: true;
   createdAt?: true;
   updatedAt?: true;
@@ -102,6 +107,7 @@ export type ResourcePageCountAggregateInputType = {
   excerpt?: true;
   imageUrl?: true;
   fileUrl?: true;
+  locale?: true;
   content?: true;
   author?: true;
   tags?: true;
@@ -197,6 +203,7 @@ export type ResourcePageGroupByOutputType = {
   excerpt: string | null;
   imageUrl: string | null;
   fileUrl: string | null;
+  locale: string;
   content: runtime.JsonValue;
   author: runtime.JsonValue | null;
   tags: runtime.JsonValue | null;
@@ -233,6 +240,7 @@ export type ResourcePageWhereInput = {
   excerpt?: Prisma.StringNullableFilter<'ResourcePage'> | string | null;
   imageUrl?: Prisma.StringNullableFilter<'ResourcePage'> | string | null;
   fileUrl?: Prisma.StringNullableFilter<'ResourcePage'> | string | null;
+  locale?: Prisma.StringFilter<'ResourcePage'> | string;
   content?: Prisma.JsonFilter<'ResourcePage'>;
   author?: Prisma.JsonNullableFilter<'ResourcePage'>;
   tags?: Prisma.JsonNullableFilter<'ResourcePage'>;
@@ -251,6 +259,7 @@ export type ResourcePageOrderByWithRelationInput = {
   excerpt?: Prisma.SortOrderInput | Prisma.SortOrder;
   imageUrl?: Prisma.SortOrderInput | Prisma.SortOrder;
   fileUrl?: Prisma.SortOrderInput | Prisma.SortOrder;
+  locale?: Prisma.SortOrder;
   content?: Prisma.SortOrder;
   author?: Prisma.SortOrderInput | Prisma.SortOrder;
   tags?: Prisma.SortOrderInput | Prisma.SortOrder;
@@ -274,6 +283,7 @@ export type ResourcePageWhereUniqueInput = Prisma.AtLeast<
     excerpt?: Prisma.StringNullableFilter<'ResourcePage'> | string | null;
     imageUrl?: Prisma.StringNullableFilter<'ResourcePage'> | string | null;
     fileUrl?: Prisma.StringNullableFilter<'ResourcePage'> | string | null;
+    locale?: Prisma.StringFilter<'ResourcePage'> | string;
     content?: Prisma.JsonFilter<'ResourcePage'>;
     author?: Prisma.JsonNullableFilter<'ResourcePage'>;
     tags?: Prisma.JsonNullableFilter<'ResourcePage'>;
@@ -294,6 +304,7 @@ export type ResourcePageOrderByWithAggregationInput = {
   excerpt?: Prisma.SortOrderInput | Prisma.SortOrder;
   imageUrl?: Prisma.SortOrderInput | Prisma.SortOrder;
   fileUrl?: Prisma.SortOrderInput | Prisma.SortOrder;
+  locale?: Prisma.SortOrder;
   content?: Prisma.SortOrder;
   author?: Prisma.SortOrderInput | Prisma.SortOrder;
   tags?: Prisma.SortOrderInput | Prisma.SortOrder;
@@ -322,6 +333,7 @@ export type ResourcePageScalarWhereWithAggregatesInput = {
   excerpt?: Prisma.StringNullableWithAggregatesFilter<'ResourcePage'> | string | null;
   imageUrl?: Prisma.StringNullableWithAggregatesFilter<'ResourcePage'> | string | null;
   fileUrl?: Prisma.StringNullableWithAggregatesFilter<'ResourcePage'> | string | null;
+  locale?: Prisma.StringWithAggregatesFilter<'ResourcePage'> | string;
   content?: Prisma.JsonWithAggregatesFilter<'ResourcePage'>;
   author?: Prisma.JsonNullableWithAggregatesFilter<'ResourcePage'>;
   tags?: Prisma.JsonNullableWithAggregatesFilter<'ResourcePage'>;
@@ -340,6 +352,7 @@ export type ResourcePageCreateInput = {
   excerpt?: string | null;
   imageUrl?: string | null;
   fileUrl?: string | null;
+  locale?: string;
   content: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -358,6 +371,7 @@ export type ResourcePageUncheckedCreateInput = {
   excerpt?: string | null;
   imageUrl?: string | null;
   fileUrl?: string | null;
+  locale?: string;
   content: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -376,6 +390,7 @@ export type ResourcePageUpdateInput = {
   excerpt?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   fileUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
+  locale?: Prisma.StringFieldUpdateOperationsInput | string;
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -394,6 +409,7 @@ export type ResourcePageUncheckedUpdateInput = {
   excerpt?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   fileUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
+  locale?: Prisma.StringFieldUpdateOperationsInput | string;
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -412,6 +428,7 @@ export type ResourcePageCreateManyInput = {
   excerpt?: string | null;
   imageUrl?: string | null;
   fileUrl?: string | null;
+  locale?: string;
   content: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -430,6 +447,7 @@ export type ResourcePageUpdateManyMutationInput = {
   excerpt?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   fileUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
+  locale?: Prisma.StringFieldUpdateOperationsInput | string;
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -448,6 +466,7 @@ export type ResourcePageUncheckedUpdateManyInput = {
   excerpt?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
   fileUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null;
+  locale?: Prisma.StringFieldUpdateOperationsInput | string;
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue;
   author?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
   tags?: Prisma.NullableJsonNullValueInput | runtime.InputJsonValue;
@@ -471,6 +490,7 @@ export type ResourcePageCountOrderByAggregateInput = {
   excerpt?: Prisma.SortOrder;
   imageUrl?: Prisma.SortOrder;
   fileUrl?: Prisma.SortOrder;
+  locale?: Prisma.SortOrder;
   content?: Prisma.SortOrder;
   author?: Prisma.SortOrder;
   tags?: Prisma.SortOrder;
@@ -489,6 +509,7 @@ export type ResourcePageMaxOrderByAggregateInput = {
   excerpt?: Prisma.SortOrder;
   imageUrl?: Prisma.SortOrder;
   fileUrl?: Prisma.SortOrder;
+  locale?: Prisma.SortOrder;
   publishedAt?: Prisma.SortOrder;
   createdAt?: Prisma.SortOrder;
   updatedAt?: Prisma.SortOrder;
@@ -502,6 +523,7 @@ export type ResourcePageMinOrderByAggregateInput = {
   excerpt?: Prisma.SortOrder;
   imageUrl?: Prisma.SortOrder;
   fileUrl?: Prisma.SortOrder;
+  locale?: Prisma.SortOrder;
   publishedAt?: Prisma.SortOrder;
   createdAt?: Prisma.SortOrder;
   updatedAt?: Prisma.SortOrder;
@@ -526,6 +548,7 @@ export type ResourcePageSelect<
     excerpt?: boolean;
     imageUrl?: boolean;
     fileUrl?: boolean;
+    locale?: boolean;
     content?: boolean;
     author?: boolean;
     tags?: boolean;
@@ -549,6 +572,7 @@ export type ResourcePageSelectCreateManyAndReturn<
     excerpt?: boolean;
     imageUrl?: boolean;
     fileUrl?: boolean;
+    locale?: boolean;
     content?: boolean;
     author?: boolean;
     tags?: boolean;
@@ -572,6 +596,7 @@ export type ResourcePageSelectUpdateManyAndReturn<
     excerpt?: boolean;
     imageUrl?: boolean;
     fileUrl?: boolean;
+    locale?: boolean;
     content?: boolean;
     author?: boolean;
     tags?: boolean;
@@ -592,6 +617,7 @@ export type ResourcePageSelectScalar = {
   excerpt?: boolean;
   imageUrl?: boolean;
   fileUrl?: boolean;
+  locale?: boolean;
   content?: boolean;
   author?: boolean;
   tags?: boolean;
@@ -612,6 +638,7 @@ export type ResourcePageOmit<
   | 'excerpt'
   | 'imageUrl'
   | 'fileUrl'
+  | 'locale'
   | 'content'
   | 'author'
   | 'tags'
@@ -637,6 +664,7 @@ export type $ResourcePagePayload<
       excerpt: string | null;
       imageUrl: string | null;
       fileUrl: string | null;
+      locale: string;
       content: runtime.JsonValue;
       author: runtime.JsonValue | null;
       tags: runtime.JsonValue | null;
@@ -1221,6 +1249,7 @@ export interface ResourcePageFieldRefs {
   readonly excerpt: Prisma.FieldRef<'ResourcePage', 'String'>;
   readonly imageUrl: Prisma.FieldRef<'ResourcePage', 'String'>;
   readonly fileUrl: Prisma.FieldRef<'ResourcePage', 'String'>;
+  readonly locale: Prisma.FieldRef<'ResourcePage', 'String'>;
   readonly content: Prisma.FieldRef<'ResourcePage', 'Json'>;
   readonly author: Prisma.FieldRef<'ResourcePage', 'Json'>;
   readonly tags: Prisma.FieldRef<'ResourcePage', 'Json'>;

@@ -203,7 +203,7 @@ model ResourcePage {
   excerpt  String?
   imageUrl String?
   fileUrl  String?
-
+  locale   String  @default("en")
   content  Json
   author   Json?
   tags     Json?
@@ -216,4 +216,24 @@ model ResourcePage {
 
   @@unique([type, slug])
   @@index([type, publishedAt])
+}
+
+model NewsLetter {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  jobTitle  String?
+  ipAddress String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ServicePageLead {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  jobTitle  String?
+  ipAddress String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }

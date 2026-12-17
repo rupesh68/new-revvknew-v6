@@ -99,3 +99,8 @@ export type ServicePage = Prisma.ServicePageModel;
  *
  */
 export type ResourcePage = Prisma.ResourcePageModel;
+/**
+ * Model NewsLetter
+ *
+ */
+export type NewsLetter = Prisma.NewsLetterModel;

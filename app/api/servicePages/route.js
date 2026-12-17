@@ -1,30 +1,10 @@
 import { NextResponse } from 'next/server';
 import slugify from 'slugify';
-
 import { prisma } from '@/lib/prisma';
 import { toPageType } from '../../../src/components/servicePages/page-types';
 import { defaultLocale, toLocale } from '../../../src/components/servicePages/locale';
 import { invalidatePage } from '../../../src/components/servicePages/servicePages';
 
-// GET /api/pages            -> all pages
-// GET /api/pages?type=verticals -> only that type
-export async function GET(request) {
-  const typeParam = request.nextUrl.searchParams.get('type');
-  const type = typeParam ? toPageType(typeParam) : undefined;
-
-  if (typeParam && !type) {
-    return NextResponse.json({ error: 'Invalid type' }, { status: 400 });
-  }
-
-  const locale = request.nextUrl.searchParams.get('locale');
-  const pages = await prisma.servicePage.findMany({
-    where: { ...(type && { type }), ...(locale && { locale }) },
-    orderBy: { createdAt: 'desc' },
-  });
-  return NextResponse.json({ count: pages.length, data: pages });
-}
-
-// POST /api/pages
 export async function POST(request) {
   let body;
   try {
