@@ -13,6 +13,8 @@ import { Block_12 } from '../../../src/components/servicePages/blocks/Block_12';
 import { Block_13 } from '../../../src/components/servicePages/blocks/Block_13';
 import { Block_14 } from '../../../src/components/servicePages/blocks/Block_14';
 import { Block_15 } from '../../../src/components/servicePages/blocks/Block_15';
+import { Block_17 } from '../../../src/components/servicePages/blocks/Block_17';
+import { Block_16 } from '../../../src/components/servicePages/blocks/Block_16';
 
 export default function AllBlocks() {
   return (
@@ -32,6 +34,8 @@ export default function AllBlocks() {
       <Block_13 />
       <Block_14 />
       <Block_15 />
+      <Block_16 />
+      <Block_17 />
     </>
   );
 }
